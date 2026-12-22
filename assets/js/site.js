@@ -41,7 +41,7 @@
     });
   });
 
-  // Contact form (FormSubmit, sent to connect.grownest@gmail.com)
+  // Contact form (FormSubmit, sent to hello@grownest.pro)
   document.querySelectorAll('form[data-contact]').forEach(form => {
     const status = form.querySelector('.form-status');
     const submit = form.querySelector('button[type="submit"]');
@@ -58,7 +58,7 @@
       if (!data.mensaje || !data.mensaje.trim()) { say(T.msg, 'error'); form.mensaje.focus(); return; }
       submit.disabled = true; say(T.sending, 'info');
       try {
-        const res = await fetch('https://formsubmit.co/ajax/connect.grownest@gmail.com', {
+        const res = await fetch('https://formsubmit.co/ajax/hello@grownest.pro', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({ ...data, _subject: T.subject, _template: 'table', pagina: location.pathname })

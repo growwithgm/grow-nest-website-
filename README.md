@@ -25,7 +25,7 @@ Spanish (es-ES) is the main version at the root. A full English version lives un
 - All copy lives in `tools/build.py`, in Spanish and English side by side. Edit it, then run `python3 tools/build.py` to regenerate every page in both languages, `sitemap.xml` (with hreflang alternates) and `robots.txt`.
 - Each page has its own title, meta description, canonical URL, Open Graph tags and JSON-LD (Organization, WebSite, WebPage, Service, FAQPage, BreadcrumbList).
 - `assets/js/hero.js` draws the dot animation in each hero (WebGL, Canvas 2D fallback, paused off screen, static with reduced motion).
-- `assets/js/site.js` runs the menu, the copy buttons and the contact form, with messages in the page's language. The form posts to FormSubmit, which emails `connect.grownest@gmail.com`.
+- `assets/js/site.js` runs the menu, the copy buttons and the contact form, with messages in the page's language. The form posts to FormSubmit, which emails `hello@grownest.pro`.
 
 ## Run locally
 
