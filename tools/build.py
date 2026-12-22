@@ -940,6 +940,9 @@ def main():
         links = f'<xhtml:link rel="alternate" hreflang="es-ES" href="{es}"/><xhtml:link rel="alternate" hreflang="en" href="{en}"/><xhtml:link rel="alternate" hreflang="x-default" href="{es}"/>'
         rows.append(f"  <url><loc>{es}</loc><lastmod>{TODAY}</lastmod><priority>{'1.0' if key == 'home' else '0.8'}</priority>{links}</url>")
         rows.append(f"  <url><loc>{en}</loc><lastmod>{TODAY}</lastmod><priority>0.5</priority>{links}</url>")
+    import weft  # Weft theme docs and support pages (English only)
+    out += weft.build()
+    rows += weft.sitemap_rows()
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     print("\n".join(out))
