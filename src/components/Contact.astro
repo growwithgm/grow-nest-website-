@@ -1,0 +1,13 @@
+---
+import ContactForm from './ContactForm.astro';
+import { wa, UI, PHONE, EMAIL } from '../lib/site';
+const { lang, title, text, pick } = Astro.props;
+const u = UI[lang as 'es' | 'en'];
+---
+<section class="sec con" id={lang === 'es' ? 'contacto' : 'contact'}>
+  <div>
+    <h2>{title}</h2><p>{text}</p>
+    <dl class="facts"><dt>{u.phoneLabel}</dt><dd><a href={wa(lang)}>{PHONE}</a></dd><dt>Email</dt><dd><a href={`mailto:${EMAIL}`}>{EMAIL}</a></dd><dt>{u.addressLabel}</dt><dd>{u.address}</dd></dl>
+  </div>
+  <ContactForm lang={lang} pick={pick} />
+</section>

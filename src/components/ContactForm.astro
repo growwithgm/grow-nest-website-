@@ -1,0 +1,19 @@
+---
+import { UI, PATHS, type Lang } from '../lib/site';
+const { lang, pick } = Astro.props as { lang: Lang; pick?: number };
+const f = UI[lang].form;
+---
+<form class="form" data-contact action="/api/contact/" method="POST" aria-label={f.aria} novalidate>
+  <div class="f2">
+    <label class="field" for="f-nombre"><span>{f.name}</span><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></label>
+    <label class="field" for="f-email"><span>{f.email}</span><input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    <label class="field" for="f-whatsapp"><span>{f.wa} <small>{f.opt}</small></span><input id="f-whatsapp" name="whatsapp" type="tel" autocomplete="tel"></label>
+    <label class="field" for="f-web"><span>{f.web} <small>{f.opt}</small></span><input id="f-web" name="web" type="text" inputmode="url" autocomplete="url" placeholder={f.webPh}></label>
+  </div>
+  <fieldset><legend>{f.need}</legend><div class="cks">{f.options.map((o, i) => <label><input type="checkbox" name="servicio" value={o} checked={i === pick}>{o}</label>)}</div></fieldset>
+  <label class="field" for="f-mensaje"><span>{f.msg}</span><textarea id="f-mensaje" name="mensaje" required placeholder={f.msgPh}></textarea></label>
+  <div class="hp" aria-hidden="true"><label>{f.hp} <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+  <button class="btn btn-g" type="submit">{f.send}</button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+  <p class="form-note">{f.note} <a href={PATHS.privacy[lang]}>{f.noteLink}</a>.</p>
+</form>

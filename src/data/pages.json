@@ -1,0 +1,190 @@
+{
+ "about": {
+  "es": {
+   "crumb": "Sobre nosotros",
+   "pagetype": "AboutPage",
+   "title": "Equipo Grow Nest: Agencia para Tiendas Online",
+   "desc": "Agencia de performance marketing para ecommerce. De la web a las ventas: tienda, Meta Ads, Google Ads, optimización de páginas y envíos.",
+   "label": "Equipo",
+   "h1": "El equipo de Grow Nest",
+   "cta": "Pide tu propuesta",
+   "intro": "Grow Nest es una agencia de performance marketing para ecommerce. Nos encargamos de todo, de la web a las ventas: creamos tu tienda, lanzamos Meta Ads y Google Ads, optimizamos las páginas y cuidamos los envíos.",
+   "why_h2": "Por qué existimos",
+   "quote": "Una marca online no debería necesitar cinco agencias para vender. Un solo equipo debería poder montar la tienda, lanzar los anuncios, automatizar los mensajes y llevar el paquete hasta la puerta. Ese es el equipo que hemos creado.",
+   "by": "Ghulam Muhammad, fundador",
+   "how_h2": "Cómo trabajamos",
+   "values": [
+    [
+     "Claridad.",
+     "Informes que se entienden, sin jerga."
+    ],
+    [
+     "Honestidad.",
+     "No prometemos ventas; te decimos qué funciona y qué no."
+    ],
+    [
+     "Tus cuentas son tuyas.",
+     "Trabajamos con acceso de colaborador y de partner."
+    ],
+    [
+     "Constancia.",
+     "Revisamos tus campañas cada semana."
+    ]
+   ],
+   "where_h2": "Dónde trabajamos",
+   "where": "Con marcas que venden en Europa, Reino Unido, Estados Unidos, el Golfo y Australia. Trabajamos en español y en inglés.",
+   "band_h2": "¿Hablamos de tu tienda?",
+   "band_p": "Cuéntanos qué vendes y qué quieres mejorar primero.",
+   "team_h2": "Quién dirige tu proyecto",
+   "team": [
+    "Ghulam Muhammad fundó Grow Nest y dirige cada proyecto, con experiencia en tiendas online desde 2020 y más de 120.000 € gestionados en anuncios de Meta y Google.",
+    "Cuando un proyecto pide algo concreto, sumamos al equipo a un especialista en esa materia. Tú sigues hablando con nosotros y nosotros respondemos de todo el trabajo."
+   ],
+   "linkedin": "Ver su perfil de LinkedIn",
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "About",
+   "pagetype": "AboutPage",
+   "title": "About Grow Nest: Performance Marketing for Ecommerce",
+   "desc": "Performance marketing agency for ecommerce. From website to sales: store, Meta Ads, Google Ads, page optimisation and shipping.",
+   "label": "Team",
+   "h1": "The Grow Nest team",
+   "cta": "Get a proposal",
+   "intro": "Grow Nest is a performance marketing agency for ecommerce. We handle everything from website to sales: we build your store, run Meta Ads and Google Ads, optimise the pages and look after shipping.",
+   "why_h2": "Why we exist",
+   "quote": "An online brand shouldn't need five agencies to sell. One team should be able to build the store, run the ads, automate the messages and get the parcel to the door. That's the team we built.",
+   "by": "Ghulam Muhammad, founder",
+   "how_h2": "How we work",
+   "values": [
+    [
+     "Clarity.",
+     "Reports you can understand, without jargon."
+    ],
+    [
+     "Honesty.",
+     "We don't promise sales; we tell you what works and what doesn't."
+    ],
+    [
+     "Your accounts stay yours.",
+     "We work through collaborator and partner access."
+    ],
+    [
+     "Consistency.",
+     "We review your campaigns every week."
+    ]
+   ],
+   "where_h2": "Where we work",
+   "where": "With brands selling across Europe, the UK, the US, the Gulf and Australia. We work in Spanish and English.",
+   "band_h2": "Shall we talk about your store?",
+   "band_p": "Tell us what you sell and what you want to fix first.",
+   "team_h2": "Who leads your project",
+   "team": [
+    "Ghulam Muhammad founded Grow Nest and leads every project, with experience in online stores since 2020 and over €120,000 managed in Meta and Google ads.",
+    "When a project needs something specific, we bring a specialist into the team. You keep talking to us, and we answer for all of the work."
+   ],
+   "linkedin": "See the LinkedIn profile",
+   "updated": "2026-12-23"
+  }
+ },
+ "contact": {
+  "es": {
+   "crumb": "Contacto",
+   "pagetype": "ContactPage",
+   "title": "Contacto | Grow Nest",
+   "desc": "Cuéntanos tu tienda y qué quieres mejorar primero. Respondemos por WhatsApp o email.",
+   "label": "Contacto",
+   "h1": "Contacta con Grow Nest",
+   "intro": "Cuéntanos qué vendes y qué quieres mejorar primero. Respondemos por WhatsApp o por email.",
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Contact",
+   "pagetype": "ContactPage",
+   "title": "Contact | Grow Nest",
+   "desc": "Tell us about your store and what you want to fix first. We reply on WhatsApp or by email.",
+   "label": "Contact",
+   "h1": "Contact Grow Nest",
+   "intro": "Tell us what you sell and what you want to fix first. We reply on WhatsApp or by email.",
+   "updated": "2026-12-23"
+  }
+ },
+ "privacy": {
+  "es": {
+   "crumb": "Política de privacidad",
+   "title": "Política de privacidad | Grow Nest",
+   "desc": "Cómo tratamos los datos que nos envías a través del formulario de contacto de Grow Nest.",
+   "h1": "Política de privacidad",
+   "lead": "Esta página explica qué datos recogemos cuando nos escribes y para qué los usamos.",
+   "blocks": [
+    [
+     "Quién trata tus datos",
+     "Grow Nest. Contacto: hello@grownest.pro."
+    ],
+    [
+     "Qué datos recogemos",
+     "Los que escribes en el formulario de contacto: nombre, email, WhatsApp (opcional), web de tu tienda, servicios que te interesan y tu mensaje. Si nos escribes por WhatsApp o email, también tu número o tu dirección de correo."
+    ],
+    [
+     "Para qué los usamos",
+     "Solo para responder a tu solicitud y, si trabajamos juntos, para gestionar el servicio. No los vendemos ni los usamos para enviarte publicidad sin tu permiso."
+    ],
+    [
+     "Quién más los ve",
+     "El formulario se envía a nuestro correo a través del servicio Resend. Nuestro correo funciona con Zoho Mail."
+    ],
+    [
+     "Cuánto tiempo los guardamos",
+     "Mientras dure la conversación o el servicio, y después el tiempo que exija la ley."
+    ],
+    [
+     "Tus derechos",
+     "Puedes pedir ver, corregir o borrar tus datos, o limitar su uso, escribiendo a hello@grownest.pro. También puedes reclamar ante la Agencia Española de Protección de Datos."
+    ],
+    [
+     "Cookies",
+     "Esta web no usa cookies propias de publicidad ni de analítica."
+    ]
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Privacy policy",
+   "title": "Privacy policy | Grow Nest",
+   "desc": "How we handle the details you send us through the Grow Nest contact form.",
+   "h1": "Privacy policy",
+   "lead": "This page explains what data we collect when you contact us and what we use it for.",
+   "blocks": [
+    [
+     "Who handles your data",
+     "Grow Nest. Contact: hello@grownest.pro."
+    ],
+    [
+     "What we collect",
+     "What you type into the contact form: name, email, WhatsApp (optional), your store's website, the services you're interested in and your message. If you write to us on WhatsApp or by email, also your number or email address."
+    ],
+    [
+     "What we use it for",
+     "Only to reply to your request and, if we work together, to run the service. We don't sell it or use it to send you advertising without your permission."
+    ],
+    [
+     "Who else sees it",
+     "The form is sent to our inbox through the Resend service. Our email runs on Zoho Mail."
+    ],
+    [
+     "How long we keep it",
+     "For as long as the conversation or the service lasts, and afterwards for as long as the law requires."
+    ],
+    [
+     "Your rights",
+     "You can ask to see, correct or delete your data, or limit how it's used, by writing to hello@grownest.pro. You can also complain to the Spanish Data Protection Agency (AEPD)."
+    ],
+    [
+     "Cookies",
+     "This site uses no advertising or analytics cookies of its own."
+    ]
+   ],
+   "updated": "2026-12-23"
+  }
+ }
+}

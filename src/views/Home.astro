@@ -1,0 +1,34 @@
+---
+import { Picture } from 'astro:assets';
+import photo from '../assets/ghulam-muhammad.jpg';
+import Base from '../layouts/Base.astro';
+import Shopfront from '../components/Shopfront.astro';
+import Faq from '../components/Faq.astro';
+import Contact from '../components/Contact.astro';
+import GuideList from '../components/GuideList.astro';
+import Arrow from '../components/Arrow.astro';
+import { home, PATHS, GUIDES, UI, wa, type Lang } from '../lib/site';
+import { guides } from '../lib/guides';
+const { lang } = Astro.props as { lang: Lang };
+const h = home[lang], u = UI[lang], es = lang === 'es';
+const list = (await guides(lang)).slice(0, 3);
+const contact = es ? '#contacto' : '#contact';
+---
+<Base lang={lang} path={PATHS.home[lang]} alt={PATHS.home as any} title={h.title} desc={h.desc} faq={h.faq}>
+  <section class="wrap fascia on-dark" aria-labelledby="h1">
+    <h1 id="h1">{h.h1}</h1>
+    <div><p class="lead">{h.lead}</p><div class="acts"><a class="btn btn-g" href={contact}>{u.auditCta}</a><a class="btn btn-o" href={wa(lang)}>{u.wa}</a></div></div>
+  </section>
+  <Shopfront lang={lang} />
+  <section class="sec two"><h2>{h.pain_h2}</h2><ul class="rows">{h.pain.map(([a, b, k]) => <li><a href={PATHS[k][lang]}><b>{a}</b><span>{b}</span><Arrow /></a></li>)}</ul></section>
+  <section class="sec blue on-dark" id={es ? 'servicios' : 'services'}><h2>{h.svc_h2}</h2><ul class="tags">{h.svc.map(([k, a, b], i) => <li id={i === 0 ? 'meta-ads' : undefined}><a href={PATHS[k][lang]}><h3>{a}</h3><p>{b}</p></a></li>)}</ul></section>
+  <section class="sec" id={es ? 'como-trabajamos' : 'how-we-work'}><h2>{h.how_h2}</h2><ol class="steps">{h.steps.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
+  <section class="sec sig greenbg">{h.proof.map(([a, b]) => <p><b>{a}</b>{b}</p>)}</section>
+  <section class="sec me">
+    <Picture src={photo} alt={u.photoAlt} widths={[360, 560, 800, 1120]} sizes="(max-width: 860px) 90vw, 38vw" formats={['avif', 'webp']} class="win" />
+    <div><h2>{h.team_h2}</h2>{h.team.map((t) => <p>{t}</p>)}<div class="acts"><a class="btn btn-b" href={PATHS.about[lang]}>{h.team_link}</a></div></div>
+  </section>
+  {list.length > 0 && <section class="sec" style="padding-top:0"><h2>{h.guides_h2}</h2><GuideList items={list} lang={lang} /><p style="margin-top:22px"><a class="link" href={GUIDES[lang]}>{h.guides_link}</a></p></section>}
+  <Faq title={h.faq_h2} items={h.faq} />
+  <Contact lang={lang} title={h.contact_h2} text={h.contact_p} pick={0} />
+</Base>

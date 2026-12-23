@@ -1,0 +1,59 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Hero from '../../../components/Hero.astro';
+const crumbs: [string, string | null][] = [['Home', '/en/'], ['Weft documentation', '/weft/'], ['Support', null]];
+---
+<Base lang="en" path="/weft/support/" title="Weft theme support | Grow Nest" type="ContactPage" crumbs={crumbs}
+  desc="Contact the makers of the Weft Shopify theme. Send your store URL and what went wrong, and we reply within two business days.">
+  <Hero label="Weft theme support" crumbs={crumbs} crumbLabel="Breadcrumb" h1="How can we help?" lang="en"
+    lead="Tell us what is happening in your store. We send a first reply within two business days, Monday to Friday." />
+  <section class="sec wrow" aria-label="Support form">
+    <div><form class="form" id="support-form" action="/api/contact/" method="POST">
+  <div class="f2"><label class="field" for="s-first_name"><span>First name</span><input id="s-first_name" name="first_name" type="text" required autocomplete="given-name"></label><label class="field" for="s-last_name"><span>Last name</span><input id="s-last_name" name="last_name" type="text" required autocomplete="family-name"></label></div>
+  <div class="f2"><label class="field" for="s-email"><span>Email</span><input id="s-email" name="email" type="email" required aria-describedby="s-email-h" autocomplete="email"><small class="hint" id="s-email-h">We reply to this address.</small></label><label class="field" for="s-store_url"><span>Store URL</span><input id="s-store_url" name="store_url" type="text" required aria-describedby="s-store_url-h" inputmode="url" placeholder="your-store.myshopify.com"><small class="hint" id="s-store_url-h">Example: your-store.myshopify.com</small></label></div>
+  <div class="f2">
+    <label class="field" for="s-preset"><span>Weft preset</span><select id="s-preset" name="preset"><option>Weft</option><option>Tress</option><option>Balm</option><option>Not sure</option></select></label>
+    <label class="field" for="s-subject"><span>Subject</span><input id="s-subject" name="subject" type="text" required ></label>
+  </div>
+  <label class="field" for="s-problem"><span>What do you need help with?</span><textarea id="s-problem" name="problem" required placeholder="The page where it happens, the steps to see it, and what you expected."></textarea></label>
+  <label class="field" for="s-file"><span>Screenshot or file <small>(optional)</small></span><input id="s-file" name="attachment" type="file" accept="image/png,image/jpeg,image/webp,image/gif,.pdf" aria-describedby="s-file-h"><small class="hint" id="s-file-h">Image or PDF, up to 3 MB.</small></label>
+  <input type="hidden" name="form" value="support">
+  <div class="hp" aria-hidden="true"><label>Do not fill <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+  <button class="btn btn-g" type="submit">Send request</button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+  <p class="form-note">Never send passwords or API keys. The form is delivered through Resend and we only use your details to reply to you. More in our <a href="/en/privacy-policy/">privacy policy</a>.</p>
+</form></div>
+    <aside class="policy">
+      <h2>Before you write</h2>
+      <p>Many answers are in the <a href="/weft/">documentation</a>, including <a href="/weft/#12-troubleshooting">troubleshooting</a>.</p>
+      <h3>Included</h3>
+      <ul><li>Help with Weft's own features, sections, blocks and settings</li><li>How Weft works with Shopify features such as B2B, Markets and subscriptions</li><li>Fixes for defects in Weft's code, delivered in a theme update</li></ul>
+      <h3>Not included</h3>
+      <ul><li>Design changes beyond the theme settings, custom sections or code changes</li><li>Third-party app setup, or conflicts caused by an app</li><li>Store content, product data, images and migration</li></ul>
+      <h3>Urgent problems</h3>
+      <p>If checkout, cart or add to cart is broken, start your subject with "Urgent". We confirm those within one business day.</p>
+    </aside>
+  </section>
+</Base>
+<script is:inline>(()=>{
+const f=document.getElementById('support-form'),i=document.getElementById('s-file'),s=f.querySelector('.form-status'),b=f.querySelector('button[type="submit"]');
+const say=(m,k)=>{s.textContent=m;s.dataset.kind=k};
+i.addEventListener('change',()=>{s.textContent=''});
+f.addEventListener('submit',async v=>{
+  v.preventDefault();
+  const file=i.files[0];
+  if(file&&file.size>3145728){say('That file is over 3 MB. Please choose a smaller one.','error');i.focus();return}
+  const d=Object.fromEntries(new FormData(f).entries());delete d.attachment;
+  b.disabled=true;say('Sending…','info');
+  try{
+    if(file)d.file={name:file.name,type:file.type,content:await new Promise((y,n)=>{const r=new FileReader();r.onload=()=>y(r.result.split(',')[1]);r.onerror=n;r.readAsDataURL(file)})};
+    const r=await fetch('/api/contact/',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+    const o=await r.json().catch(()=>({}));
+    if(!r.ok||!o.ok)throw o;
+    location.href='/weft/support/thanks/';
+  }catch(o){
+    b.disabled=false;
+    say(o&&o.error==='email'?'Check your email address: it looks incomplete.':o&&o.error==='file'?'We can only take PNG, JPG, WebP, GIF or PDF files.':"We couldn't send it. Please write to hello@grownest.pro.",'error');
+  }
+});
+})()</script>

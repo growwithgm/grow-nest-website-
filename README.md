@@ -1,37 +1,52 @@
-# Grow Nest website (grownest.pro)
+# grownest.pro
 
-Site for Grow Nest, built to rank in Spain for Facebook and Meta Ads agency searches and to turn visitors into enquiries.
+Website of Grow Nest. Built with [Astro](https://astro.build), hosted on Vercel, Spanish first with English under `/en/`.
 
-Spanish (es-ES) is the main version at the root. A full English version lives under `/en/`. The ES | EN switcher in the header links each page to its pair, and every page carries hreflang links (es-ES, en, and x-default pointing to Spanish).
+## Publishing
 
-## Pages
+Every push to `main` goes live on www.grownest.pro by itself. Every push to another branch gets a Vercel preview link.
 
-| Spanish URL | English URL | Main keyword (Spanish) |
-| --- | --- | --- |
-| `/` | `/en/` | agencia de facebook y meta ads para ecommerce |
-| `/agencia-google-ads/` | `/en/google-ads-agency/` | agencia google ads ecommerce |
-| `/agencia-shopify/` | `/en/shopify-agency/` | agencia shopify españa |
-| `/whatsapp-marketing/` | `/en/whatsapp-marketing/` | agencia whatsapp marketing |
-| `/email-marketing-ecommerce/` | `/en/email-marketing/` | agencia email marketing ecommerce |
-| `/logistica-ecommerce/` | `/en/shipping-and-returns/` | envíos y devoluciones ecommerce |
-| `/tiktok-shop-amazon/` | `/en/tiktok-shop-amazon/` | agencia tiktok shop |
-| `/desarrollo-a-medida/` | `/en/custom-apps/` | desarrollo apps shopify a medida |
-| `/sobre-nosotros/` | `/en/about/` | brand page |
-| `/contacto/` | `/en/contact/` | contact page |
+## Add a guide (blog post)
 
-## How it is built
+1. Create one file: `src/content/guias/my-address.md` (Spanish) or `src/content/guides/my-address.md` (English). The file name is the address: `/guias/my-address/`.
+2. Start it with:
 
-- Static HTML, no framework and no build step on the server. Vercel serves the repo root.
-- All copy lives in `tools/build.py`, in Spanish and English side by side. Edit it, then run `python3 tools/build.py` to regenerate every page in both languages, `sitemap.xml` (with hreflang alternates) and `robots.txt`.
-- Each page has its own title, meta description, canonical URL, Open Graph tags and JSON-LD (Organization, WebSite, WebPage, Service, FAQPage, BreadcrumbList).
-- `assets/js/hero.js` draws the dot animation in each hero (WebGL, Canvas 2D fallback, paused off screen, static with reduced motion).
-- `assets/js/site.js` runs the menu, the copy buttons and the contact form, with messages in the page's language. The form posts to `api/contact.js`.
-- `api/contact.js` is a Vercel function that sends the contact and Weft support forms to `hello@grownest.pro` through Resend. It needs the environment variable `RESEND_API_KEY` in Vercel, and grownest.pro verified as a domain in Resend.
+   ```
+   ---
+   title: Up to about 60 characters
+   description: One or two sentences, up to 160 characters
+   date: 2027-01-05
+   service: meta
+   ---
+   ```
 
-## Run locally
+   `service` is one of `meta`, `google`, `shopify`, `b2b`, `audit`, `whatsapp`, `email`, `envios`, `marketplaces`, `apps`.
+   Optional: `updated: 2027-02-01` when the text changes, `translation: file-name` for the same guide in the other language (set it in both files), `draft: true` to keep it hidden.
+3. Write the text in Markdown. Use `##` for headings; the title is added for you.
+4. Push. The guides list, home page, service page, sitemap and structured data update on their own.
+
+The English guides page appears once the first English guide exists.
+
+## Where things are
+
+| What | Where |
+|---|---|
+| Home page text | `src/data/home.json` |
+| Service pages text | `src/data/services.json` |
+| About, contact, privacy | `src/data/pages.json` |
+| Addresses, menus, form labels, structured data | `src/lib/site.ts` |
+| Weft theme documentation | `src/content/weft-guide.md` |
+| Styles | `src/styles/site.css` |
+| Form sending (Resend) | `api/contact.js` |
+
+When you change the text of a page, change its `updated` date too: the sitemap uses it.
+
+Both forms post to `/api/contact/`. The key is the `RESEND_API_KEY` variable in Vercel, Production only, so previews answer 503 "setup". Never put the key in this repository.
+
+## Run it locally
 
 ```
-python3 -m http.server 8080
+npm install
+npm run dev
+npm run build
 ```
-
-Then open http://localhost:8080.

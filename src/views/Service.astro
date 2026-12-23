@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Faq from '../components/Faq.astro';
+import Contact from '../components/Contact.astro';
+import GuideList from '../components/GuideList.astro';
+import { services, PATHS, UI, wa, type Lang } from '../lib/site';
+import { guides } from '../lib/guides';
+const { id, lang } = Astro.props as { id: string; lang: Lang };
+const all = services as any;
+const s = all[id][lang], u = UI[lang], es = lang === 'es', path = PATHS[id][lang];
+// Guides that name this service first, then the ones listed by hand.
+const pool = await guides(lang);
+const list = [...pool.filter((g) => g.data.service === id), ...pool.filter((g) => g.data.service !== id && s.guides?.includes(g.id))].slice(0, 3);
+const pick = ['audit', 'meta', 'google', 'shopify', 'b2b', 'whatsapp', 'email', 'envios', 'marketplaces', 'apps'].indexOf(id);
+const crumbs: [string, string | null][] = [[u.home, PATHS.home[lang]], [s.crumb, null]];
+---
+<Base lang={lang} path={path} alt={PATHS[id] as any} title={s.title} desc={s.desc} service={s.service} faq={s.faq} crumbs={crumbs}>
+  <Hero crumbs={crumbs} crumbLabel={u.crumb} h1={s.h1} lead={s.intro} scene={id} lang={lang}>
+    <div class="acts"><a class="btn btn-g" href={es ? '#contacto' : '#contact'}>{s.cta}</a><a class="btn btn-o" href={wa(lang)}>{u.wa}</a></div>
+  </Hero>
+  <div class="sec stack">
+    {s.blocks.map((b: any) => <section class="two"><h2>{b.h2}</h2>{b.items ? <ul class="list">{b.items.map((t: string) => <li>{t}</li>)}</ul> : b.flow ? <ol class="flow">{b.flow.map((t: string) => <li>{t}</li>)}</ol> : <p class="lead">{b.para}</p>}</section>)}
+  </div>
+  <section class="sec two cream"><h2>{s.signs.h2}</h2><ul class="list warn">{s.signs.items.map((t: string) => <li>{t}</li>)}</ul></section>
+  <section class="sec"><h2>{s.method.h2}</h2><ol class="steps">{s.method.steps.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
+  <Faq title={u.faq} items={s.faq} />
+  {list.length > 0 && <section class="sec"><h2>{u.guidesFor}</h2><GuideList items={list} lang={lang} /></section>}
+  <section class="sec two" style={list.length ? 'padding-top:0' : ''}><h2>{u.related}</h2><ul class="rows">{s.related.map((k: string) => <li><a href={PATHS[k][lang]} style="grid-template-columns:minmax(0,1fr)"><b>{all[k][lang].crumb}</b><span style="grid-row:2">{all[k][lang].desc}</span></a></li>)}</ul></section>
+  <div style="border-top:8px solid var(--green)"><Contact lang={lang} title={s.cta} text={u.bandP} pick={pick} /></div>
+</Base>

@@ -1,0 +1,24 @@
+---
+import { Picture } from 'astro:assets';
+import photo from '../assets/ghulam-muhammad.jpg';
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Contact from '../components/Contact.astro';
+import { pages, PATHS, UI, LINKEDIN, type Lang } from '../lib/site';
+const { id, lang } = Astro.props as { id: string; lang: Lang };
+const p = (pages as any)[id][lang], u = UI[lang], path = PATHS[id][lang];
+const crumbs: [string, string | null][] = [[u.home, PATHS.home[lang]], [p.crumb, null]];
+const hero = { crumbs, crumbLabel: u.crumb, h1: p.h1, lead: p.intro ?? p.lead, lang };
+---
+<Base lang={lang} path={path} alt={PATHS[id] as any} title={p.title} desc={p.desc} type={p.pagetype} crumbs={crumbs} robots={id === 'privacy' ? 'noindex, follow' : undefined}>
+  {id === 'about' && <>
+    <Hero {...hero}><Picture slot="window" src={photo} alt={u.photoAlt} widths={[420, 640, 960]} sizes="(max-width: 860px) 100vw, 42vw" formats={['avif', 'webp']} loading="eager" fetchpriority="high" /></Hero>
+    <section class="sec two"><h2>{p.team_h2}</h2><div>{p.team.map((t: string) => <p class="lead" style="margin-bottom:16px">{t}</p>)}<a class="link" href={LINKEDIN} rel="me noopener">{p.linkedin}</a></div></section>
+    <section class="sec greenbg"><h2 style="margin-bottom:22px">{p.why_h2}</h2><blockquote style="margin:0"><p style="font:700 clamp(24px,2.5vw,36px)/1.25 var(--head);max-width:30em">{p.quote}</p><footer style="margin-top:18px;font-weight:600">{p.by}</footer></blockquote></section>
+    <section class="sec"><h2>{p.how_h2}</h2><ul class="steps">{p.values.map(([a, b]: string[]) => <li><h3>{a.replace(/\.$/, '')}</h3><p>{b}</p></li>)}</ul></section>
+    <section class="sec two cream"><h2>{p.where_h2}</h2><p class="lead">{p.where}</p></section>
+    <Contact lang={lang} title={p.band_h2} text={p.band_p} />
+  </>}
+  {id === 'contact' && <><Hero {...hero} scene="contact" /><Contact lang={lang} title={lang === 'es' ? 'Escríbenos' : 'Write to us'} text={u.bandP} /></>}
+  {id === 'privacy' && <><Hero {...hero} /><div class="sec prose" style="max-width:none"><div style="max-width:740px">{p.blocks.map(([a, b]: string[]) => <><h2>{a}</h2><p>{b}</p></>)}</div></div></>}
+</Base>

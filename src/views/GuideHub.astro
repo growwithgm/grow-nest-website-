@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import GuideList from '../components/GuideList.astro';
+import Contact from '../components/Contact.astro';
+import { GUIDES, PATHS, UI, home, type Lang } from '../lib/site';
+import { guides } from '../lib/guides';
+const { lang } = Astro.props as { lang: Lang };
+const es = lang === 'es', u = UI[lang], h = home[lang];
+const list = await guides(lang);
+const both = (await guides('es')).length > 0 && (await guides('en')).length > 0;
+const t = es
+  ? { title: 'Guías de Meta Ads, Google Ads y Shopify | Grow Nest', desc: 'Guías prácticas para tiendas online: anuncios que no venden, datos que no cuadran entre Meta y Shopify, y venta a mayoristas.', h1: 'Guías para vender mejor online', lead: 'Lo que revisamos en las tiendas, explicado paso a paso para que puedas comprobarlo tú.' }
+  : { title: 'Meta Ads, Google Ads and Shopify Guides | Grow Nest', desc: 'Practical guides for online stores: ads that do not sell, numbers that do not match, and wholesale on Shopify.', h1: 'Guides to sell better online', lead: 'What we check in stores, explained step by step so you can check it yourself.' };
+const crumbs: [string, string | null][] = [[u.home, PATHS.home[lang]], [u.guides, null]];
+---
+<Base lang={lang} path={GUIDES[lang]} alt={both ? GUIDES : null} title={t.title} desc={t.desc} type="CollectionPage" crumbs={crumbs}>
+  <Hero crumbs={crumbs} crumbLabel={u.crumb} h1={t.h1} lead={t.lead} scene="guides" lang={lang} />
+  <section class="sec"><GuideList items={list} lang={lang} level="h2" /></section>
+  <div style="border-top:8px solid var(--green)"><Contact lang={lang} title={h.contact_h2} text={h.contact_p} pick={0} /></div>
+</Base>

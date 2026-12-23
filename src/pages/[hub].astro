@@ -1,0 +1,9 @@
+---
+import GuideHub from '../views/GuideHub.astro';
+import { guides } from '../lib/guides';
+// The hub exists only once there is a published guide in this language.
+export async function getStaticPaths() {
+  return (await guides('es')).length ? [{ params: { hub: 'guias' } }] : [];
+}
+---
+<GuideHub lang="es" />

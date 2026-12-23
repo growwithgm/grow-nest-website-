@@ -1,0 +1,1760 @@
+{
+ "meta": {
+  "es": {
+   "crumb": "Agencia Meta Ads",
+   "service": "Gestión de Meta Ads (Facebook e Instagram) para ecommerce",
+   "label": "Meta Ads",
+   "title": "Agencia Meta Ads para Ecommerce: Facebook e Instagram | Grow Nest",
+   "desc": "Agencia de Meta Ads para tiendas online: campañas de Facebook e Instagram, creatividades, catálogo y API de Conversiones. Auditoría gratis.",
+   "h1": "Agencia de Meta Ads para tiendas online",
+   "intro": "Creamos, lanzamos y mejoramos tus campañas de Facebook e Instagram cada semana. Medimos con los pedidos de tu tienda, y si lo que frena la venta es la página o el envío, también lo arreglamos.",
+   "blocks": [
+    {
+     "h2": "Qué incluye la gestión de Meta Ads",
+     "items": [
+      "Estrategia por país, producto y margen",
+      "Campañas de captación, catálogo dinámico y retargeting",
+      "Creatividades: imágenes y vídeos cortos de producto",
+      "Píxel de Meta y API de Conversiones bien configurados",
+      "Catálogo de productos sincronizado con tu tienda",
+      "Pruebas A/B de anuncios y audiencias",
+      "Informe mensual claro y avisos por WhatsApp"
+     ]
+    },
+    {
+     "h2": "Creatividades incluidas",
+     "para": "Preparamos imágenes y vídeos cortos con tu producto: detalle, uso real, respuesta a una duda y oferta. Probamos ideas distintas, no el mismo anuncio con otro color de fondo."
+    }
+   ],
+   "signs": {
+    "h2": "¿Te suena alguna de estas?",
+    "items": [
+     "Tienes clics y visitas, pero casi ningún pedido",
+     "Meta dice que vendes y Shopify dice otra cosa",
+     "Un anuncio funcionaba y ha dejado de hacerlo",
+     "Cambias la campaña cada dos días y nunca sale de la fase de aprendizaje"
+    ]
+   },
+   "method": {
+    "h2": "Cómo trabajamos tus campañas",
+    "steps": [
+     [
+      "Medición",
+      "Revisamos el píxel, la API de Conversiones y la deduplicación. Cada compra tiene que llegar una vez, con su importe y su moneda."
+     ],
+     [
+      "Catálogo y página",
+      "Comprobamos que precio, tallas y stock del anuncio coinciden con la ficha, y que se puede comprar sin tropiezos desde el móvil."
+     ],
+     [
+      "Campañas simples",
+      "Pocas campañas con presupuesto suficiente aprenden mejor que muchas pequeñas. Separamos solo lo que tiene un motivo: país, margen o tipo de producto."
+     ],
+     [
+      "Revisión semanal",
+      "Leemos los datos con los pedidos de tu tienda al lado. A veces la mejor decisión de la semana es no tocar nada."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿Qué hace una agencia de Facebook Ads?",
+     "Planifica, crea y optimiza tus anuncios de Facebook e Instagram para vender más con el mismo presupuesto. En Grow Nest también configuramos la medición, el catálogo y las creatividades."
+    ],
+    [
+     "¿Facebook Ads y Meta Ads son lo mismo?",
+     "Sí. Meta Ads es el nombre actual de la plataforma que publica tus anuncios en Facebook, Instagram, Messenger y el resto de apps de Meta."
+    ],
+    [
+     "¿Cuánto cuesta anunciarse en Facebook e Instagram?",
+     "Meta no tiene una tarifa fija. Tú decides el presupuesto diario y Meta cobra por impresiones o clics. En la auditoría te recomendamos un presupuesto según tu margen y tus objetivos."
+    ],
+    [
+     "¿Cuánto cobra Grow Nest por gestionar Meta Ads?",
+     "Depende de los mercados, las campañas y las creatividades que necesites. Te damos un precio cerrado después de la auditoría."
+    ],
+    [
+     "¿Cuánto tardan en verse los resultados?",
+     "Los primeros datos llegan en 7 a 14 días. Hacia los 30 días ya se ve con claridad qué funciona."
+    ],
+    [
+     "¿Hay permanencia?",
+     "No. Después de la puesta en marcha, el servicio es mes a mes."
+    ],
+    [
+     "¿Garantizáis ventas?",
+     "No. La publicidad es probar y aprender. Garantizamos el trabajo, informes claros y consejos honestos sobre lo que funciona y lo que no."
+    ]
+   ],
+   "cta": "Pide tu auditoría de Meta Ads gratis",
+   "related": [
+    "audit",
+    "google"
+   ],
+   "guides": [
+    "clics-pero-no-ventas",
+    "por-que-meta-y-shopify-no-muestran-las-mismas-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Meta Ads agency",
+   "service": "Meta Ads (Facebook and Instagram) management for ecommerce",
+   "label": "Meta Ads",
+   "title": "Meta Ads Agency for Ecommerce: Facebook & Instagram | Grow Nest",
+   "desc": "Meta Ads agency for online stores: Facebook and Instagram campaigns, creatives, catalogue and Conversions API. Free audit.",
+   "h1": "Meta Ads agency for online stores",
+   "intro": "We build, launch and improve your Facebook and Instagram campaigns every week. We measure against your store's orders, and if the page or the delivery is holding sales back, we fix that too.",
+   "blocks": [
+    {
+     "h2": "What our Meta Ads management includes",
+     "items": [
+      "Strategy by country, product and margin",
+      "Prospecting, dynamic catalogue and retargeting campaigns",
+      "Creatives: images and short product videos",
+      "Meta Pixel and Conversions API set up properly",
+      "Product catalogue synced with your store",
+      "A/B tests of ads and audiences",
+      "A clear monthly report and WhatsApp updates"
+     ]
+    },
+    {
+     "h2": "Creatives included",
+     "para": "We prepare images and short videos with your product: detail, real use, an answer to a doubt, and the offer. We test different ideas, not the same ad with another background colour."
+    }
+   ],
+   "signs": {
+    "h2": "Does any of this sound familiar?",
+    "items": [
+     "You get clicks and visits but hardly any orders",
+     "Meta says you're selling and Shopify says otherwise",
+     "An ad used to work and has stopped",
+     "You change the campaign every two days and it never leaves the learning phase"
+    ]
+   },
+   "method": {
+    "h2": "How we work on your campaigns",
+    "steps": [
+     [
+      "Tracking",
+      "We check the pixel, the Conversions API and deduplication. Each purchase has to arrive once, with its value and currency."
+     ],
+     [
+      "Catalogue and page",
+      "We check that price, sizes and stock in the ad match the product page, and that buying on a phone is smooth."
+     ],
+     [
+      "Simple campaigns",
+      "A few campaigns with enough budget learn better than many small ones. We only split for a reason: country, margin or product type."
+     ],
+     [
+      "Weekly review",
+      "We read the data next to your store's orders. Sometimes the best decision of the week is to touch nothing."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "What does a Facebook Ads agency do?",
+     "It plans, creates and optimises your Facebook and Instagram ads so they sell more on the same budget. At Grow Nest we also set up tracking, the product catalogue and the creatives."
+    ],
+    [
+     "Are Facebook Ads and Meta Ads the same thing?",
+     "Yes. Meta Ads is the current name of the platform that runs your ads on Facebook, Instagram, Messenger and Meta's other apps."
+    ],
+    [
+     "How much does it cost to advertise on Facebook and Instagram?",
+     "Meta has no fixed price. You set a daily budget and Meta charges for impressions or clicks. In the audit we recommend a budget based on your margin and goals."
+    ],
+    [
+     "How much does Grow Nest charge to manage Meta Ads?",
+     "It depends on the markets, campaigns and creatives you need. We give you a fixed quote after the audit."
+    ],
+    [
+     "How soon will I see results?",
+     "First data arrives in 7 to 14 days. By around 30 days it's clear what works."
+    ],
+    [
+     "Is there a minimum contract?",
+     "No. After the setup period, the service runs month to month."
+    ],
+    [
+     "Do you guarantee sales?",
+     "No. Advertising means testing and learning. We guarantee the work, clear reporting and honest advice about what is and isn't working."
+    ]
+   ],
+   "cta": "Get your free Meta Ads audit",
+   "related": [
+    "audit",
+    "google"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "google": {
+  "es": {
+   "crumb": "Agencia Google Ads",
+   "service": "Gestión de Google Ads y Google Shopping para ecommerce",
+   "title": "Agencia Google Ads y Shopping para Ecommerce | Grow Nest",
+   "desc": "Agencia Google Ads para tiendas online: Google Shopping, Búsqueda, feed de Merchant Center y palabras negativas, con ventas medidas en tu tienda.",
+   "label": "Google Ads",
+   "h1": "Agencia Google Ads para ecommerce",
+   "intro": "Llevamos tus productos a Google Shopping y a la Búsqueda justo cuando alguien los está buscando. Gestionamos campañas de Google Ads para tiendas online en varios países, con medición limpia y revisión semanal.",
+   "blocks": [
+    {
+     "h2": "Qué incluye nuestra gestión de Google Ads",
+     "items": [
+      "Campañas de Google Shopping, Búsqueda, Display y YouTube",
+      "Alta y revisión de Google Merchant Center y del feed de productos",
+      "Campañas por país: Europa, Reino Unido, Estados Unidos y el Golfo",
+      "Limpieza de términos de búsqueda y listas de palabras clave negativas",
+      "GA4 y Google Tag Manager con las conversiones bien definidas",
+      "Informe mensual con ventas reales, no solo clics"
+     ]
+    },
+    {
+     "h2": "Resultados medidos en tu tienda",
+     "para": "Google Ads cuenta las conversiones a su manera. Nosotros contrastamos cada campaña con los pedidos de tu tienda y las UTM, y decidimos el presupuesto con esos datos."
+    }
+   ],
+   "faq": [
+    [
+     "¿Qué es Google Shopping?",
+     "Son los anuncios con foto, precio y nombre de la tienda que aparecen al buscar un producto. Salen del feed de productos de Merchant Center."
+    ],
+    [
+     "¿Google Ads o Meta Ads?",
+     "Google llega a quien ya busca tu producto. Meta crea demanda en quien todavía no lo busca. La mayoría de tiendas necesita los dos."
+    ],
+    [
+     "¿Cuánto tarda Google Ads en dar resultados?",
+     "Los primeros datos llegan en 7 a 14 días. Hacia los 30 días ya se ve qué campañas merecen más presupuesto."
+    ],
+    [
+     "¿Hace falta mucho presupuesto para empezar?",
+     "Hace falta el suficiente para reunir datos. Con pocos productos y un solo país se puede empezar con poco. En la primera consulta, que es gratis, te decimos qué cantidad tiene sentido."
+    ],
+    [
+     "¿Trabajáis con Performance Max?",
+     "Sí, cuando hay medición fiable y conversiones suficientes. Si no, solemos empezar por Shopping estándar, donde se ve mejor qué búsquedas traen ventas."
+    ]
+   ],
+   "cta": "Pide tu propuesta de Google Ads",
+   "related": [
+    "meta",
+    "shopify"
+   ],
+   "signs": {
+    "h2": "Cuándo merece la pena revisar tu cuenta",
+    "items": [
+     "Shopping gasta, pero casi todo se va en dos o tres productos",
+     "Pagas por búsquedas que no tienen nada que ver con lo que vendes",
+     "Google Ads dice que vendes más de lo que ves en Shopify",
+     "Merchant Center tiene productos rechazados o sin mostrar"
+    ]
+   },
+   "method": {
+    "h2": "Cómo trabajamos una cuenta de Google Ads",
+    "steps": [
+     [
+      "Medición",
+      "Comprobamos que cada compra se cuenta una sola vez. Si GA4 y la etiqueta de Google Ads envían la misma venta como conversión principal, el resultado sale inflado y la puja aprende mal."
+     ],
+     [
+      "Feed",
+      "Reescribimos títulos, categorías y atributos. En Shopping no eliges palabras clave: Google decide cuándo mostrarte con lo que dice tu feed."
+     ],
+     [
+      "Estructura",
+      "Separamos productos y países para que el presupuesto no se lo lleve un solo grupo, y cada mercado tenga su objetivo."
+     ],
+     [
+      "Términos de búsqueda",
+      "Cada semana leemos lo que la gente escribió antes de hacer clic. Lo que no encaja pasa a la lista de negativas; lo que vende recibe más espacio."
+     ]
+    ]
+   },
+   "guides": [
+    "por-que-meta-y-shopify-no-muestran-las-mismas-ventas",
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Google Ads agency",
+   "service": "Google Ads and Google Shopping management for ecommerce",
+   "title": "Google Ads & Shopping Agency for Ecommerce | Grow Nest",
+   "desc": "Google Ads agency for online stores: Google Shopping, Search, Merchant Center feed and negative keywords, with sales measured in your store.",
+   "label": "Google Ads",
+   "h1": "Google Ads agency for ecommerce",
+   "intro": "We put your products on Google Shopping and Search right when people are looking for them. We run Google Ads for online stores in several countries, with clean tracking and weekly reviews.",
+   "blocks": [
+    {
+     "h2": "What our Google Ads management includes",
+     "items": [
+      "Google Shopping, Search, Display and YouTube campaigns",
+      "Google Merchant Center and product feed setup and review",
+      "Campaigns by country: Europe, the UK, the US and the Gulf",
+      "Search-term clean-up and negative keyword lists",
+      "GA4 and Google Tag Manager with clearly defined conversions",
+      "A monthly report with real sales, not just clicks"
+     ]
+    },
+    {
+     "h2": "Results measured in your store",
+     "para": "Google Ads counts conversions its own way. We check every campaign against your store's orders and UTMs, and set budgets from that data."
+    }
+   ],
+   "faq": [
+    [
+     "What is Google Shopping?",
+     "The ads with a photo, price and store name that appear when you search for a product. They come from your product feed in Merchant Center."
+    ],
+    [
+     "Google Ads or Meta Ads?",
+     "Google reaches people already searching for your product. Meta creates demand among people who aren't searching yet. Most stores need both."
+    ],
+    [
+     "How long does Google Ads take to work?",
+     "First data arrives in 7 to 14 days. By around 30 days you can see which campaigns deserve more budget."
+    ],
+    [
+     "Do I need a big budget to start?",
+     "You need enough to gather data. With few products and one country you can start small. In the first consultation, which is free, we tell you what amount makes sense."
+    ],
+    [
+     "Do you use Performance Max?",
+     "Yes, when tracking is reliable and there are enough conversions. If not, we usually start with standard Shopping, where it's easier to see which searches bring sales."
+    ]
+   ],
+   "cta": "Get a Google Ads proposal",
+   "related": [
+    "meta",
+    "shopify"
+   ],
+   "signs": {
+    "h2": "When your account is worth a second look",
+    "items": [
+     "Shopping spends, but almost all of it goes on two or three products",
+     "You pay for searches that have nothing to do with what you sell",
+     "Google Ads claims more sales than you see in Shopify",
+     "Merchant Center shows disapproved or hidden products"
+    ]
+   },
+   "method": {
+    "h2": "How we work on a Google Ads account",
+    "steps": [
+     [
+      "Tracking",
+      "We check that every purchase is counted once. If GA4 and the Google Ads tag both send the same sale as a primary conversion, results look inflated and bidding learns from bad data."
+     ],
+     [
+      "Feed",
+      "We rewrite titles, categories and attributes. In Shopping you don't pick keywords: Google decides when to show you from what your feed says."
+     ],
+     [
+      "Structure",
+      "We separate products and countries so one group can't take the whole budget and each market has its own target."
+     ],
+     [
+      "Search terms",
+      "Every week we read what people typed before clicking. What doesn't fit goes on the negative list; what sells gets more room."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "shopify": {
+  "es": {
+   "crumb": "Agencia Shopify",
+   "service": "Desarrollo de tiendas Shopify y Shopify B2B",
+   "title": "Agencia Shopify en España: Tiendas y B2B | Grow Nest",
+   "desc": "Creamos tiendas Shopify rápidas, optimizamos cada página para convertir y montamos venta al por mayor con Shopify B2B nativo.",
+   "label": "Shopify",
+   "h1": "Agencia Shopify en España: tiendas y B2B",
+   "intro": "Creamos y mejoramos tiendas Shopify rápidas que venden en el móvil. Y si vendes al por mayor, lo montamos con Shopify B2B nativo, en la misma tienda y sin apps extra.",
+   "blocks": [
+    {
+     "h2": "Desarrollo de tiendas Shopify",
+     "items": [
+      "Tiendas nuevas y rediseños",
+      "Temas y secciones a medida en Liquid",
+      "Mercados, monedas, impuestos y zonas de envío",
+      "Google Merchant Center y feeds de producto",
+      "Shopify Flow, formularios y facturas con Order Printer",
+      "Velocidad, móvil y checkout",
+      "Optimización de fichas de producto y landing pages para convertir más visitas en pedidos"
+     ]
+    },
+    {
+     "h2": "Shopify B2B para vender al por mayor",
+     "items": [
+      "Cuentas de empresa, listas de precios y precios por cantidad",
+      "Productos solo para mayoristas y envíos B2B propios",
+      "Landing de mayoristas que capta clientes profesionales",
+      "CRM de leads con seguimiento por WhatsApp y email"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "¿Shopify sirve para vender al por mayor?",
+     "Sí. Shopify B2B permite cuentas de empresa, precios propios y pedidos por volumen sin abrir una segunda tienda."
+    ],
+    [
+     "¿Podré editar la tienda yo mismo?",
+     "Sí. Creamos secciones que se editan desde el editor de Shopify, sin tocar código."
+    ],
+    [
+     "¿Trabajáis con WooCommerce?",
+     "Sí, si tu tienda ya funciona en WooCommerce. Para tiendas nuevas recomendamos Shopify."
+    ],
+    [
+     "¿Hacéis migraciones a Shopify?",
+     "Sí. Pasamos productos, clientes y pedidos, y creamos las redirecciones de las direcciones antiguas para que los enlaces sigan funcionando."
+    ],
+    [
+     "¿Necesito Shopify Plus para vender al por mayor?",
+     "Ya no. Desde abril de 2026, los planes Basic, Grow y Advanced incluyen las funciones B2B principales. Plus añade catálogos sin límite, depósitos y pagos parciales."
+    ]
+   ],
+   "cta": "Pide tu propuesta de Shopify",
+   "related": [
+    "b2b",
+    "apps"
+   ],
+   "signs": {
+    "h2": "Lo que suele frenar una tienda Shopify",
+    "items": [
+     "Se ve bien en el ordenador, pero en el móvil cuesta encontrar el botón de comprar",
+     "El coste de envío aparece por sorpresa en el último paso",
+     "Cada cambio pequeño depende de un desarrollador",
+     "Hay una app para cada cosa y la tienda carga lenta"
+    ]
+   },
+   "method": {
+    "h2": "Cómo montamos o mejoramos tu tienda",
+    "steps": [
+     [
+      "Recorrido de compra",
+      "Abrimos la tienda en un móvil y compramos como un cliente: portada, ficha, carrito, envío y pago. Apuntamos cada punto donde dudamos."
+     ],
+     [
+      "Lista por prioridad",
+      "Primero lo que impide comprar, después lo que genera dudas y al final lo estético. La recibes por escrito."
+     ],
+     [
+      "Construcción",
+      "Trabajamos en una copia del tema. Tu tienda sigue vendiendo mientras tanto, y revisas los cambios antes de publicarlos."
+     ],
+     [
+      "Entrega",
+      "Las secciones se editan desde Shopify, sin código. Te explicamos cómo cambiar textos, fotos y ofertas."
+     ]
+    ]
+   },
+   "guides": [
+    "shopify-b2b-sin-plus",
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Shopify agency",
+   "service": "Shopify store development and Shopify B2B",
+   "title": "Shopify Agency in Spain: Stores & B2B | Grow Nest",
+   "desc": "We build fast Shopify stores, optimise every page to convert and set up wholesale with native Shopify B2B.",
+   "label": "Shopify",
+   "h1": "Shopify agency in Spain: stores and B2B",
+   "intro": "We build and improve fast Shopify stores that sell on mobile. If you sell wholesale, we set it up with native Shopify B2B, in the same store and without extra apps.",
+   "blocks": [
+    {
+     "h2": "Shopify store development",
+     "items": [
+      "New stores and redesigns",
+      "Custom themes and Liquid sections",
+      "Markets, currencies, taxes and shipping zones",
+      "Google Merchant Center and product feeds",
+      "Shopify Flow, forms, and Order Printer invoices",
+      "Speed, mobile and checkout",
+      "Product page and landing page optimisation to turn more visits into orders"
+     ]
+    },
+    {
+     "h2": "Shopify B2B for wholesale",
+     "items": [
+      "Company accounts, price lists and volume pricing",
+      "Wholesale-only products and separate B2B shipping rules",
+      "Wholesale landing pages that capture trade leads",
+      "A lead CRM with WhatsApp and email follow-up"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Can Shopify handle wholesale?",
+     "Yes. Shopify B2B gives you company accounts, custom prices and bulk orders without opening a second store."
+    ],
+    [
+     "Will I be able to edit the store myself?",
+     "Yes. We build sections you edit in the Shopify editor, with no code."
+    ],
+    [
+     "Do you work with WooCommerce?",
+     "Yes, if your store already runs on WooCommerce. For new stores we recommend Shopify."
+    ],
+    [
+     "Do you migrate stores to Shopify?",
+     "Yes. We move products, customers and orders, and create redirects from the old addresses so existing links keep working."
+    ],
+    [
+     "Do I need Shopify Plus to sell wholesale?",
+     "Not any more. Since April 2026 the Basic, Grow and Advanced plans include the main B2B features. Plus adds unlimited catalogues, deposits and partial payments."
+    ]
+   ],
+   "cta": "Get a Shopify proposal",
+   "related": [
+    "b2b",
+    "apps"
+   ],
+   "signs": {
+    "h2": "What usually holds a Shopify store back",
+    "items": [
+     "It looks good on a laptop, but on a phone the buy button is hard to find",
+     "The shipping cost turns up as a surprise at the last step",
+     "Every small change needs a developer",
+     "There's an app for everything and the store loads slowly"
+    ]
+   },
+   "method": {
+    "h2": "How we build or improve your store",
+    "steps": [
+     [
+      "Buying walk-through",
+      "We open the store on a phone and buy like a customer: home, product, cart, shipping and payment. We note every point where we hesitate."
+     ],
+     [
+      "Prioritised list",
+      "First what stops people buying, then what makes them doubt, then looks. You get it in writing."
+     ],
+     [
+      "Build",
+      "We work on a copy of the theme. Your store keeps selling meanwhile, and you review changes before they go live."
+     ],
+     [
+      "Handover",
+      "Sections are edited in Shopify, with no code. We show you how to change text, photos and offers."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "b2b": {
+  "es": {
+   "crumb": "Shopify B2B para mayoristas",
+   "service": "Tiendas Shopify B2B y captación de clientes mayoristas",
+   "label": "Shopify B2B",
+   "title": "Shopify B2B para Mayoristas: Tienda y Captación | Grow Nest",
+   "desc": "Montamos tu venta al por mayor en Shopify: precios por cliente, cantidades mínimas, pago a plazo y captación de nuevos clientes profesionales.",
+   "h1": "Shopify B2B para vender al por mayor",
+   "intro": "Tus clientes profesionales entran, ven sus precios y hacen el pedido solos. Montamos la tienda mayorista en Shopify y te ayudamos a llenarla de empresas que compran.",
+   "blocks": [
+    {
+     "h2": "Lo que montamos en tu tienda",
+     "items": [
+      "Cuentas de empresa, con varias sedes y compradores",
+      "Catálogos con precios propios para mayoristas",
+      "Cantidades mínimas, múltiplos y descuentos por volumen",
+      "Pago a plazo, número de pedido del cliente y recordatorios de pago",
+      "Lista de pedido rápido para comprar muchas referencias a la vez",
+      "Formulario de alta para profesionales, con revisión antes de dar acceso"
+     ]
+    },
+    {
+     "h2": "Captación de clientes mayoristas",
+     "items": [
+      "Página de alta que explica condiciones, mínimos y plazos",
+      "Campañas de Meta Ads y Google Ads dirigidas a tiendas y profesionales",
+      "CRM con el estado de cada contacto",
+      "Seguimiento por WhatsApp y email hasta el primer pedido"
+     ]
+    }
+   ],
+   "signs": {
+    "h2": "Cuándo se queda corto el Excel",
+    "items": [
+     "Recibes pedidos por WhatsApp, email y teléfono y alguien los copia a mano",
+     "Cada cliente tiene un precio y solo una persona se los sabe",
+     "Envías el catálogo en PDF y caduca al mes",
+     "Mayoristas y clientes finales compran en dos webs distintas"
+    ]
+   },
+   "method": {
+    "h2": "Cómo lo ponemos en marcha",
+    "steps": [
+     [
+      "Condiciones",
+      "Reunimos precios, mínimos, plazos, zonas de envío e impuestos por tipo de cliente. Es la parte que más errores evita."
+     ],
+     [
+      "Plan de Shopify",
+      "Basic, Grow y Advanced permiten tres catálogos activos. Si necesitas más, depósitos o pagos parciales, te explicamos qué aporta Plus."
+     ],
+     [
+      "Montaje y prueba",
+      "Creamos varias empresas de prueba y hacemos un pedido con cada tipo de precio antes de invitar a nadie."
+     ],
+     [
+      "Traslado de clientes",
+      "Damos de alta a tus clientes actuales, les enviamos el acceso y les explicamos cómo hacer el primer pedido."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿Necesito Shopify Plus?",
+     "Para empezar, no. Desde abril de 2026 las funciones B2B principales están también en Basic, Grow y Advanced, con hasta tres catálogos activos."
+    ],
+    [
+     "¿Puedo vender a particulares y a empresas en la misma tienda?",
+     "Sí. Cada cliente ve sus precios al entrar en su cuenta, y el stock es el mismo para todos."
+    ],
+    [
+     "¿Cómo se trata el IVA de un cliente de otro país de la UE?",
+     "Se puede configurar la exención para empresas con NIF-IVA válido. El criterio fiscal lo marca tu asesoría; nosotros lo dejamos montado en la tienda."
+    ],
+    [
+     "¿Y si mis clientes prefieren seguir pidiendo por WhatsApp?",
+     "Pueden. Tu equipo crea el pedido como borrador y el cliente lo revisa y lo paga desde un enlace."
+    ]
+   ],
+   "cta": "Cuéntanos cómo vendes al por mayor",
+   "related": [
+    "shopify",
+    "apps"
+   ],
+   "guides": [
+    "shopify-b2b-sin-plus"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Shopify B2B wholesale",
+   "service": "Shopify B2B stores and wholesale lead generation",
+   "label": "Shopify B2B",
+   "title": "Shopify B2B for Wholesale: Store & Leads | Grow Nest",
+   "desc": "We set up wholesale on Shopify: prices per customer, minimum quantities, payment terms and new trade customer leads.",
+   "h1": "Shopify B2B for wholesale",
+   "intro": "Your trade customers log in, see their prices and place the order themselves. We build your wholesale store on Shopify and help you fill it with businesses that buy.",
+   "blocks": [
+    {
+     "h2": "What we set up in your store",
+     "items": [
+      "Company accounts with several locations and buyers",
+      "Catalogues with their own wholesale prices",
+      "Minimum quantities, multiples and volume discounts",
+      "Payment terms, customer PO numbers and payment reminders",
+      "A quick order list to buy many references at once",
+      "A trade sign-up form, reviewed before access is given"
+     ]
+    },
+    {
+     "h2": "Finding wholesale customers",
+     "items": [
+      "A sign-up page that explains terms, minimums and lead times",
+      "Meta Ads and Google Ads campaigns aimed at shops and professionals",
+      "A CRM with the status of every contact",
+      "WhatsApp and email follow-up until the first order"
+     ]
+    }
+   ],
+   "signs": {
+    "h2": "When Excel is no longer enough",
+    "items": [
+     "Orders arrive by WhatsApp, email and phone and someone copies them by hand",
+     "Each customer has a price and only one person knows them all",
+     "You send a PDF catalogue that's out of date in a month",
+     "Trade and retail customers buy on two different websites"
+    ]
+   },
+   "method": {
+    "h2": "How we get it running",
+    "steps": [
+     [
+      "Terms",
+      "We gather prices, minimums, payment terms, shipping zones and taxes by customer type. This step prevents the most mistakes."
+     ],
+     [
+      "Shopify plan",
+      "Basic, Grow and Advanced allow three active catalogues. If you need more, deposits or partial payments, we explain what Plus adds."
+     ],
+     [
+      "Build and test",
+      "We create several test companies and place an order with each price type before inviting anyone."
+     ],
+     [
+      "Moving customers over",
+      "We add your current customers, send them access and explain how to place the first order."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Do I need Shopify Plus?",
+     "Not to start. Since April 2026 the main B2B features are also in Basic, Grow and Advanced, with up to three active catalogues."
+    ],
+    [
+     "Can I sell to consumers and businesses in the same store?",
+     "Yes. Each customer sees their own prices after logging in, and stock is shared."
+    ],
+    [
+     "How is VAT handled for a customer in another EU country?",
+     "You can set an exemption for companies with a valid VAT number. Your accountant decides the tax treatment; we set it up in the store."
+    ],
+    [
+     "What if my customers prefer to keep ordering on WhatsApp?",
+     "They can. Your team creates the order as a draft and the customer reviews and pays from a link."
+    ]
+   ],
+   "cta": "Tell us how you sell wholesale",
+   "related": [
+    "shopify",
+    "apps"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "audit": {
+  "es": {
+   "crumb": "Auditoría de Meta Ads gratis",
+   "service": "Auditoría gratuita de Meta Ads para tiendas online",
+   "label": "Auditoría gratis",
+   "title": "Auditoría de Meta Ads Gratis para tu Tienda | Grow Nest",
+   "desc": "Revisamos gratis tu cuenta de Meta Ads, tu medición y tu tienda, y te decimos por escrito qué arreglar primero. Sin permanencia ni compromiso.",
+   "h1": "Auditoría de Meta Ads gratis",
+   "intro": "Si pagas anuncios y no llegan las ventas, te decimos por qué. Miramos la cuenta, la medición y la tienda, y recibes por escrito qué arreglar primero.",
+   "blocks": [
+    {
+     "h2": "Qué revisamos",
+     "items": [
+      "Píxel y API de Conversiones: compras duplicadas, perdidas o sin importe",
+      "Estructura de campañas, presupuesto y fase de aprendizaje",
+      "Anuncios: cuáles gastan, cuáles venden y cuáles se han agotado",
+      "Catálogo: productos rechazados, precios y stock",
+      "Tu ficha de producto, el carrito y el pago desde un móvil",
+      "Envío y devoluciones: lo que el cliente ve antes de pagar"
+     ]
+    },
+    {
+     "h2": "Qué recibes",
+     "para": "Un documento corto con los problemas por orden de importancia, qué haríamos con cada uno y qué puedes arreglar tú sin ayuda. Es tuyo, trabajes con nosotros o no."
+    }
+   ],
+   "signs": {
+    "h2": "Pídela si te pasa esto",
+    "items": [
+     "Llevas semanas con anuncios y no sabes si seguir",
+     "Has subido el presupuesto y las ventas no se han movido",
+     "Otra agencia te enseña gráficos, pero tú no ves los pedidos",
+     "Vas a empezar con Meta Ads y quieres la base bien puesta"
+    ]
+   },
+   "method": {
+    "h2": "Cómo funciona",
+    "steps": [
+     [
+      "Nos escribes",
+      "Por el formulario o por WhatsApp, con el enlace de tu tienda y lo que te preocupa."
+     ],
+     [
+      "Nos das acceso de lectura",
+      "Como partner, desde tu Business Manager. No necesitamos contraseñas y puedes quitar el acceso cuando quieras."
+     ],
+     [
+      "Revisamos",
+      "Comparamos la cuenta con los pedidos reales y hacemos el recorrido de compra desde un móvil."
+     ],
+     [
+      "Te lo explicamos",
+      "Recibes el documento y resolvemos tus dudas en la primera consulta, que también es gratis."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿De verdad es gratis?",
+     "Sí. La auditoría de Meta Ads y la primera consulta no cuestan nada. Si después quieres que llevemos la cuenta, te damos un precio cerrado."
+    ],
+    [
+     "¿Vais a cambiar algo en mi cuenta?",
+     "No. Durante la auditoría solo miramos. Cualquier cambio lo decides tú."
+    ],
+    [
+     "¿Sirve si todavía no hago anuncios?",
+     "Sí. En ese caso revisamos la tienda, la medición y el catálogo para que empieces con la base bien montada."
+    ],
+    [
+     "¿También auditáis Google Ads?",
+     "La auditoría gratuita es la de Meta Ads. Si también usas Google Ads, cuéntanoslo en la consulta y vemos cómo ayudarte."
+    ]
+   ],
+   "cta": "Pide tu auditoría gratis",
+   "related": [
+    "meta",
+    "google"
+   ],
+   "guides": [
+    "clics-pero-no-ventas",
+    "por-que-meta-y-shopify-no-muestran-las-mismas-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Free Meta Ads audit",
+   "service": "Free Meta Ads audit for online stores",
+   "label": "Free audit",
+   "title": "Free Meta Ads Audit for Your Online Store | Grow Nest",
+   "desc": "We review your Meta Ads account, tracking and store for free, and tell you in writing what to fix first. No contract, no obligation.",
+   "h1": "Free Meta Ads audit",
+   "intro": "If you're paying for ads and sales aren't coming, we tell you why. We look at the account, the tracking and the store, and you get what to fix first in writing.",
+   "blocks": [
+    {
+     "h2": "What we check",
+     "items": [
+      "Pixel and Conversions API: duplicate, missing or valueless purchases",
+      "Campaign structure, budget and learning phase",
+      "Ads: which spend, which sell and which are worn out",
+      "Catalogue: disapproved products, prices and stock",
+      "Your product page, cart and payment on a phone",
+      "Shipping and returns: what the customer sees before paying"
+     ]
+    },
+    {
+     "h2": "What you get",
+     "para": "A short document with the problems in order of importance, what we'd do about each and what you can fix without help. It's yours whether you work with us or not."
+    }
+   ],
+   "signs": {
+    "h2": "Ask for it if this is you",
+    "items": [
+     "You've run ads for weeks and don't know whether to carry on",
+     "You raised the budget and sales didn't move",
+     "Another agency shows you charts, but you don't see the orders",
+     "You're about to start with Meta Ads and want a solid base"
+    ]
+   },
+   "method": {
+    "h2": "How it works",
+    "steps": [
+     [
+      "You write to us",
+      "Through the form or on WhatsApp, with your store link and what worries you."
+     ],
+     [
+      "You give us view access",
+      "As a partner, from your Business Manager. We don't need passwords and you can remove access whenever you like."
+     ],
+     [
+      "We review",
+      "We compare the account with real orders and go through the purchase on a phone."
+     ],
+     [
+      "We explain it",
+      "You get the document and we answer your questions in the first consultation, which is also free."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Is it really free?",
+     "Yes. The Meta Ads audit and the first consultation cost nothing. If you then want us to run the account, we give you a fixed price."
+    ],
+    [
+     "Will you change anything in my account?",
+     "No. During the audit we only look. Any change is your decision."
+    ],
+    [
+     "Is it useful if I'm not advertising yet?",
+     "Yes. In that case we check the store, tracking and catalogue so you start on a solid base."
+    ],
+    [
+     "Do you also audit Google Ads?",
+     "The free audit covers Meta Ads. If you use Google Ads too, tell us in the consultation and we'll see how to help."
+    ]
+   ],
+   "cta": "Get your free audit",
+   "related": [
+    "meta",
+    "google"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "whatsapp": {
+  "es": {
+   "crumb": "WhatsApp marketing",
+   "service": "WhatsApp marketing y WhatsApp Business API para ecommerce",
+   "title": "Agencia WhatsApp Marketing para Ecommerce | Grow Nest",
+   "desc": "WhatsApp Business API conectado a tu tienda: carritos recuperados, avisos de pedido y envío, y campañas que se leen.",
+   "label": "WhatsApp marketing",
+   "h1": "Agencia de WhatsApp marketing para ecommerce",
+   "intro": "Conectamos la API de WhatsApp Business a tu tienda y automatizamos los mensajes que recuperan ventas y ahorran trabajo a tu equipo. Mensajes que tus clientes sí abren.",
+   "blocks": [
+    {
+     "h2": "Qué automatizamos en WhatsApp",
+     "items": [
+      "Alta de WhatsApp Business API y aprobación de plantillas",
+      "Recuperación de carritos y checkouts abandonados",
+      "Confirmación de pedido, envío y entrega",
+      "Avisos de vuelta al stock",
+      "Campañas a listas grandes de clientes",
+      "Bandeja compartida para tu equipo"
+     ]
+    },
+    {
+     "h2": "Cómo recuperamos un carrito abandonado",
+     "flow": [
+      "El cliente deja productos en el carrito sin pagar.",
+      "Recibe un WhatsApp con su carrito y un enlace directo para terminar la compra.",
+      "Si no compra, le llega un segundo recordatorio más tarde."
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "¿Qué es la API de WhatsApp Business?",
+     "Es la versión oficial de WhatsApp para empresas. Permite enviar mensajes automáticos desde tu tienda con plantillas aprobadas por Meta."
+    ],
+    [
+     "¿Puedo escribir a todos mis clientes por WhatsApp?",
+     "Solo a los que han dado su consentimiento. Te ayudamos a recogerlo en el checkout y en tus formularios."
+    ],
+    [
+     "¿Funciona con Shopify?",
+     "Sí. Conectamos WhatsApp a los eventos de tu tienda: carrito, pedido, envío y entrega."
+    ],
+    [
+     "¿Pierdo mi WhatsApp actual al pasar a la API?",
+     "Depende de cómo se conecte el número. Antes de tocar nada revisamos las opciones contigo, incluida la de usar un número nuevo."
+    ],
+    [
+     "¿Cuánto cuesta enviar mensajes?",
+     "Meta cobra por mensaje de plantilla, según el país y el tipo. Te pasamos la tarifa vigente de tus mercados antes de lanzar la primera campaña."
+    ]
+   ],
+   "cta": "Pide tu propuesta de WhatsApp",
+   "related": [
+    "email",
+    "envios"
+   ],
+   "signs": {
+    "h2": "Cuándo tiene sentido usar WhatsApp",
+    "items": [
+     "Tus clientes ya te escriben por WhatsApp para preguntar por su pedido",
+     "Muchos carritos se quedan sin pagar y el email no los recupera",
+     "Tu equipo copia y pega los mismos mensajes cada día",
+     "Los paquetes vuelven porque el cliente no vio el aviso"
+    ]
+   },
+   "method": {
+    "h2": "Cómo lo ponemos en marcha",
+    "steps": [
+     [
+      "Número y verificación",
+      "Damos de alta la API oficial y revisamos el número, el nombre visible y la cuenta de empresa en Meta."
+     ],
+     [
+      "Consentimiento",
+      "Añadimos la casilla de WhatsApp en el checkout y en tus formularios. Sin permiso claro no se envía ninguna campaña."
+     ],
+     [
+      "Plantillas",
+      "Escribimos los mensajes en el idioma de cada cliente y los enviamos a aprobación de Meta."
+     ],
+     [
+      "Conexión y prueba",
+      "Hacemos un pedido real de prueba y comprobamos que cada aviso sale una vez, a la hora correcta y con el enlace bueno."
+     ]
+    ]
+   },
+   "guides": [
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "WhatsApp marketing",
+   "service": "WhatsApp marketing and WhatsApp Business API for ecommerce",
+   "title": "WhatsApp Marketing Agency for Ecommerce | Grow Nest",
+   "desc": "WhatsApp Business API connected to your store: recovered carts, order and delivery updates, and campaigns people read.",
+   "label": "WhatsApp marketing",
+   "h1": "WhatsApp marketing agency for ecommerce",
+   "intro": "We connect the WhatsApp Business API to your store and automate the messages that recover sales and save your team time. Messages your customers actually open.",
+   "blocks": [
+    {
+     "h2": "What we automate on WhatsApp",
+     "items": [
+      "WhatsApp Business API setup and template approval",
+      "Abandoned cart and checkout recovery",
+      "Order, shipping and delivery updates",
+      "Back-in-stock alerts",
+      "Campaigns to large customer lists",
+      "A shared inbox for your team"
+     ]
+    },
+    {
+     "h2": "How we recover an abandoned cart",
+     "flow": [
+      "The customer leaves products in the cart without paying.",
+      "They get a WhatsApp message with their cart and a direct link to finish buying.",
+      "If they don't buy, a second reminder arrives later."
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "What is the WhatsApp Business API?",
+     "The official version of WhatsApp for businesses. It sends automatic messages from your store using templates approved by Meta."
+    ],
+    [
+     "Can I message all my customers on WhatsApp?",
+     "Only those who have given consent. We help you collect it at checkout and in your forms."
+    ],
+    [
+     "Does it work with Shopify?",
+     "Yes. We connect WhatsApp to your store's events: cart, order, shipping and delivery."
+    ],
+    [
+     "Will I lose my current WhatsApp if I move to the API?",
+     "It depends on how the number is connected. Before touching anything we go through the options with you, including using a new number."
+    ],
+    [
+     "How much do messages cost?",
+     "Meta charges per template message, by country and type. We give you the current rates for your markets before the first campaign."
+    ]
+   ],
+   "cta": "Get a WhatsApp proposal",
+   "related": [
+    "email",
+    "envios"
+   ],
+   "signs": {
+    "h2": "When WhatsApp makes sense",
+    "items": [
+     "Customers already message you on WhatsApp to ask about their order",
+     "Many carts go unpaid and email doesn't bring them back",
+     "Your team copies and pastes the same messages every day",
+     "Parcels come back because the customer missed the delivery notice"
+    ]
+   },
+   "method": {
+    "h2": "How we set it up",
+    "steps": [
+     [
+      "Number and verification",
+      "We register the official API and check the number, display name and business account in Meta."
+     ],
+     [
+      "Consent",
+      "We add the WhatsApp opt-in to checkout and to your forms. Without clear permission no campaign goes out."
+     ],
+     [
+      "Templates",
+      "We write the messages in each customer's language and submit them to Meta for approval."
+     ],
+     [
+      "Connection and test",
+      "We place a real test order and check that each message goes out once, at the right time and with the right link."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "email": {
+  "es": {
+   "crumb": "Email marketing",
+   "service": "Email marketing y Klaviyo para ecommerce",
+   "title": "Agencia Email Marketing Ecommerce y Klaviyo | Grow Nest",
+   "desc": "Flujos de Klaviyo que venden después del primer pedido, enviados desde un dominio que llega a la bandeja de entrada.",
+   "label": "Email marketing",
+   "h1": "Agencia de email marketing para ecommerce",
+   "intro": "Creamos flujos y campañas en Klaviyo o Shopify Email que siguen vendiendo después del primer pedido. Enviados desde un dominio que llega a la bandeja de entrada, no a spam.",
+   "blocks": [
+    {
+     "h2": "Flujos de email que montamos",
+     "items": [
+      "Bienvenida para nuevos suscriptores",
+      "Carrito y checkout abandonado",
+      "Productos vistos y no comprados",
+      "Post-compra: gracias, reseña y siguiente compra",
+      "Recuperación de clientes inactivos"
+     ]
+    },
+    {
+     "h2": "Qué más incluye",
+     "items": [
+      "Formularios y popups de suscripción",
+      "Segmentos y calendario de campañas",
+      "Entregabilidad: SPF, DKIM, DMARC y dominio de envío propio"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "¿Klaviyo o Shopify Email?",
+     "Shopify Email basta para empezar. Klaviyo es mejor cuando necesitas segmentos avanzados y flujos con varias ramas."
+    ],
+    [
+     "¿Por qué mis emails llegan a spam?",
+     "Casi siempre es la configuración del dominio: SPF, DKIM o DMARC. Lo revisamos y lo corregimos."
+    ],
+    [
+     "¿Podéis trabajar con mi cuenta de Klaviyo actual?",
+     "Sí. Revisamos lo que ya tienes, conservamos lo que funciona y corregimos el resto. La cuenta sigue siendo tuya."
+    ],
+    [
+     "¿Escribís vosotros los correos?",
+     "Sí, en español y en inglés. Tú los apruebas antes de que salgan."
+    ]
+   ],
+   "cta": "Pide tu propuesta de email marketing",
+   "related": [
+    "whatsapp",
+    "shopify"
+   ],
+   "signs": {
+    "h2": "Señales de que tu email puede dar más",
+    "items": [
+     "Solo envías correos cuando hay rebajas",
+     "El flujo de bienvenida es el que traía la plantilla",
+     "Nadie en tu equipo sabe si los correos llegan a la bandeja de entrada",
+     "Quien compró una vez no vuelve a saber de ti"
+    ]
+   },
+   "method": {
+    "h2": "Cómo montamos tu email marketing",
+    "steps": [
+     [
+      "Dominio",
+      "Antes de diseñar nada revisamos SPF, DKIM y DMARC. Un buen correo no sirve si acaba en spam."
+     ],
+     [
+      "Flujos primero",
+      "Empezamos por los automáticos: bienvenida, checkout abandonado y post-compra. Trabajan todos los días sin que nadie pulse enviar."
+     ],
+     [
+      "Segmentos",
+      "Separamos a quien compra a menudo, a quien compró una vez y a quien ya no abre. Cada grupo recibe algo distinto."
+     ],
+     [
+      "Limpieza",
+      "Dejamos de escribir a quien no abre desde hace meses. La lista es más pequeña, pero llega mejor."
+     ]
+    ]
+   },
+   "guides": [
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Email marketing",
+   "service": "Email marketing and Klaviyo for ecommerce",
+   "title": "Email Marketing & Klaviyo Agency for Ecommerce | Grow Nest",
+   "desc": "Klaviyo flows that keep selling after the first order, sent from a domain that reaches the inbox.",
+   "label": "Email marketing",
+   "h1": "Email marketing agency for ecommerce",
+   "intro": "We build Klaviyo or Shopify Email flows and campaigns that keep selling after the first order. Sent from a domain that lands in the inbox, not in spam.",
+   "blocks": [
+    {
+     "h2": "Email flows we build",
+     "items": [
+      "Welcome series for new subscribers",
+      "Abandoned cart and checkout",
+      "Browse abandonment",
+      "Post-purchase: thank you, review and next order",
+      "Win-back for inactive customers"
+     ]
+    },
+    {
+     "h2": "What else is included",
+     "items": [
+      "Signup forms and pop-ups",
+      "Segments and a campaign calendar",
+      "Deliverability: SPF, DKIM, DMARC and your own sending domain"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Klaviyo or Shopify Email?",
+     "Shopify Email is enough to start. Klaviyo is better when you need advanced segments and flows with several branches."
+    ],
+    [
+     "Why do my emails land in spam?",
+     "Almost always it's the domain setup: SPF, DKIM or DMARC. We check it and fix it."
+    ],
+    [
+     "Can you work with my existing Klaviyo account?",
+     "Yes. We review what you have, keep what works and fix the rest. The account stays yours."
+    ],
+    [
+     "Do you write the emails?",
+     "Yes, in Spanish and English. You approve them before they go out."
+    ]
+   ],
+   "cta": "Get an email marketing proposal",
+   "related": [
+    "whatsapp",
+    "shopify"
+   ],
+   "signs": {
+    "h2": "Signs your email could do more",
+    "items": [
+     "You only send emails when there's a sale on",
+     "The welcome flow is the one that came with the template",
+     "Nobody on your team knows whether emails reach the inbox",
+     "People who bought once never hear from you again"
+    ]
+   },
+   "method": {
+    "h2": "How we set up your email marketing",
+    "steps": [
+     [
+      "Domain",
+      "Before designing anything we check SPF, DKIM and DMARC. A good email is no use in the spam folder."
+     ],
+     [
+      "Flows first",
+      "We start with the automatic ones: welcome, abandoned checkout and post-purchase. They work every day without anyone pressing send."
+     ],
+     [
+      "Segments",
+      "We separate frequent buyers, one-time buyers and people who no longer open. Each group gets something different."
+     ],
+     [
+      "Clean-up",
+      "We stop writing to people who haven't opened in months. The list is smaller, but it lands better."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "envios": {
+  "es": {
+   "crumb": "Envíos y devoluciones",
+   "service": "Logística de envíos y devoluciones para ecommerce",
+   "title": "Envíos y Devoluciones para Ecommerce | Grow Nest",
+   "desc": "Tarifas, etiquetas, seguimiento diario y alertas de devolución para que cada paquete llegue a su destino.",
+   "label": "Envíos y devoluciones",
+   "h1": "Envíos y devoluciones para ecommerce",
+   "intro": "Nuestro trabajo no acaba en el checkout. Configuramos tarifas, etiquetas y seguimiento para que cada paquete llegue a su destino, y te avisamos antes de que vuelva.",
+   "blocks": [
+    {
+     "h2": "Qué hacemos en logística",
+     "items": [
+      "Tarifas de transportistas y zonas de envío por peso (FedEx, Correos)",
+      "Calculadoras de envío en la tienda y barras de envío gratis por país",
+      "Generación de etiquetas y archivos de envío masivos",
+      "Seguimiento diario de cada pedido, con alertas de paquetes parados",
+      "Recordatorios al cliente para recoger su paquete antes de que se devuelva",
+      "App de escaneo para paquetes de salida y devueltos en el almacén"
+     ]
+    },
+    {
+     "h2": "Menos devoluciones, más pedidos entregados",
+     "para": "Muchos paquetes vuelven porque el cliente no estaba en casa o no sabe que su pedido le espera en la oficina. Nuestro seguimiento detecta esos casos a tiempo y le envía al cliente la dirección de recogida."
+    }
+   ],
+   "faq": [
+    [
+     "¿Con qué transportistas trabajáis?",
+     "FedEx y Correos. Si usas otro, cuéntanoslo y lo revisamos."
+    ],
+    [
+     "¿Sirve también para pedidos de marketplace?",
+     "Sí. Los pedidos de Shopify, TikTok Shop y Amazon se siguen en el mismo sistema."
+    ],
+    [
+     "¿Hacéis vosotros el transporte?",
+     "No. El transporte lo hace tu empresa de mensajería, con tu contrato. Nosotros ponemos el sistema, el seguimiento y los avisos."
+    ],
+    [
+     "¿Puedo usar solo el seguimiento?",
+     "Sí. Se puede empezar por el seguimiento diario y añadir etiquetas y tarifas más adelante."
+    ]
+   ],
+   "cta": "Pide tu propuesta de logística",
+   "related": [
+    "whatsapp",
+    "marketplaces"
+   ],
+   "signs": {
+    "h2": "Dónde se pierde el dinero en los envíos",
+    "items": [
+     "Direcciones incompletas que nadie corrige antes de imprimir la etiqueta",
+     "Paquetes que esperan en la oficina de Correos sin que el cliente lo sepa",
+     "Etiquetas y números de seguimiento copiados a mano",
+     "Devoluciones que llegan al almacén y tardan días en registrarse"
+    ]
+   },
+   "method": {
+    "h2": "Cómo ordenamos tus envíos",
+    "steps": [
+     [
+      "Tarifas",
+      "Revisamos peso, zonas y transportista para que el precio que ve el cliente sea el que pagas tú."
+     ],
+     [
+      "Etiquetas",
+      "Pasamos los pedidos al formato de tu transportista en bloque, sin copiar datos uno a uno."
+     ],
+     [
+      "Seguimiento diario",
+      "Cada día miramos el estado de todos los envíos y separamos los que no se mueven."
+     ],
+     [
+      "Aviso al cliente",
+      "Si un paquete espera recogida o falta un dato, el cliente recibe un mensaje con lo que tiene que hacer y hasta cuándo."
+     ]
+    ]
+   },
+   "guides": [
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Shipping & returns",
+   "service": "Shipping and returns logistics for ecommerce",
+   "title": "Ecommerce Shipping & Returns Management | Grow Nest",
+   "desc": "Rates, labels, daily tracking and return alerts so every parcel reaches its destination.",
+   "label": "Shipping & returns",
+   "h1": "Shipping and returns for ecommerce",
+   "intro": "Our work doesn't stop at checkout. We set up rates, labels and tracking so every parcel arrives, and we warn you before one comes back.",
+   "blocks": [
+    {
+     "h2": "What we do in logistics",
+     "items": [
+      "Carrier rates and weight-based shipping zones (FedEx, Correos)",
+      "Shipping calculators and free-shipping bars by country",
+      "Label generation and bulk shipping files",
+      "Daily tracking of every order, with alerts for stuck parcels",
+      "Reminders that get customers to collect parcels before they're returned",
+      "A warehouse scanning app for outgoing and returned parcels"
+     ]
+    },
+    {
+     "h2": "Fewer returns, more delivered orders",
+     "para": "Many parcels come back because the customer wasn't home or doesn't know the order is waiting at the post office. Our tracking spots these cases in time and sends the customer the pickup address."
+    }
+   ],
+   "faq": [
+    [
+     "Which carriers do you work with?",
+     "FedEx and Correos. If you use another one, tell us and we'll look at it."
+    ],
+    [
+     "Does it work for marketplace orders too?",
+     "Yes. Orders from Shopify, TikTok Shop and Amazon are tracked in the same system."
+    ],
+    [
+     "Do you carry the parcels yourselves?",
+     "No. Your courier does, under your contract. We provide the system, the tracking and the notices."
+    ],
+    [
+     "Can I use only the tracking?",
+     "Yes. You can start with daily tracking and add labels and rates later."
+    ]
+   ],
+   "cta": "Get a shipping proposal",
+   "related": [
+    "whatsapp",
+    "marketplaces"
+   ],
+   "signs": {
+    "h2": "Where shipping loses you money",
+    "items": [
+     "Incomplete addresses nobody fixes before the label is printed",
+     "Parcels waiting at the post office without the customer knowing",
+     "Labels and tracking numbers copied by hand",
+     "Returns that reach the warehouse and take days to be logged"
+    ]
+   },
+   "method": {
+    "h2": "How we put your shipping in order",
+    "steps": [
+     [
+      "Rates",
+      "We check weight, zones and carrier so the price the customer sees matches what you pay."
+     ],
+     [
+      "Labels",
+      "We turn orders into your carrier's format in bulk, with no copying one by one."
+     ],
+     [
+      "Daily tracking",
+      "Every day we look at the status of all shipments and pick out the ones that aren't moving."
+     ],
+     [
+      "Customer notice",
+      "If a parcel is waiting for collection or a detail is missing, the customer gets a message with what to do and by when."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "marketplaces": {
+  "es": {
+   "crumb": "TikTok Shop y Amazon",
+   "service": "Integración de pedidos y fichas de TikTok Shop y Amazon",
+   "title": "Integrar TikTok Shop y Amazon con Shopify | Grow Nest",
+   "desc": "Conectamos TikTok Shop y Amazon con tu tienda: alta, fichas, pedidos, archivos de envío y seguimiento. Sin gestión de anuncios en esas plataformas.",
+   "label": "TikTok Shop y Amazon",
+   "h1": "TikTok Shop y Amazon, conectados a tu tienda",
+   "intro": "Damos de alta tus fichas, pasamos los pedidos a tu sistema y subimos el seguimiento. Es un servicio técnico: no gestionamos anuncios en TikTok ni en Amazon.",
+   "blocks": [
+    {
+     "h2": "TikTok Shop",
+     "items": [
+      "Alta de la tienda, fichas de producto y procesamiento de pedidos",
+      "Archivos de envío y subida del número de seguimiento",
+      "Auditorías de ventas, afiliados y liquidaciones"
+     ]
+    },
+    {
+     "h2": "Amazon",
+     "items": [
+      "Fichas de producto: título, bullets, descripción y palabras clave, también para Amazon.es",
+      "Archivos de envío y seguimiento"
+     ]
+    },
+    {
+     "h2": "Todo bajo el mismo control",
+     "para": "Los pedidos de TikTok Shop y Amazon entran en el mismo sistema de seguimiento de envíos que tu tienda. Ves en un solo sitio qué está en camino, qué está parado y qué vuelve."
+    }
+   ],
+   "faq": [
+    [
+     "¿Podéis adaptar mis fichas de Shopify a Amazon.es?",
+     "Sí. Convertimos tus descripciones de Shopify en fichas de Amazon.es en español: título, bullets, descripción y palabras clave."
+    ],
+    [
+     "¿Revisáis lo que me paga TikTok Shop?",
+     "Sí. Cruzamos pedidos, comisiones de afiliados y liquidaciones para que sepas cuánto ganas de verdad."
+    ],
+    [
+     "¿Gestionáis anuncios en TikTok o Amazon?",
+     "No. Ahí hacemos solo la parte técnica: fichas, pedidos, envíos e integración. Los anuncios los llevamos en Meta y en Google."
+    ]
+   ],
+   "cta": "Cuéntanos qué canales usas",
+   "related": [
+    "envios",
+    "apps"
+   ],
+   "signs": {
+    "h2": "Cuándo te hace falta",
+    "items": [
+     "Entras en tres paneles distintos para preparar los envíos del día",
+     "El stock de un canal no coincide con el de los demás",
+     "Subes los números de seguimiento uno a uno",
+     "No sabes qué queda después de comisiones y afiliados"
+    ]
+   },
+   "method": {
+    "h2": "Cómo hacemos la integración",
+    "steps": [
+     [
+      "Revisión de la cuenta",
+      "Miramos el estado de la tienda, los avisos pendientes y los datos fiscales y de envío."
+     ],
+     [
+      "Fichas",
+      "Adaptamos título, descripción, medidas y fotos a las normas de cada marketplace, en su idioma."
+     ],
+     [
+      "Pedidos y envíos",
+      "Convertimos los pedidos al archivo de tu transportista y devolvemos el seguimiento a cada canal."
+     ],
+     [
+      "Cuadre",
+      "Comparamos pedidos, comisiones y pagos para que los números coincidan."
+     ]
+    ]
+   },
+   "guides": [
+    "shopify-b2b-sin-plus"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "TikTok Shop & Amazon",
+   "service": "TikTok Shop and Amazon order and listing integration",
+   "title": "Connect TikTok Shop & Amazon to Shopify | Grow Nest",
+   "desc": "We connect TikTok Shop and Amazon to your store: setup, listings, orders, shipping files and tracking. No ad management on those platforms.",
+   "label": "TikTok Shop & Amazon",
+   "h1": "TikTok Shop and Amazon, connected to your store",
+   "intro": "We set up your listings, bring orders into your system and upload tracking. This is a technical service: we don't manage ads on TikTok or Amazon.",
+   "blocks": [
+    {
+     "h2": "TikTok Shop",
+     "items": [
+      "Shop setup, product listings and order processing",
+      "Shipping files and tracking number uploads",
+      "Sales, affiliate and settlement audits"
+     ]
+    },
+    {
+     "h2": "Amazon",
+     "items": [
+      "Product listings: title, bullet points, description and keywords, including Amazon.es",
+      "Shipping files and tracking"
+     ]
+    },
+    {
+     "h2": "Everything under one control",
+     "para": "TikTok Shop and Amazon orders go into the same shipment-tracking system as your store. You see in one place what's on the way, what's stuck and what's coming back."
+    }
+   ],
+   "faq": [
+    [
+     "Can you turn my Shopify listings into Amazon.es listings?",
+     "Yes. We turn your Shopify descriptions into Spanish Amazon.es listings: title, bullet points, description and keywords."
+    ],
+    [
+     "Do you check what TikTok Shop pays me?",
+     "Yes. We match orders, affiliate commissions and settlements so you know what you really earn."
+    ],
+    [
+     "Do you manage ads on TikTok or Amazon?",
+     "No. There we only do the technical side: listings, orders, shipping and integration. We run ads on Meta and Google."
+    ]
+   ],
+   "cta": "Tell us which channels you use",
+   "related": [
+    "envios",
+    "apps"
+   ],
+   "signs": {
+    "h2": "When you need it",
+    "items": [
+     "You open three dashboards to prepare the day's shipments",
+     "Stock in one channel doesn't match the others",
+     "You upload tracking numbers one by one",
+     "You don't know what's left after commissions and affiliates"
+    ]
+   },
+   "method": {
+    "h2": "How we do the integration",
+    "steps": [
+     [
+      "Account check",
+      "We look at the shop's status, pending warnings, and tax and shipping details."
+     ],
+     [
+      "Listings",
+      "We adapt title, description, sizes and photos to each marketplace's rules, in its language."
+     ],
+     [
+      "Orders and shipping",
+      "We turn orders into your carrier's file and send tracking back to each channel."
+     ],
+     [
+      "Reconciliation",
+      "We compare orders, commissions and payouts so the numbers match."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "apps": {
+  "es": {
+   "crumb": "Apps a medida",
+   "service": "Desarrollo de apps y dashboards a medida para ecommerce",
+   "title": "Desarrollo de Apps a Medida para Ecommerce | Grow Nest",
+   "desc": "Cuando ninguna app hace lo que necesitas, la creamos: apps web, integraciones y paneles para tu equipo.",
+   "label": "Apps a medida",
+   "h1": "Desarrollo de apps y dashboards a medida para ecommerce",
+   "intro": "Cuando ninguna app hace lo que necesitas, la construimos. Apps web, herramientas internas y paneles conectados a tu tienda Shopify, tus marketplaces y tus transportistas.",
+   "blocks": [
+    {
+     "h2": "Qué construimos",
+     "items": [
+      "Apps web con Next.js y Supabase",
+      "Paneles de pedidos, ventas y devoluciones",
+      "Herramientas de navegador que funcionan sin conexión, sin instalar nada",
+      "Apps de facturación",
+      "Integraciones por API entre Shopify, TikTok Shop, Amazon, transportistas y CRM"
+     ]
+    },
+    {
+     "h2": "Herramientas que ya hemos creado",
+     "items": [
+      "Un sistema que sigue cada envío a diario y avisa de los paquetes parados",
+      "Una app de escaneo de etiquetas para el almacén",
+      "Un convertidor de archivos de envío entre marketplaces",
+      "Un panel de auditoría de ventas de TikTok Shop"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "¿Cuánto tarda una herramienta a medida?",
+     "Depende del alcance. Después de la auditoría te damos un plan por fases, con lo que entregamos en cada una."
+    ],
+    [
+     "¿Se conecta con lo que ya uso?",
+     "Sí. Trabajamos con las APIs de Shopify, marketplaces, transportistas y CRM."
+    ],
+    [
+     "¿De quién es el código?",
+     "Lo dejamos claro en la propuesta antes de empezar, junto con los accesos y el alojamiento."
+    ],
+    [
+     "¿Y si después necesito cambios?",
+     "Los hacemos por fases, igual que la primera versión: qué se cambia, para qué y cuándo está listo."
+    ]
+   ],
+   "cta": "Cuéntanos qué necesitas",
+   "related": [
+    "shopify",
+    "envios"
+   ],
+   "signs": {
+    "h2": "Cuándo conviene una herramienta propia",
+    "items": [
+     "Pagas varias apps y ninguna hace justo lo que necesitas",
+     "Alguien del equipo pasa horas en Excel cada semana",
+     "Los datos viven en sitios que no se hablan entre sí",
+     "Tu forma de trabajar no encaja en una app estándar"
+    ]
+   },
+   "method": {
+    "h2": "Cómo construimos",
+    "steps": [
+     [
+      "El problema, no la app",
+      "Vemos cómo se hace la tarea hoy, con quién y con qué archivos. A veces basta con ordenar lo que ya tienes."
+     ],
+     [
+      "Primera versión",
+      "Entregamos pronto una versión pequeña que resuelve lo principal, para usarla con pedidos reales."
+     ],
+     [
+      "Ajustes",
+      "Tu equipo la prueba y corregimos lo que estorba en el día a día."
+     ],
+     [
+      "Entrega",
+      "Recibes la herramienta, los accesos y una explicación escrita de cómo funciona."
+     ]
+    ]
+   },
+   "guides": [
+    "shopify-b2b-sin-plus"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Custom apps",
+   "service": "Custom apps and dashboards for ecommerce",
+   "title": "Custom Apps & Dashboards for Ecommerce | Grow Nest",
+   "desc": "When no app does what you need, we build it: web apps, integrations and dashboards for your team.",
+   "label": "Custom apps",
+   "h1": "Custom apps and dashboards for ecommerce",
+   "intro": "When no app does what you need, we build it. Web apps, internal tools and dashboards connected to your Shopify store, your marketplaces and your carriers.",
+   "blocks": [
+    {
+     "h2": "What we build",
+     "items": [
+      "Web apps with Next.js and Supabase",
+      "Order, sales and returns dashboards",
+      "Browser tools that work offline, with nothing to install",
+      "Invoicing and billing apps",
+      "API integrations between Shopify, TikTok Shop, Amazon, carriers and CRMs"
+     ]
+    },
+    {
+     "h2": "Tools we have already built",
+     "items": [
+      "A system that tracks every shipment daily and flags stuck parcels",
+      "A label-scanning app for the warehouse",
+      "A shipping-file converter between marketplaces",
+      "A TikTok Shop sales audit dashboard"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "How long does a custom tool take?",
+     "It depends on the scope. After the audit we give you a phased plan with what we deliver in each phase."
+    ],
+    [
+     "Will it connect to what I already use?",
+     "Yes. We work with the APIs of Shopify, marketplaces, carriers and CRMs."
+    ],
+    [
+     "Who owns the code?",
+     "We make that clear in the proposal before starting, along with access and hosting."
+    ],
+    [
+     "What if I need changes later?",
+     "We do them in phases, like the first version: what changes, why, and when it's ready."
+    ]
+   ],
+   "cta": "Tell us what you need",
+   "related": [
+    "shopify",
+    "envios"
+   ],
+   "signs": {
+    "h2": "When your own tool makes sense",
+    "items": [
+     "You pay for several apps and none does quite what you need",
+     "Someone on the team spends hours in Excel every week",
+     "Your data lives in places that don't talk to each other",
+     "The way you work doesn't fit a standard app"
+    ]
+   },
+   "method": {
+    "h2": "How we build",
+    "steps": [
+     [
+      "The problem, not the app",
+      "We see how the task is done today, by whom and with which files. Sometimes tidying up what you have is enough."
+     ],
+     [
+      "First version",
+      "We deliver a small version early that solves the main thing, so you can use it with real orders."
+     ],
+     [
+      "Adjustments",
+      "Your team tries it and we fix what gets in the way day to day."
+     ],
+     [
+      "Handover",
+      "You get the tool, the access details and a written explanation of how it works."
+     ]
+    ]
+   },
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ }
+}
