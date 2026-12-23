@@ -35,7 +35,7 @@ The English guides page appears once the first English guide exists.
 | Service pages text | `src/data/services.json` |
 | About, contact, privacy | `src/data/pages.json` |
 | Addresses, menus, form labels, structured data | `src/lib/site.ts` |
-| Weft theme documentation | `src/content/weft-guide.md` |
+| Twill theme documentation | `src/content/twill-guide.md` |
 | Styles | `src/styles/site.css` |
 | Form sending (Resend) | `api/contact.js` |
 

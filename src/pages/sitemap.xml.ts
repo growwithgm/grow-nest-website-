@@ -29,7 +29,7 @@ export const GET: APIRoute = async () => {
       row(me, mod(g), twin ? ({ [lang]: me, [other]: `${GUIDES[other]}${twin.id}/` } as Record<Lang, string>) : null);
     }
   }
-  row('/weft/', '2026-12-23');
-  row('/weft/support/', '2026-12-23');
+  row('/twill/', '2026-12-23');
+  row('/twill/support/', '2026-12-23');
   return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${rows.join('\n')}\n</urlset>\n`, { headers: { 'Content-Type': 'application/xml' } });
 };
