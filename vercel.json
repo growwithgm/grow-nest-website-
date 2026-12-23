@@ -4,8 +4,10 @@
   "outputDirectory": "dist",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/weft/", "destination": "/twill/", "permanent": true },
-    { "source": "/weft/:path+/", "destination": "/twill/:path+/", "permanent": true },
+    { "source": "/twill/", "destination": "/weftora/", "permanent": false },
+    { "source": "/twill/:path+/", "destination": "/weftora/:path+/", "permanent": false },
+    { "source": "/weft/", "destination": "/weftora/", "permanent": true },
+    { "source": "/weft/:path+/", "destination": "/weftora/:path+/", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/index-es.html", "destination": "/", "permanent": true }
   ],

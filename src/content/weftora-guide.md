@@ -1,9 +1,9 @@
-Twill is a Shopify theme for fashion, hair and skin-care brands that sell to shoppers, to trade
+Weftora is a Shopify theme for fashion, hair and skin-care brands that sell to shoppers, to trade
 buyers, or to both from one store. It has three presets:
 
 | Preset | For | Type and shape |
 |---|---|---|
-| **Twill** | Fashion and clothing | Cormorant headings, Jost body, rounded buttons |
+| **Weftora** | Fashion and clothing | Cormorant headings, Jost body, rounded buttons |
 | **Tress** | Hair care, extensions and wigs | Archivo headings, Instrument Sans body, square corners |
 | **Balm** | Skin care | Instrument Serif headings, Figtree body, soft rounded shapes |
 
@@ -38,7 +38,7 @@ rating, variant picker, size guide, purchase options, buy buttons, description, 
 share and more.
 
 - **Variant picker.** Buttons, dropdowns or swatches. Swatches use, in order: the variant image
-  (when *Theme settings › Swatches › Swatch content* is *Variant image*, as in the Twill preset), Shopify's
+  (when *Theme settings › Swatches › Swatch content* is *Variant image*, as in the Weftora preset), Shopify's
   own swatch for the option value, a color listed under *Swatches › Fallback colors*
   (`Name: #hex`, one per line), and otherwise the value's name as text.
 - **Long options.** Options without swatches that have more than 25 values open as a list with a
@@ -118,7 +118,7 @@ next to* (sizes in all storefront languages, shade and volume by default).
 
 ## 3. Wholesale and B2B
 
-Twill uses Shopify's native B2B objects. Prices, catalogs, quantity rules and volume pricing are
+Weftora uses Shopify's native B2B objects. Prices, catalogs, quantity rules and volume pricing are
 set in Shopify admin; the theme displays them and never stores or changes a price. Everything
 below is shown only to signed-in B2B customers unless a setting says otherwise. Retail shoppers
 get no extra HTML, CSS or JavaScript from these features.
@@ -263,7 +263,7 @@ When data is missing, the block shows nothing.
 On Basic, Grow and Advanced: quantity rules, volume pricing, the quick order list, net payment
 terms, checkout to draft order, reorders and PO numbers all work. Catalogs can be assigned only
 through B2B markets (up to 3). Catalogs assigned to a single company and deposits need Shopify
-Plus. Twill does not depend on any Plus-only feature.
+Plus. Weftora does not depend on any Plus-only feature.
 
 ## 4. Markets, languages and right-to-left
 
@@ -275,7 +275,7 @@ Plus. Twill does not depend on any Plus-only feature.
 
 ## 5. Customer accounts
 
-Twill supports Shopify's customer accounts. With *classic* accounts, the login page shows *Sign in
+Weftora supports Shopify's customer accounts. With *classic* accounts, the login page shows *Sign in
 with Shop* above the email form when Shop sign-in is available on your store (setting on the login
 section). With *new* customer accounts, Shopify hosts sign-in, including Shop.
 
@@ -290,13 +290,13 @@ section). With *new* customer accounts, Shopify hosts sign-in, including Shop.
 
 ## 7. Privacy
 
-Twill does not ship analytics, tracking pixels or third-party scripts. Add tracking through Shopify's
+Weftora does not ship analytics, tracking pixels or third-party scripts. Add tracking through Shopify's
 *Customer events* (pixels) so it respects customer privacy settings. For your own code, use the *Custom Liquid* section or block.
 
 ## 8. Installing and updating
 
-1. **Install.** From the Theme Store, *Add theme* puts Twill in your theme library unpublished.
-   Choose the preset (Twill, Tress or Balm) when you add it, or later under *Theme settings*.
+1. **Install.** From the Theme Store, *Add theme* puts Weftora in your theme library unpublished.
+   Choose the preset (Weftora, Tress or Balm) when you add it, or later under *Theme settings*.
 2. **Preview before publishing.** *Customize* → check the home page, a product, a collection and
    the cart on desktop and mobile → *Publish*.
 3. **Updates.** When a new version is released, Shopify offers it in your theme library. Updating
@@ -358,7 +358,7 @@ Twill does not ship analytics, tracking pixels or third-party scripts. Add track
 
 ## 11. Performance recommendations
 
-- Upload images at least 2000 px wide; Twill serves smaller sizes automatically.
+- Upload images at least 2000 px wide; Weftora serves smaller sizes automatically.
 - Keep the first section on each page light: one hero image, not a video, gives the fastest first
   paint.
 - Every app adds scripts. Remove apps you no longer use.
@@ -381,11 +381,11 @@ Twill does not ship analytics, tracking pixels or third-party scripts. Add track
 
 ## 13. Frequently asked questions
 
-- **Can I use Twill for retail only?** Yes. Wholesale blocks show nothing to shoppers who are not
+- **Can I use Weftora for retail only?** Yes. Wholesale blocks show nothing to shoppers who are not
   B2B contacts.
 - **Do I need apps?** No app is required. Filters use Shopify's free Search & Discovery app; reviews
   appear when a reviews app writes Shopify's standard rating metafield.
-- **Can buyers request a quote?** Quotes need an app from the Shopify App Store. Twill works with
+- **Can buyers request a quote?** Quotes need an app from the Shopify App Store. Weftora works with
   any app that adds an app block to the product page: add the block in the theme editor.
 - **Will switching preset delete my content?** No. Presets change design settings only.
 - **Which Shopify plan do I need for B2B?** Basic, Grow and Advanced support quantity rules, volume
@@ -397,28 +397,28 @@ Twill does not ship analytics, tracking pixels or third-party scripts. Add track
   variant or product, in the same currency as the cart (3.7).
 - **Does the trade minimum stop checkout?** It disables the theme's checkout buttons. A hard stop
   at checkout needs a checkout rules app (3.4).
-- **How do I update Twill?** Online Store › Themes › Twill › the update notice. Updates keep your
+- **How do I update Weftora?** Online Store › Themes › Weftora › the update notice. Updates keep your
   settings; code you edited yourself is not carried over (see 15).
 
 ## 14. Support
 
-**Contact:** the [support form](/twill/support/). Include your store URL (`your-store.myshopify.com`), the theme
-version (Online Store › Themes › Twill › … › Edit theme info) and the steps that show the problem.
+**Contact:** the [support form](/weftora/support/). Include your store URL (`your-store.myshopify.com`), the theme
+version (Online Store › Themes › Weftora › … › Edit theme info) and the steps that show the problem.
 
 **Response time:** a first reply within **two business days** (Monday to Friday).
 
-**Included:** help with Twill's own features, sections, blocks and settings; how Twill works with
+**Included:** help with Weftora's own features, sections, blocks and settings; how Weftora works with
 Shopify features (B2B, Markets, Search & Discovery, selling plans, customer accounts); fixes for
-defects in Twill's code, delivered in a theme update.
+defects in Weftora's code, delivered in a theme update.
 
 **Not included:** design changes beyond the theme settings, custom sections or code changes,
 third-party app setup or app conflicts caused by an app, store content, product data, imagery and
 migration.
 
-See the [support page](/twill/support/) for the full policy.
+See the [support page](/weftora/support/) for the full policy.
 
 ## 15. Editing theme code
 
 **Duplicate the theme before you edit any code** (Online Store › Themes › … › Duplicate) and make
 your changes in the copy. Code edits are not covered by support and are not carried over when you
-update Twill. For custom work, hire a Shopify Partner (https://www.shopify.com/partners/directory).
+update Weftora. For custom work, hire a Shopify Partner (https://www.shopify.com/partners/directory).

@@ -1,18 +1,18 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Hero from '../../../components/Hero.astro';
-const crumbs: [string, string | null][] = [['Home', '/en/'], ['Twill documentation', '/twill/'], ['Support', null]];
+const crumbs: [string, string | null][] = [['Home', '/en/'], ['Weftora documentation', '/weftora/'], ['Support', null]];
 ---
-<Base lang="en" path="/twill/support/" title="Twill theme support | Grow Nest" type="ContactPage" crumbs={crumbs}
-  desc="Contact the makers of the Twill Shopify theme. Send your store URL and what went wrong, and we reply within two business days.">
-  <Hero label="Twill theme support" crumbs={crumbs} crumbLabel="Breadcrumb" h1="How can we help?" lang="en"
+<Base lang="en" path="/weftora/support/" title="Weftora theme support | Grow Nest" type="ContactPage" crumbs={crumbs}
+  desc="Contact the makers of the Weftora Shopify theme. Send your store URL and what went wrong, and we reply within two business days.">
+  <Hero label="Weftora theme support" crumbs={crumbs} crumbLabel="Breadcrumb" h1="How can we help?" lang="en"
     lead="Tell us what is happening in your store. We send a first reply within two business days, Monday to Friday." />
   <section class="sec wrow" aria-label="Support form">
     <div><form class="form" id="support-form" action="/api/contact/" method="POST">
   <div class="f2"><label class="field" for="s-first_name"><span>First name</span><input id="s-first_name" name="first_name" type="text" required autocomplete="given-name"></label><label class="field" for="s-last_name"><span>Last name</span><input id="s-last_name" name="last_name" type="text" required autocomplete="family-name"></label></div>
   <div class="f2"><label class="field" for="s-email"><span>Email</span><input id="s-email" name="email" type="email" required aria-describedby="s-email-h" autocomplete="email"><small class="hint" id="s-email-h">We reply to this address.</small></label><label class="field" for="s-store_url"><span>Store URL</span><input id="s-store_url" name="store_url" type="text" required aria-describedby="s-store_url-h" inputmode="url" placeholder="your-store.myshopify.com"><small class="hint" id="s-store_url-h">Example: your-store.myshopify.com</small></label></div>
   <div class="f2">
-    <label class="field" for="s-preset"><span>Twill preset</span><select id="s-preset" name="preset"><option>Twill</option><option>Tress</option><option>Balm</option><option>Not sure</option></select></label>
+    <label class="field" for="s-preset"><span>Weftora preset</span><select id="s-preset" name="preset"><option>Weftora</option><option>Tress</option><option>Balm</option><option>Not sure</option></select></label>
     <label class="field" for="s-subject"><span>Subject</span><input id="s-subject" name="subject" type="text" required ></label>
   </div>
   <label class="field" for="s-problem"><span>What do you need help with?</span><textarea id="s-problem" name="problem" required placeholder="The page where it happens, the steps to see it, and what you expected."></textarea></label>
@@ -25,9 +25,9 @@ const crumbs: [string, string | null][] = [['Home', '/en/'], ['Twill documentati
 </form></div>
     <aside class="policy">
       <h2>Before you write</h2>
-      <p>Many answers are in the <a href="/twill/">documentation</a>, including <a href="/twill/#12-troubleshooting">troubleshooting</a>.</p>
+      <p>Many answers are in the <a href="/weftora/">documentation</a>, including <a href="/weftora/#12-troubleshooting">troubleshooting</a>.</p>
       <h3>Included</h3>
-      <ul><li>Help with Twill's own features, sections, blocks and settings</li><li>How Twill works with Shopify features such as B2B, Markets and subscriptions</li><li>Fixes for defects in Twill's code, delivered in a theme update</li></ul>
+      <ul><li>Help with Weftora's own features, sections, blocks and settings</li><li>How Weftora works with Shopify features such as B2B, Markets and subscriptions</li><li>Fixes for defects in Weftora's code, delivered in a theme update</li></ul>
       <h3>Not included</h3>
       <ul><li>Design changes beyond the theme settings, custom sections or code changes</li><li>Third-party app setup, or conflicts caused by an app</li><li>Store content, product data, images and migration</li></ul>
       <h3>Urgent problems</h3>
@@ -50,7 +50,7 @@ f.addEventListener('submit',async v=>{
     const r=await fetch('/api/contact/',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
     const o=await r.json().catch(()=>({}));
     if(!r.ok||!o.ok)throw o;
-    location.href='/twill/support/thanks/';
+    location.href='/weftora/support/thanks/';
   }catch(o){
     b.disabled=false;
     say(o&&o.error==='email'?'Check your email address: it looks incomplete.':o&&o.error==='file'?'We can only take PNG, JPG, WebP, GIF or PDF files.':"We couldn't send it. Please write to hello@grownest.pro.",'error');

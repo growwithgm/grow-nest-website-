@@ -1,4 +1,4 @@
-// Sends the website forms (contact pages and Twill support) to hello@grownest.pro through Resend.
+// Sends the website forms (contact pages and Weftora support) to hello@grownest.pro through Resend.
 // Vercel runs this file as a serverless function. It needs one environment variable: RESEND_API_KEY.
 const TO = 'hello@grownest.pro';
 const FROM = 'Grow Nest <hello@grownest.pro>';
@@ -8,12 +8,12 @@ const MAX_FILE = 3 * 1024 * 1024;
 const SUBJECTS = {
   es: 'Nueva solicitud desde grownest.pro',
   en: 'New enquiry from grownest.pro (EN)',
-  support: 'Twill theme support',
+  support: 'Weftora theme support',
 };
 // Only these fields are read; anything else in the request is ignored.
 const FIELDS = {
   contact: { nombre: 'Name', email: 'Email', whatsapp: 'WhatsApp', web: 'Store website', servicios: 'Services', mensaje: 'Message', pagina: 'Page' },
-  support: { first_name: 'First name', last_name: 'Last name', email: 'Email', store_url: 'Store URL', preset: 'Twill preset', subject: 'Subject', problem: 'Problem' },
+  support: { first_name: 'First name', last_name: 'Last name', email: 'Email', store_url: 'Store URL', preset: 'Weftora preset', subject: 'Subject', problem: 'Problem' },
 };
 const REQUIRED = { contact: ['nombre', 'email', 'mensaje'], support: ['first_name', 'last_name', 'email', 'store_url', 'subject', 'problem'] };
 const FILE_TYPES = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/gif': 'gif', 'application/pdf': 'pdf' };
@@ -44,9 +44,9 @@ async function send(message) {
 }
 
 const AUTO_REPLY = [
-  'Thank you for contacting Twill support.',
+  'Thank you for contacting Weftora support.',
   'We have received your request and will send a first reply within two business days (Monday to Friday).',
-  `Meanwhile, the Twill documentation is at ${SITE}/twill/`,
+  `Meanwhile, the Weftora documentation is at ${SITE}/weftora/`,
   'Grow Nest',
 ].join('\n\n');
 
@@ -69,7 +69,7 @@ module.exports = async function handler(req, res) {
   const kind = body.form === 'support' ? 'support' : 'contact';
   // A plain form post (no JavaScript) gets a page back instead of JSON.
   const plain = !String(req.headers['content-type'] || '').includes('application/json');
-  const done = () => (plain && kind === 'support' ? res.redirect(303, '/twill/support/thanks/') : res.status(200).json({ ok: true }));
+  const done = () => (plain && kind === 'support' ? res.redirect(303, '/weftora/support/thanks/') : res.status(200).json({ ok: true }));
 
   // Hidden field that only bots fill: answer as if it worked, send nothing.
   if (text(body._honey, 100)) return done();
@@ -118,7 +118,7 @@ module.exports = async function handler(req, res) {
   }
   if (kind === 'support') {
     // Fixed text only, so the form can't be used to send someone else's words. A failure here doesn't fail the request.
-    await send({ from: FROM, to: [data.email], reply_to: TO, subject: 'We have your Twill support request', text: AUTO_REPLY }).catch((err) => console.error('Auto-reply:', err.message));
+    await send({ from: FROM, to: [data.email], reply_to: TO, subject: 'We have your Weftora support request', text: AUTO_REPLY }).catch((err) => console.error('Auto-reply:', err.message));
   }
   return done();
 };
