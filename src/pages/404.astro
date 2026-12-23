@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { PATHS } from '../lib/site';
+---
+<Base lang="es" path="/404.html" title="Página no encontrada | Grow Nest" desc="Esta página no existe." robots="noindex, follow">
+  <Hero h1="Aquí no hay nada en el escaparate" lead="Esta página no existe o ha cambiado de sitio." scene="contact" lang="es">
+    <div class="acts"><a class="btn btn-g" href="/">Ir al inicio</a><a class="btn btn-o" href={PATHS.contact.es}>Contacto</a></div>
+    <p style="margin-top:22px" lang="en">This page doesn't exist. <a href="/en/">Go to the English home page</a>.</p>
+  </Hero>
+</Base>

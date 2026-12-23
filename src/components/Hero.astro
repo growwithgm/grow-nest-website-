@@ -1,0 +1,20 @@
+---
+import Awning from './Awning.astro';
+import Scene from './Scene.astro';
+const { crumbs, crumbLabel, h1, lead, scene, lang, label } = Astro.props;
+---
+<section class={`wall on-dark ${scene || Astro.slots.has('window') ? '' : 'plain'}`} aria-labelledby="h1">
+  <Awning />
+  <div class="wrap wall-in">
+    <div class="wall-t">
+      {crumbs && <nav aria-label={crumbLabel}><ol class="crumbs">{crumbs.map(([t, h]: [string, string | null]) => <li aria-current={h ? undefined : 'page'}>{h ? <a href={h}>{t}</a> : t}</li>)}</ol></nav>}
+      {label && <p class="kick">{label}</p>}
+      <h1 id="h1">{h1}</h1>
+      <p class="lead">{lead}</p>
+      <slot />
+    </div>
+    {scene && <div class="wall-s"><Scene name={scene} lang={lang} /></div>}
+    {Astro.slots.has('window') && <div class="wall-s"><slot name="window" /></div>}
+  </div>
+</section>
+<div class="ground" aria-hidden="true"></div>

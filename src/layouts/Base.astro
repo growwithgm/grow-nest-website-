@@ -1,0 +1,87 @@
+---
+import '../styles/site.css';
+import gab from '@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2?url';
+import fig from '@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url';
+import Logo from '../components/Logo.astro';
+import { BASE, UI, PATHS, GUIDES, PHONE, EMAIL, LINKEDIN, services, wa, jsonLd, type Seo } from '../lib/site';
+import { guides } from '../lib/guides';
+
+interface Props extends Seo { alt?: { es: string; en: string } | null; robots?: string }
+const p = Astro.props;
+const { lang, path, title, desc, alt = null, robots } = p;
+const u = UI[lang];
+const other = lang === 'es' ? 'en' : 'es';
+// Pages without a translation send the switcher to the other language's home page.
+const langHref = { es: lang === 'es' ? path : alt?.es ?? '/', en: lang === 'en' ? path : alt?.en ?? '/en/' };
+const S = Object.entries(services) as [string, any][];
+const hasGuides = (await guides(lang)).length > 0;
+const nav: [string, string][] = [...(hasGuides ? [[u.guides, GUIDES[lang]] as [string, string]] : []), [u.team, PATHS.about[lang]], [u.contact, PATHS.contact[lang]]];
+const cur = (h: string) => (h === path ? 'page' : undefined);
+const og = `${BASE}/assets/img/og-image.png?v=2`;
+---
+<!doctype html>
+<html lang={u.htmlLang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={desc}>
+<link rel="canonical" href={BASE + path}>
+{robots && <meta name="robots" content={robots}>}
+{alt && <><link rel="alternate" hreflang="es-ES" href={BASE + alt.es}><link rel="alternate" hreflang="en" href={BASE + alt.en}><link rel="alternate" hreflang="x-default" href={BASE + alt.es}></>}
+<meta name="theme-color" content="#0B5D7E">
+<meta property="og:type" content={p.article ? 'article' : 'website'}>
+<meta property="og:locale" content={u.locale}>
+{alt && <meta property="og:locale:alternate" content={u.altLocale}>}
+<meta property="og:site_name" content="Grow Nest">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={desc}>
+<meta property="og:url" content={BASE + path}>
+<meta property="og:image" content={og}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content={u.ogAlt}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={title}>
+<meta name="twitter:description" content={desc}>
+<meta name="twitter:image" content={og}>
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href={gab} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={fig} as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json" is:inline set:html={jsonLd(p)} />
+</head>
+<body>
+<a class="skip" href="#main">{u.skip}</a>
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href={PATHS.home[lang]} aria-label={`Grow Nest, ${u.home.toLowerCase()}`}><Logo height={30} /></a>
+    <nav class="nav" aria-label={u.main}>
+      <details class="drop" data-menu><summary>{u.services}<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></summary>
+        <div class="panel">{S.map(([k, s]) => <a href={PATHS[k][lang]} aria-current={cur(PATHS[k][lang])}>{s[lang].crumb}</a>)}</div></details>
+      {nav.map(([t, h]) => <a href={h} aria-current={cur(h)}>{t}</a>)}
+    </nav>
+    <div class="right">
+      <nav class="lang" aria-label={u.language}>{(['es', 'en'] as const).map((l) => l === lang ? <span aria-current="true">{l.toUpperCase()}</span> : <a href={langHref[l]} hreflang={UI[l].htmlLang} lang={UI[l].htmlLang} aria-label={l === 'es' ? 'ES, español' : 'EN, English'}>{l.toUpperCase()}</a>)}</nav>
+      <a class="btn btn-g top-wa" href={wa(lang)}>WhatsApp</a>
+      <details class="mob" data-menu><summary aria-label={u.menu}><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 6h20M3 13h20M3 20h20" stroke="#0B5D7E" stroke-width="2.8"/></svg></summary>
+        <nav class="sheet" aria-label={u.menu}>{nav.map(([t, h]) => <a class="big" href={h} aria-current={cur(h)}>{t}</a>)}{S.map(([k, s]) => <a href={PATHS[k][lang]} aria-current={cur(PATHS[k][lang])}>{s[lang].crumb}</a>)}</nav></details>
+    </div>
+  </div>
+</header>
+<main id="main"><slot /></main>
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-g">
+      <div><a class="brand" href={PATHS.home[lang]} aria-label={`Grow Nest, ${u.home.toLowerCase()}`}><Logo height={30} /></a><p>{u.blurb}</p></div>
+      <div><h2>{u.contact}</h2><a href={wa(lang)}>WhatsApp: {PHONE}</a><a href={`mailto:${EMAIL}`}>{EMAIL}</a><span>{u.address}</span></div>
+      <div><h2>{u.services}</h2>{S.map(([k, s]) => <a href={PATHS[k][lang]}>{s[lang].crumb}</a>)}</div>
+      <div><h2>Grow Nest</h2>{nav.map(([t, h]) => <a href={h}>{t}</a>)}<a href={`${PATHS.home[lang]}${lang === 'es' ? '#como-trabajamos' : '#how-we-work'}`}>{u.how}</a><a href={LINKEDIN} rel="me noopener">LinkedIn</a></div>
+    </div>
+    <div class="legal"><span>{u.rights}</span><a href={PATHS.privacy[lang]}>{u.privacy}</a><a href={langHref[other]} lang={UI[other].htmlLang}>{other === 'es' ? 'Español' : 'English'}</a></div>
+  </div>
+</footer>
+<script>import '../scripts/site.js';</script>
+</body>
+</html>

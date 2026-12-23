@@ -1,0 +1,12 @@
+---
+import Service from '../views/Service.astro';
+import Info from '../views/Info.astro';
+import { PATHS, services } from '../lib/site';
+
+export function getStaticPaths() {
+  return Object.entries(PATHS).filter(([key]) => key !== 'home').flatMap(([key, p]) =>
+    (['es', 'en'] as const).map((lang) => ({ params: { slug: p[lang].slice(1, -1) }, props: { key, lang } })));
+}
+const { key, lang } = Astro.props;
+---
+{key in services ? <Service id={key} lang={lang} /> : <Info id={key} lang={lang} />}
