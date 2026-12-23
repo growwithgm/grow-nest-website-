@@ -7,5 +7,7 @@ export async function guides(lang: Lang) {
   return all.sort((a, b) => +b.data.date - +a.data.date || a.id.localeCompare(b.id));
 }
 /** Wide tables scroll inside their own box and can be reached with the keyboard. */
-export const wrapTables = (html: string, label: string) =>
-  html.replace(/<table>/g, `<div class="tw" tabindex="0" role="region" aria-label="${label}"><table>`).replace(/<\/table>/g, '</table></div>');
+export const wrapTables = (html: string, label: string) => {
+  let n = 0;
+  return html.replace(/<table>/g, () => `<div class="tw" tabindex="0" role="region" aria-label="${label} ${++n}"><table>`).replace(/<\/table>/g, '</table></div>');
+};
