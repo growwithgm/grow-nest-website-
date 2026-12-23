@@ -1,8 +1,8 @@
 {
  "es": {
-  "title": "Agencia Ecommerce: Meta Ads, Google Ads y Shopify | Grow Nest",
-  "desc": "Agencia para tiendas online: Meta Ads, Google Ads, Shopify, mayoristas, email y envíos en un solo equipo. Auditoría de Meta Ads gratis.",
-  "h1": "Meta Ads, Google Ads y Shopify para que tu tienda venda",
+  "title": "Agencia de Google Ads, Meta Ads y Shopify para Ecommerce | Grow Nest",
+  "desc": "Agencia para tiendas online: Google Ads, Meta Ads, tiendas Shopify D2C y B2B, apps a medida y TikTok Shop. Auditoría de Meta Ads gratis.",
+  "h1": "Google Ads, Meta Ads y Shopify para que tu tienda venda",
   "lead": "Montamos tu tienda, llevamos tus anuncios y arreglamos lo que falla después del clic. Hablas directamente con nuestro equipo.",
   "pain_h2": "¿Qué te está frenando?",
   "pain": [
@@ -27,62 +27,47 @@
     "b2b"
    ],
    [
-    "Me devuelven demasiados paquetes",
-    "Seguimos los envíos y avisamos al cliente antes de que vuelvan.",
-    "envios"
+    "Vendo en TikTok Shop y nada cuadra",
+    "Conectamos stock y pedidos con Shopify y revisamos lo que cobras.",
+    "tiktok"
+   ],
+   [
+    "Mi equipo copia datos a mano",
+    "Programamos la herramienta que falta entre tus sistemas.",
+    "apps"
    ]
   ],
   "svc_h2": "Todo lo que hay en la tienda",
   "svc": [
    [
-    "meta",
-    "Meta Ads",
-    "Campañas en Facebook e Instagram, con creatividades y catálogo."
-   ],
-   [
     "google",
     "Google Ads",
-    "Shopping y Búsqueda, sin pagar por búsquedas que no sirven."
+    "Shopping, Búsqueda y Performance Max. Arreglamos el feed, quitamos las búsquedas que no compran y medimos con tus pedidos."
+   ],
+   [
+    "meta",
+    "Meta Ads",
+    "Campañas en Facebook e Instagram con anuncios, catálogo, píxel y API de Conversiones. Empezamos con una auditoría gratis."
    ],
    [
     "shopify",
-    "Shopify",
-    "Tiendas nuevas, rediseños y secciones a medida."
+    "Shopify D2C",
+    "Tiendas nuevas, rediseños y migraciones para vender directo al consumidor, con secciones que editas tú."
    ],
    [
     "b2b",
-    "Venta a mayoristas",
-    "Shopify B2B con precios por cliente y captación de empresas."
-   ],
-   [
-    "email",
-    "Email marketing",
-    "Flujos de Klaviyo para que el cliente vuelva."
-   ],
-   [
-    "whatsapp",
-    "WhatsApp marketing",
-    "Carritos recuperados y avisos de pedido."
-   ],
-   [
-    "envios",
-    "Envíos y devoluciones",
-    "Etiquetas, seguimiento diario y menos paquetes devueltos."
-   ],
-   [
-    "marketplaces",
-    "TikTok Shop y Amazon",
-    "Pedidos, fichas e integración. No llevamos anuncios ahí."
+    "Shopify B2B",
+    "Venta a mayoristas con precios por cliente, mínimos y pago a plazo, también sin Shopify Plus."
    ],
    [
     "apps",
     "Apps a medida",
-    "Si ninguna app lo resuelve, la programamos."
+    "Apps privadas de Shopify, paneles e integraciones cuando ninguna app hace lo que necesitas."
    ],
    [
-    "meta",
-    "Creatividades",
-    "Imágenes y vídeos cortos para tus anuncios."
+    "tiktok",
+    "TikTok Shop",
+    "Alta, catálogo, stock y pedidos conectados a Shopify. Es un servicio técnico, sin anuncios en TikTok."
    ]
   ],
   "how_h2": "De la primera visita a la mejora de cada semana",
@@ -97,7 +82,7 @@
    ],
    [
     "Lanzamiento",
-    "Montamos campañas, creatividades y medición, y lo comprobamos todo antes de publicar."
+    "Montamos la tienda, las campañas o la herramienta, y lo comprobamos todo antes de publicar."
    ],
    [
     "Mejora semanal",
@@ -115,12 +100,12 @@
    ],
    [
     "Un solo equipo",
-    "para tus anuncios, tu tienda y tus envíos."
+    "para tus anuncios, tu tienda y tus apps."
    ]
   ],
   "team_h2": "El equipo detrás del mostrador",
   "team": [
-   "Ghulam Muhammad, fundador, dirige cada proyecto. Cuando tu tienda necesita un especialista, lo sumamos al equipo.",
+   "Grow Nest, también escrito Grownest, es una agencia para tiendas online. Ghulam Muhammad, fundador, dirige cada proyecto. Cuando tu tienda necesita un especialista, lo sumamos al equipo.",
    "Tú hablas siempre con nosotros, en español o en inglés, y tus cuentas siguen siendo tuyas."
   ],
   "team_link": "Conoce Grow Nest",
@@ -133,8 +118,8 @@
     "Depende de tus mercados, tus campañas y lo que haya que arreglar. Te damos un precio cerrado después de la auditoría. La auditoría de Meta Ads y la primera consulta son gratis."
    ],
    [
-    "¿Solo gestionáis los anuncios?",
-    "No. También creamos y mejoramos la tienda, configuramos la medición y cuidamos los mensajes y los envíos."
+    "¿Qué servicios ofrecéis exactamente?",
+    "Cinco: Google Ads, Meta Ads, tiendas Shopify para consumidores (D2C) y para mayoristas (B2B), apps a medida e integración de TikTok Shop."
    ],
    [
     "¿Hay permanencia?",
@@ -151,6 +136,10 @@
    [
     "¿Trabajáis solo con tiendas de España?",
     "No. Llevamos campañas en Europa, Reino Unido, Estados Unidos, el Golfo y Australia, en español y en inglés."
+   ],
+   [
+    "¿Puedo contratar solo una cosa?",
+    "Sí. Puedes empezar por los anuncios, por la tienda o por una sola integración. Si vemos que el problema está en otra parte, te lo decimos."
    ]
   ],
   "contact_h2": "Pide tu auditoría de Meta Ads gratis",
@@ -158,9 +147,9 @@
   "updated": "2026-12-23"
  },
  "en": {
-  "title": "Ecommerce Agency: Meta Ads, Google Ads & Shopify | Grow Nest",
-  "desc": "Agency for online stores: Meta Ads, Google Ads, Shopify, wholesale, email and shipping in one team. Free Meta Ads audit.",
-  "h1": "Meta Ads, Google Ads and Shopify, so your store sells",
+  "title": "Google Ads, Meta Ads & Shopify Agency for Online Stores | Grow Nest",
+  "desc": "Agency for online stores: Google Ads, Meta Ads, D2C and B2B Shopify stores, custom apps and TikTok Shop. Free Meta Ads audit.",
+  "h1": "Google Ads, Meta Ads and Shopify, so your store sells",
   "lead": "We build your store, run your ads and fix what breaks after the click. You talk directly to our team.",
   "pain_h2": "What's holding you back?",
   "pain": [
@@ -185,62 +174,47 @@
     "b2b"
    ],
    [
-    "Too many parcels come back",
-    "We track shipments and alert the customer before they return.",
-    "envios"
+    "I sell on TikTok Shop and nothing adds up",
+    "We connect stock and orders to Shopify and check what you're paid.",
+    "tiktok"
+   ],
+   [
+    "My team copies data by hand",
+    "We build the missing tool between your systems.",
+    "apps"
    ]
   ],
   "svc_h2": "Everything in the shop",
   "svc": [
    [
-    "meta",
-    "Meta Ads",
-    "Facebook and Instagram campaigns, with creatives and catalogue."
-   ],
-   [
     "google",
     "Google Ads",
-    "Shopping and Search, without paying for useless searches."
+    "Shopping, Search and Performance Max. We fix the feed, cut searches that never buy and measure against your orders."
+   ],
+   [
+    "meta",
+    "Meta Ads",
+    "Facebook and Instagram campaigns with ads, catalogue, pixel and Conversions API. We start with a free audit."
    ],
    [
     "shopify",
-    "Shopify",
-    "New stores, redesigns and custom sections."
+    "Shopify D2C",
+    "New stores, redesigns and migrations for selling direct to consumers, with sections you edit yourself."
    ],
    [
     "b2b",
-    "Wholesale",
-    "Shopify B2B with prices per customer, plus trade leads."
-   ],
-   [
-    "email",
-    "Email marketing",
-    "Klaviyo flows that bring customers back."
-   ],
-   [
-    "whatsapp",
-    "WhatsApp marketing",
-    "Recovered carts and order updates."
-   ],
-   [
-    "envios",
-    "Shipping and returns",
-    "Labels, daily tracking and fewer returned parcels."
-   ],
-   [
-    "marketplaces",
-    "TikTok Shop and Amazon",
-    "Orders, listings and integration. We don't run ads there."
+    "Shopify B2B",
+    "Wholesale with prices per customer, minimums and payment terms, with or without Shopify Plus."
    ],
    [
     "apps",
     "Custom apps",
-    "If no app solves it, we build one."
+    "Private Shopify apps, dashboards and integrations for when no app does what you need."
    ],
    [
-    "meta",
-    "Creatives",
-    "Images and short videos for your ads."
+    "tiktok",
+    "TikTok Shop",
+    "Setup, catalogue, stock and orders connected to Shopify. A technical service, with no TikTok ads."
    ]
   ],
   "how_h2": "From the first visit to every week's improvement",
@@ -255,7 +229,7 @@
    ],
    [
     "Launch",
-    "We set up campaigns, creatives and tracking, and check everything before going live."
+    "We build the store, the campaigns or the tool, and check everything before going live."
    ],
    [
     "Weekly improvement",
@@ -273,12 +247,12 @@
    ],
    [
     "One team",
-    "for your ads, your store and your shipping."
+    "for your ads, your store and your apps."
    ]
   ],
   "team_h2": "The team behind the counter",
   "team": [
-   "Ghulam Muhammad, founder, leads every project. When your store needs a specialist, we bring one into the team.",
+   "Grow Nest, sometimes written Grownest, is an agency for online stores. Ghulam Muhammad, founder, leads every project. When your store needs a specialist, we bring one into the team.",
    "You always talk to us, in Spanish or English, and your accounts stay yours."
   ],
   "team_link": "Meet Grow Nest",
@@ -291,8 +265,8 @@
     "It depends on your markets, your campaigns and what needs fixing. We give you a fixed price after the audit. The Meta Ads audit and the first consultation are free."
    ],
    [
-    "Do you only manage the ads?",
-    "No. We also build and improve the store, set up tracking and look after messages and shipping."
+    "Which services do you offer exactly?",
+    "Five: Google Ads, Meta Ads, Shopify stores for consumers (D2C) and for wholesale (B2B), custom apps and TikTok Shop integration."
    ],
    [
     "Is there a minimum contract?",
@@ -309,6 +283,10 @@
    [
     "Do you only work with stores in Spain?",
     "No. We run campaigns across Europe, the UK, the US, the Gulf and Australia, in Spanish and English."
+   ],
+   [
+    "Can I hire you for just one thing?",
+    "Yes. You can start with the ads, the store or a single integration. If we see the problem is somewhere else, we'll tell you."
    ]
   ],
   "contact_h2": "Get your free Meta Ads audit",

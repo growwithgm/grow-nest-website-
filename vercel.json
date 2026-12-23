@@ -48,6 +48,46 @@
       "source": "/assets/img/apple-touch-icon.png",
       "destination": "/assets/img/icon-tienda-apple.png",
       "permanent": false
+    },
+    {
+      "source": "/whatsapp-marketing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/email-marketing-ecommerce/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/logistica-ecommerce/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/whatsapp-marketing/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/email-marketing/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/shipping-and-returns/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/tiktok-shop-amazon/",
+      "destination": "/integracion-tiktok-shop/",
+      "permanent": true
+    },
+    {
+      "source": "/en/tiktok-shop-amazon/",
+      "destination": "/en/tiktok-shop-integration/",
+      "permanent": true
     }
   ],
   "headers": [

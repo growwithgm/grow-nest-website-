@@ -8,7 +8,7 @@ const schema = z.object({
   description: z.string().max(170),
   date: z.coerce.date(),
   updated: z.coerce.date().optional(),
-  service: z.enum(['meta', 'google', 'shopify', 'b2b', 'audit', 'whatsapp', 'email', 'envios', 'marketplaces', 'apps']),
+  service: z.enum(['google', 'meta', 'shopify', 'b2b', 'apps', 'tiktok', 'audit']),
   translation: z.string().optional(), // slug of the same guide in the other language
   draft: z.boolean().default(false),
 });

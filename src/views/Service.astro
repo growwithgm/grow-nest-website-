@@ -11,19 +11,32 @@ const all = services as any;
 const s = all[id][lang], u = UI[lang], es = lang === 'es', path = PATHS[id][lang];
 // Guides that name this service first, then the ones listed by hand.
 const pool = await guides(lang);
-const list = [...pool.filter((g) => g.data.service === id), ...pool.filter((g) => g.data.service !== id && s.guides?.includes(g.id))].slice(0, 3);
-const pick = ['audit', 'meta', 'google', 'shopify', 'b2b', 'whatsapp', 'email', 'envios', 'marketplaces', 'apps'].indexOf(id);
+const list = [...pool.filter((g) => g.data.service === id), ...pool.filter((g) => g.data.service !== id && s.guides.includes(g.id))].slice(0, 3);
+// Same order as the options of the contact form.
+const pick = ['audit', 'google', 'meta', 'shopify', 'b2b', 'apps', 'tiktok'].indexOf(id);
 const crumbs: [string, string | null][] = [[u.home, PATHS.home[lang]], [s.crumb, null]];
 ---
 <Base lang={lang} path={path} alt={PATHS[id] as any} title={s.title} desc={s.desc} service={s.service} faq={s.faq} crumbs={crumbs}>
   <Hero crumbs={crumbs} crumbLabel={u.crumb} h1={s.h1} lead={s.intro} scene={id} lang={lang}>
     <div class="acts"><a class="btn btn-g" href={es ? '#contacto' : '#contact'}>{s.cta}</a><a class="btn btn-o" href={wa(lang)}>{u.wa}</a></div>
   </Hero>
+  <section class="sec two"><h2>{s.short.h2}</h2><dl class="brief">{s.short.rows.map(([a, b]: string[]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+  <section class="sec cream"><h2>{s.signs.h2}</h2><ul class="signs">{s.signs.items.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul></section>
+  <section class="sec blue on-dark"><h2>{s.scope.h2}</h2><p class="lead" style="margin-top:14px">{s.scope.p}</p>
+    <ul class="tags three">{s.scope.groups.map(([a, items]: [string, string[]]) => <li class="tag"><h3>{a}</h3><ul>{items.map((t) => <li>{t}</li>)}</ul></li>)}</ul></section>
   <div class="sec stack">
-    {s.blocks.map((b: any) => <section class="two"><h2>{b.h2}</h2>{b.items ? <ul class="list">{b.items.map((t: string) => <li>{t}</li>)}</ul> : b.flow ? <ol class="flow">{b.flow.map((t: string) => <li>{t}</li>)}</ol> : <p class="lead">{b.para}</p>}</section>)}
+    {s.deep.map((b: any) => <section class="two"><h2>{b.h2}</h2><div class="deep">
+      {b.p.map((t: string) => <p>{t}</p>)}
+      {b.list && <ul class="list">{b.list.map((t: string) => <li>{t}</li>)}</ul>}
+      {b.cards && <ul class="cards">{b.cards.map(([a, t]: string[]) => <li><h3>{a}</h3><p>{t}</p></li>)}</ul>}
+      {b.table && <div class="tw" tabindex="0" role="region" aria-label={b.h2}><table><thead><tr>{b.table[0].map((t: string) => t ? <th scope="col">{t}</th> : <td />)}</tr></thead><tbody>{b.table.slice(1).map((r: string[]) => <tr>{r.map((t, i) => i === 0 && r.length > 2 ? <th scope="row">{t}</th> : <td>{t}</td>)}</tr>)}</tbody></table></div>}
+      {b.after && <p>{b.after}</p>}
+      {b.link && <p><a class="link" href={PATHS[b.link[0]][lang]}>{b.link[1]}</a></p>}
+      {b.href && <p><a class="link" href={b.href[0]} rel="noopener">{b.href[1]}</a></p>}
+    </div></section>)}
   </div>
-  <section class="sec two cream"><h2>{s.signs.h2}</h2><ul class="list warn">{s.signs.items.map((t: string) => <li>{t}</li>)}</ul></section>
-  <section class="sec"><h2>{s.method.h2}</h2><ol class="steps">{s.method.steps.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
+  <section class="sec greenbg"><h2>{s.method.h2}</h2><ol class="steps">{s.method.steps.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
+  <section class="sec need">{[s.need.yours, s.need.out].map(([h, items]: [string, string[]], i: number) => <div><h2>{h}</h2><ul class={`list ${i && (id !== 'shopify' && id !== 'apps') ? 'no' : ''}`}>{items.map((t) => <li>{t}</li>)}</ul></div>)}</section>
   <Faq title={u.faq} items={s.faq} />
   {list.length > 0 && <section class="sec"><h2>{u.guidesFor}</h2><GuideList items={list} lang={lang} /></section>}
   <section class="sec two" style={list.length ? 'padding-top:0' : ''}><h2>{u.related}</h2><ul class="rows">{s.related.map((k: string) => <li><a href={PATHS[k][lang]} style="grid-template-columns:minmax(0,1fr)"><b>{all[k][lang].crumb}</b><span style="grid-row:2">{all[k][lang].desc}</span></a></li>)}</ul></section>

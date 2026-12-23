@@ -17,7 +17,7 @@ const S = Object.entries(services) as [string, any][];
 const hasGuides = (await guides(lang)).length > 0;
 const nav: [string, string][] = [...(hasGuides ? [[u.guides, GUIDES[lang]] as [string, string]] : []), [u.team, PATHS.about[lang]], [u.contact, PATHS.contact[lang]]];
 const cur = (h: string) => (h === path ? 'page' : undefined);
-const og = `${BASE}/assets/img/og-image.png?v=2`;
+const og = `${BASE}/assets/img/og-image.png?v=3`;
 ---
 <!doctype html>
 <html lang={u.htmlLang}>

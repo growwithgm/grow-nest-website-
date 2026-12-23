@@ -1,81 +1,700 @@
 {
- "meta": {
+ "google": {
   "es": {
-   "crumb": "Agencia Meta Ads",
-   "service": "Gestión de Meta Ads (Facebook e Instagram) para ecommerce",
-   "label": "Meta Ads",
-   "title": "Agencia Meta Ads para Ecommerce: Facebook e Instagram | Grow Nest",
-   "desc": "Agencia de Meta Ads para tiendas online: campañas de Facebook e Instagram, creatividades, catálogo y API de Conversiones. Auditoría gratis.",
-   "h1": "Agencia de Meta Ads para tiendas online",
-   "intro": "Creamos, lanzamos y mejoramos tus campañas de Facebook e Instagram cada semana. Medimos con los pedidos de tu tienda, y si lo que frena la venta es la página o el envío, también lo arreglamos.",
-   "blocks": [
+   "crumb": "Agencia Google Ads",
+   "service": "Gestión de Google Ads y Google Shopping para tiendas online",
+   "title": "Agencia Google Ads para Ecommerce y Shopping | Grow Nest",
+   "desc": "Agencia Google Ads para tiendas online: Shopping, Búsqueda y Performance Max, feed de Merchant Center y ventas medidas en tu tienda. Mes a mes.",
+   "h1": "Agencia Google Ads para ecommerce",
+   "intro": "Llevamos campañas de Shopping, Búsqueda y Performance Max para tiendas online. Arreglamos el feed, quitamos las búsquedas que no compran y medimos con los pedidos de tu tienda.",
+   "cta": "Pide tu propuesta de Google Ads",
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Para quién",
+      "Tiendas online que buscan una agencia SEM que entienda de producto, stock y margen, no solo de clics."
+     ],
+     [
+      "Qué llevamos",
+      "Campañas, feed de productos, Merchant Center, medición e informes."
+     ],
+     [
+      "Cómo se contrata",
+      "Precio cerrado después de revisar tu caso. Tras la puesta en marcha, mes a mes y sin permanencia."
+     ],
+     [
+      "Quién paga los anuncios",
+      "Tú, directamente a Google y desde tu propia cuenta. El presupuesto no pasa por nosotros."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "Qué suele fallar en una cuenta de Google Ads",
+    "items": [
+     [
+      "Dos o tres productos se llevan todo el gasto",
+      "El resto del catálogo no llega a mostrarse. Separamos productos para que cada grupo tenga su presupuesto y su objetivo."
+     ],
+     [
+      "Pagas por búsquedas que no son tuyas",
+      "Tutoriales, segunda mano, otras marcas o productos que no vendes. Se ven en el informe de términos y se excluyen."
+     ],
+     [
+      "Google Ads cuenta más ventas que Shopify",
+      "Suele haber dos conversiones principales para la misma compra, o una acción que no es una venta. Lo ordenamos antes de tocar las pujas."
+     ],
+     [
+      "Merchant Center rechaza productos",
+      "El precio, el stock o los datos del feed no coinciden con la página. Corregimos la causa, no solo el aviso."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "Qué incluye la gestión",
+    "p": "Todo lo que hace falta para que la cuenta funcione, desde el dato del producto hasta el informe.",
+    "groups": [
+     [
+      "Shopping",
+      [
+       "Campañas estándar o Performance Max, según tus datos",
+       "Productos separados por margen, precio o rotación",
+       "Exclusión de los que gastan y no venden"
+      ]
+     ],
+     [
+      "Búsqueda",
+      [
+       "Campañas de marca y de producto por separado",
+       "Anuncios escritos para lo que la persona busca",
+       "Palabras negativas revisadas cada semana"
+      ]
+     ],
+     [
+      "Feed y Merchant Center",
+      [
+       "Títulos, categorías y atributos",
+       "Productos rechazados y avisos de la cuenta",
+       "Países, idiomas y monedas"
+      ]
+     ],
+     [
+      "Medición",
+      [
+       "Etiqueta de Google Ads y Google Tag Manager, sin compras duplicadas",
+       "Conversiones mejoradas y modo de consentimiento",
+       "GA4 y comparación con los pedidos de la tienda"
+      ]
+     ],
+     [
+      "Remarketing",
+      [
+       "Display y YouTube para quien ya te visitó",
+       "Exclusión de compradores recientes cuando tiene sentido"
+      ]
+     ],
+     [
+      "Informes",
+      [
+       "Un informe claro cada mes",
+       "Avisos por WhatsApp cuando algo importa",
+       "Lista de lo que hemos cambiado y por qué"
+      ]
+     ]
+    ]
+   },
+   "deep": [
     {
-     "h2": "Qué incluye la gestión de Meta Ads",
-     "items": [
-      "Estrategia por país, producto y margen",
-      "Campañas de captación, catálogo dinámico y retargeting",
-      "Creatividades: imágenes y vídeos cortos de producto",
-      "Píxel de Meta y API de Conversiones bien configurados",
-      "Catálogo de productos sincronizado con tu tienda",
-      "Pruebas A/B de anuncios y audiencias",
-      "Informe mensual claro y avisos por WhatsApp"
+     "h2": "En Shopping manda el feed",
+     "p": [
+      "En una campaña de Búsqueda eliges palabras clave. En Shopping no: Google lee los datos de tu producto y decide en qué búsquedas mostrarlo. Si el título dice «Modelo Luna», nadie que busque «vestido midi verde de lino» lo va a encontrar.",
+      "Por eso empezamos por el feed. Ponemos delante lo que la gente escribe: tipo de producto, material, color, talla o uso. Google admite hasta 150 caracteres, pero lo importante tiene que estar al principio, porque el anuncio recorta el resto.",
+      "También comprobamos que el precio del feed sea el mismo en la ficha y en el pago, con IVA incluido. Cuando no coincide, Google puede rechazar el producto."
+     ],
+     "list": [
+      "Título con el tipo de producto y sus datos clave",
+      "Código GTIN correcto cuando el producto lo tiene. Inventarlo provoca rechazos",
+      "Variantes de talla y color agrupadas",
+      "Fotos limpias, sin textos ni marcas de agua. Desde el 31 de enero de 2027 Google exigirá un mínimo de 500 × 500 píxeles"
      ]
     },
     {
-     "h2": "Creatividades incluidas",
-     "para": "Preparamos imágenes y vídeos cortos con tu producto: detalle, uso real, respuesta a una duda y oferta. Probamos ideas distintas, no el mismo anuncio con otro color de fondo."
+     "h2": "Shopping estándar, Performance Max o Búsqueda",
+     "p": [
+      "No hay una campaña mejor para todas las tiendas. Depende de cuántas ventas mides al mes y de cuánto control necesitas."
+     ],
+     "table": [
+      [
+       "Campaña",
+       "Cuándo la usamos",
+       "Qué vigilamos"
+      ],
+      [
+       "Shopping estándar",
+       "Cuentas nuevas o con pocos datos, y cuando hay que ver bien qué búsquedas traen ventas",
+       "Términos de búsqueda y reparto del gasto por producto"
+      ],
+      [
+       "Performance Max",
+       "Medición fiable y ventas suficientes para que el sistema aprenda",
+       "Informe de términos, palabras negativas y gasto por canal"
+      ],
+      [
+       "Búsqueda",
+       "Productos con una intención clara y tu propia marca",
+       "Que la marca no esconda el resultado del resto"
+      ]
+     ],
+     "after": "Performance Max ya no es una caja cerrada: hoy se pueden consultar los términos de búsqueda y añadir palabras negativas por campaña. Las usamos."
+    },
+    {
+     "h2": "Cómo sabemos si funciona",
+     "p": [
+      "Google Ads reparte las ventas según su propia atribución. Shopify cuenta pedidos. Los dos números casi nunca son iguales, y no pasa nada mientras sepas por qué.",
+      "Cada mes miramos tres cosas juntas: lo que dice Google Ads, los pedidos que llegan con sus etiquetas de campaña y las ventas totales de la tienda frente a la inversión. Si subimos el gasto y el total no se mueve, lo decimos y cambiamos el plan."
+     ]
     }
    ],
-   "signs": {
-    "h2": "¿Te suena alguna de estas?",
-    "items": [
-     "Tienes clics y visitas, pero casi ningún pedido",
-     "Meta dice que vendes y Shopify dice otra cosa",
-     "Un anuncio funcionaba y ha dejado de hacerlo",
-     "Cambias la campaña cada dos días y nunca sale de la fase de aprendizaje"
-    ]
-   },
    "method": {
-    "h2": "Cómo trabajamos tus campañas",
+    "h2": "Los primeros 30 días y después",
     "steps": [
      [
-      "Medición",
-      "Revisamos el píxel, la API de Conversiones y la deduplicación. Cada compra tiene que llegar una vez, con su importe y su moneda."
+      "Revisión",
+      "Entramos en la cuenta, en Merchant Center y en la tienda. Recibes por escrito qué falla y en qué orden lo arreglaríamos."
      ],
      [
-      "Catálogo y página",
-      "Comprobamos que precio, tallas y stock del anuncio coinciden con la ficha, y que se puede comprar sin tropiezos desde el móvil."
+      "Base",
+      "Medición limpia y feed corregido. Hasta que cada compra se cuenta una sola vez, no subimos presupuesto."
      ],
      [
-      "Campañas simples",
-      "Pocas campañas con presupuesto suficiente aprenden mejor que muchas pequeñas. Separamos solo lo que tiene un motivo: país, margen o tipo de producto."
+      "Lanzamiento",
+      "Pocas campañas, con un objetivo claro por país o grupo de productos."
      ],
      [
-      "Revisión semanal",
-      "Leemos los datos con los pedidos de tu tienda al lado. A veces la mejor decisión de la semana es no tocar nada."
+      "Cada semana",
+      "Leemos términos de búsqueda, movemos presupuesto y quitamos lo que gasta sin vender."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Acceso a Google Ads, Merchant Center y la tienda, con permisos de usuario y sin contraseñas",
+      "Márgenes aproximados por tipo de producto",
+      "Países donde vendes y qué productos te interesa mover"
+     ]
+    ],
+    "out": [
+     "Qué no hacemos",
+     [
+      "Prometer una posición o un número de ventas",
+      "Crear la cuenta a nuestro nombre. Es tuya desde el primer día",
+      "Pagar tus anuncios y refacturarlos con recargo"
      ]
     ]
    },
    "faq": [
     [
-     "¿Qué hace una agencia de Facebook Ads?",
-     "Planifica, crea y optimiza tus anuncios de Facebook e Instagram para vender más con el mismo presupuesto. En Grow Nest también configuramos la medición, el catálogo y las creatividades."
+     "¿Cuánto cuesta una agencia de Google Ads?",
+     "Depende de los países, del tamaño del catálogo y de cómo esté la cuenta. Te damos un precio cerrado después de la primera consulta, que es gratis. La inversión en anuncios va aparte y la pagas tú a Google."
+    ],
+    [
+     "¿Qué presupuesto necesito para empezar?",
+     "El suficiente para reunir datos. Con pocos productos y un solo país se puede empezar con poco. En la primera consulta te decimos qué cantidad tiene sentido, o si todavía no la tiene."
+    ],
+    [
+     "¿Cuánto tarda en dar resultados?",
+     "Los primeros datos útiles llegan en 7 a 14 días. Hacia los 30 días se ve qué productos y qué búsquedas merecen más presupuesto."
+    ],
+    [
+     "¿Google Ads o Meta Ads?",
+     "Google llega a quien ya está buscando tu producto. Meta lo enseña a quien aún no lo busca. Si la gente ya busca lo que vendes, solemos empezar por Google."
+    ],
+    [
+     "¿Qué es Google Shopping?",
+     "Son los anuncios con foto, precio y nombre de la tienda que aparecen al buscar un producto. Salen de los datos que envías a Merchant Center."
+    ],
+    [
+     "¿Podéis arreglar una cuenta de Merchant Center suspendida?",
+     "Revisamos el motivo, corregimos la web y los datos, y preparamos la solicitud de revisión. La decisión final es de Google y nadie puede garantizarla."
+    ],
+    [
+     "¿Hacéis auditorías de Google Ads?",
+     "Sí, como primer paso del trabajo y con presupuesto. La auditoría gratis es la de Meta Ads. La primera consulta también es gratis, y ahí ya vemos si tu cuenta la necesita."
+    ],
+    [
+     "¿Trabajáis con tiendas que no usan Shopify?",
+     "Sí, también con WooCommerce. En otras plataformas lo vemos en la primera consulta."
+    ]
+   ],
+   "related": [
+    "meta",
+    "shopify",
+    "audit"
+   ],
+   "guides": [
+    "por-que-meta-y-shopify-no-muestran-las-mismas-ventas",
+    "clics-pero-no-ventas"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Google Ads agency",
+   "service": "Google Ads and Google Shopping management for online stores",
+   "title": "Google Ads Agency for Ecommerce & Shopping | Grow Nest",
+   "desc": "Google Ads agency for online stores: Shopping, Search and Performance Max, Merchant Center feed fixes and sales measured in your store. Month to month.",
+   "h1": "Google Ads agency for ecommerce",
+   "intro": "We run Shopping, Search and Performance Max campaigns for online stores. We fix the feed, cut the searches that never buy and measure against your store's own orders.",
+   "cta": "Get a Google Ads proposal",
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "Who it's for",
+      "Online stores that want a paid search team who understand products, stock and margin, not just clicks."
+     ],
+     [
+      "What we run",
+      "Campaigns, product feed, Merchant Center, tracking and reports."
+     ],
+     [
+      "How it works",
+      "A fixed price once we've looked at your case. After setup it runs month to month, with no lock-in."
+     ],
+     [
+      "Who pays for the ads",
+      "You do, straight to Google and from your own account. The budget never goes through us."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "What usually goes wrong in a Google Ads account",
+    "items": [
+     [
+      "Two or three products eat the whole budget",
+      "The rest of the catalogue never gets shown. We split products so each group has its own budget and target."
+     ],
+     [
+      "You pay for searches that aren't yours",
+      "Tutorials, second-hand, other brands, things you don't sell. They show up in the search terms report, and we exclude them."
+     ],
+     [
+      "Google Ads counts more sales than Shopify",
+      "Often two primary conversions fire for the same purchase, or one of them isn't a sale at all. We sort that out before touching bids."
+     ],
+     [
+      "Merchant Center rejects products",
+      "Price, stock or feed data don't match the page. We fix the cause, not just the warning."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What's included",
+    "p": "Everything the account needs to work, from the product data to the report.",
+    "groups": [
+     [
+      "Shopping",
+      [
+       "Standard or Performance Max, depending on your data",
+       "Products split by margin, price or turnover",
+       "Products that spend and don't sell excluded"
+      ]
+     ],
+     [
+      "Search",
+      [
+       "Brand and product campaigns kept apart",
+       "Ads written for what the person is looking for",
+       "Negative keywords reviewed every week"
+      ]
+     ],
+     [
+      "Feed and Merchant Center",
+      [
+       "Titles, categories and attributes",
+       "Rejected products and account warnings",
+       "Countries, languages and currencies"
+      ]
+     ],
+     [
+      "Tracking",
+      [
+       "Google Ads tag and Tag Manager, with no duplicate purchases",
+       "Enhanced conversions and Consent Mode",
+       "GA4 checked against store orders"
+      ]
+     ],
+     [
+      "Remarketing",
+      [
+       "Display and YouTube for past visitors",
+       "Recent buyers excluded when it makes sense"
+      ]
+     ],
+     [
+      "Reports",
+      [
+       "One clear report a month",
+       "WhatsApp updates when something matters",
+       "A list of what we changed and why"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "In Shopping, the feed decides",
+     "p": [
+      "In a Search campaign you choose keywords. In Shopping you don't: Google reads your product data and decides which searches to show it for. If the title says “Luna Model”, nobody searching for “green linen midi dress” will find it.",
+      "So we start with the feed. We put first what people type: product type, material, colour, size or use. Google allows up to 150 characters, but the important part has to come first because the ad cuts off the rest.",
+      "We also check that the feed price matches the product page and the checkout, including VAT where it applies. When it doesn't, Google can reject the product."
+     ],
+     "list": [
+      "A title with the product type and its key details",
+      "The right GTIN when the product has one. Made-up codes get products rejected",
+      "Size and colour variants grouped together",
+      "Clean photos with no text or watermarks. From 31 January 2027 Google will enforce a minimum of 500 × 500 pixels"
+     ]
+    },
+    {
+     "h2": "Standard Shopping, Performance Max or Search",
+     "p": [
+      "No campaign type is best for every store. It depends on how many sales you track each month and how much control you need."
+     ],
+     "table": [
+      [
+       "Campaign",
+       "When we use it",
+       "What we watch"
+      ],
+      [
+       "Standard Shopping",
+       "New accounts or little data, and when you need to see which searches sell",
+       "Search terms and spend per product"
+      ],
+      [
+       "Performance Max",
+       "Reliable tracking and enough sales for the system to learn from",
+       "Search terms, negative keywords and spend by channel"
+      ],
+      [
+       "Search",
+       "Products with clear intent, and your own brand",
+       "That brand sales don't hide how the rest is doing"
+      ]
+     ],
+     "after": "Performance Max is no longer a closed box: you can now read its search terms and add negative keywords per campaign. We use both."
+    },
+    {
+     "h2": "How we know it's working",
+     "p": [
+      "Google Ads credits sales by its own attribution. Shopify counts orders. The two numbers rarely match, and that's fine as long as you know why.",
+      "Each month we look at three things together: what Google Ads reports, the orders that arrive with campaign tags, and total store sales against total spend. If we raise the budget and the total doesn't move, we say so and change the plan."
+     ]
+    }
+   ],
+   "method": {
+    "h2": "The first 30 days, and after",
+    "steps": [
+     [
+      "Review",
+      "We go through the account, Merchant Center and the store. You get in writing what's broken and the order we'd fix it in."
+     ],
+     [
+      "Groundwork",
+      "Clean tracking and a corrected feed. Until each purchase counts once, we don't raise the budget."
+     ],
+     [
+      "Launch",
+      "A few campaigns, each with a clear target per country or product group."
+     ],
+     [
+      "Every week",
+      "We read search terms, move budget and cut what spends without selling."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "User access to Google Ads, Merchant Center and the store. No passwords",
+      "Rough margins by product type",
+      "The countries you sell in and the products you want to push"
+     ]
+    ],
+    "out": [
+     "What we don't do",
+     [
+      "Promise a position or a number of sales",
+      "Open the account in our name. It's yours from day one",
+      "Pay for your ads and bill them back with a mark-up"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "How much does a Google Ads agency cost?",
+     "It depends on the countries, the size of the catalogue and the state of the account. We give you a fixed price after the first consultation, which is free. Ad spend is separate, and you pay it to Google."
+    ],
+    [
+     "What budget do I need to start?",
+     "Enough to collect data. With a few products and one country you can start small. In the first consultation we tell you what makes sense, or whether it doesn't yet."
+    ],
+    [
+     "How long until it works?",
+     "The first useful data arrives in 7 to 14 days. At around 30 days you can see which products and searches deserve more budget."
+    ],
+    [
+     "Google Ads or Meta Ads?",
+     "Google reaches people already searching for your product. Meta shows it to people who aren't looking yet. If people already search for what you sell, we usually start with Google."
+    ],
+    [
+     "What is Google Shopping?",
+     "The ads with a photo, price and store name that appear when you search for a product. They come from the data you send to Merchant Center."
+    ],
+    [
+     "Can you fix a suspended Merchant Center account?",
+     "We look into the reason, correct the site and the data, and prepare the review request. The final decision is Google's, and nobody can guarantee it."
+    ],
+    [
+     "Do you do Google Ads audits?",
+     "Yes, as a paid first step. The free audit is the one for Meta Ads. The first consultation is free too, and that's where we see whether your account needs one."
+    ],
+    [
+     "Do you work with stores that aren't on Shopify?",
+     "Yes, WooCommerce too. For other platforms, we look at it in the first consultation."
+    ]
+   ],
+   "related": [
+    "meta",
+    "shopify",
+    "audit"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "meta": {
+  "es": {
+   "crumb": "Agencia Meta Ads",
+   "service": "Gestión de Meta Ads (Facebook e Instagram) para tiendas online",
+   "title": "Agencia Meta Ads para Ecommerce: Facebook e Instagram | Grow Nest",
+   "desc": "Agencia de Meta Ads para tiendas online: campañas de Facebook e Instagram, catálogo, píxel y API de Conversiones. Auditoría gratis y sin permanencia.",
+   "h1": "Agencia de Meta Ads para tiendas online",
+   "intro": "Creamos y mejoramos tus campañas de Facebook e Instagram cada semana. Medimos con los pedidos de tu tienda, no solo con lo que dice Meta, y empezamos con una auditoría gratis.",
+   "cta": "Pide tu auditoría de Meta Ads gratis",
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Para quién",
+      "Tiendas online que quieren vender en Facebook e Instagram, tanto si ya anuncian como si van a empezar."
+     ],
+     [
+      "Qué llevamos",
+      "Estrategia, campañas, anuncios, catálogo, medición e informes."
+     ],
+     [
+      "Cómo se empieza",
+      "Con una auditoría gratis. Después, precio cerrado y servicio mes a mes."
+     ],
+     [
+      "De quién es la cuenta",
+      "Tuya, junto con el píxel, los públicos y el historial. Trabajamos con acceso de partner."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "¿Te suena alguna de estas?",
+    "items": [
+     [
+      "Hay clics y visitas, pero casi ningún pedido",
+      "Miramos primero la página y el pago desde un móvil. Muchas veces el anuncio hace su trabajo y la venta se pierde después."
+     ],
+     [
+      "Meta dice que vendes y Shopify no lo ve",
+      "Comprobamos si la compra se envía dos veces, si falta el importe o si solo es una diferencia de atribución."
+     ],
+     [
+      "Un anuncio funcionaba y ha dejado de hacerlo",
+      "La misma gente lo ha visto demasiadas veces. Preparamos ideas nuevas antes de que el resultado caiga del todo."
+     ],
+     [
+      "Cada cambio empeora las cosas",
+      "Tocar la campaña cada dos días reinicia el aprendizaje. Agrupamos los cambios y dejamos tiempo para leerlos."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "Qué incluye la gestión",
+    "p": "Desde la idea del anuncio hasta el pedido en tu tienda.",
+    "groups": [
+     [
+      "Estrategia",
+      [
+       "Países, productos y margen de cada uno",
+       "Oferta y mensaje para clientes nuevos",
+       "Calendario de lanzamientos y campañas"
+      ]
+     ],
+     [
+      "Campañas",
+      [
+       "Captación de clientes nuevos",
+       "Catálogo dinámico con tus productos",
+       "Retargeting a quien visitó o dejó el carrito"
+      ]
+     ],
+     [
+      "Anuncios",
+      [
+       "Imágenes y vídeos cortos con tu producto",
+       "Textos en español o en inglés",
+       "Pruebas de ideas distintas, no de colores de fondo"
+      ]
+     ],
+     [
+      "Catálogo",
+      [
+       "Productos sincronizados con la tienda",
+       "Rechazos, precios y variantes revisados",
+       "Conjuntos de productos por margen o temporada"
+      ]
+     ],
+     [
+      "Medición",
+      [
+       "Píxel y API de Conversiones",
+       "Una sola compra por pedido, con importe y moneda",
+       "Etiquetas UTM en todos los anuncios"
+      ]
+     ],
+     [
+      "Informes",
+      [
+       "Informe mensual que se entiende",
+       "Avisos por WhatsApp",
+       "Qué hemos probado y qué hemos aprendido"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Pocas campañas, con datos suficientes",
+     "p": [
+      "Meta aprende de cada compra. Según sus propias recomendaciones, un conjunto de anuncios necesita alrededor de 50 conversiones por semana para estabilizarse. Si repartes un presupuesto pequeño entre diez conjuntos, ninguno llega.",
+      "Por eso trabajamos con estructuras sencillas. Separamos solo cuando hay un motivo: otro país, otro margen o un producto que necesita su propio mensaje. Si tu tienda todavía no llega a ese volumen, ajustamos el plan a lo que hay y te lo explicamos."
+     ]
+    },
+    {
+     "h2": "Qué anuncios probamos",
+     "p": [
+      "Un anuncio nuevo no es el mismo con otro color. Probamos razones distintas para comprar y dejamos que los pedidos decidan."
+     ],
+     "table": [
+      [
+       "Idea",
+       "Qué enseña",
+       "Para qué sirve"
+      ],
+      [
+       "Producto en uso",
+       "Cómo queda, cómo funciona, qué tamaño tiene",
+       "Que la persona se lo imagine en su vida"
+      ],
+      [
+       "Respuesta a una duda",
+       "Talla, material, plazo de entrega, cambios",
+       "Quitar el freno antes de llegar a la ficha"
+      ],
+      [
+       "Detalle",
+       "Acabado, tejido, textura, de cerca",
+       "Justificar el precio"
+      ],
+      [
+       "Oferta",
+       "Qué se lleva y hasta cuándo, sin letra pequeña",
+       "Dar un motivo para decidirse ahora"
+      ]
+     ],
+     "after": "El material sale de tu producto real. Te pedimos fotos y vídeos sencillos grabados con el móvil, y te decimos exactamente qué planos hacen falta."
+    },
+    {
+     "h2": "Medir bien antes de gastar más",
+     "p": [
+      "El píxel envía la compra desde el navegador y la API de Conversiones, desde el servidor. Las dos deben llevar el mismo identificador para que Meta las cuente como una. Es de lo primero que comprobamos.",
+      "Con la configuración habitual, Meta se atribuye una venta si la persona hizo clic en los siete días anteriores, o si vio el anuncio o interactuó con él el último día. Shopify usa otra regla. Por eso los números no coinciden, aunque todo esté bien instalado.",
+      "Para decidir el presupuesto miramos las ventas totales de la tienda junto a la inversión total. Es el número que no depende de quién se apunta la venta."
+     ]
+    }
+   ],
+   "method": {
+    "h2": "Cómo trabajamos tus campañas",
+    "steps": [
+     [
+      "Auditoría gratis",
+      "Revisamos cuenta, medición y tienda. Recibes por escrito qué arreglar primero, trabajes con nosotros o no."
+     ],
+     [
+      "Base",
+      "Píxel, API de Conversiones, catálogo y página de producto. Hacemos un pedido de prueba y lo seguimos."
+     ],
+     [
+      "Lanzamiento",
+      "Primeras campañas con varias ideas de anuncio y un presupuesto que acordamos contigo."
+     ],
+     [
+      "Cada semana",
+      "Quitamos lo que no vende, damos más espacio a lo que sí y preparamos los anuncios siguientes."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Acceso de partner a tu Business Manager y de colaborador a la tienda",
+      "Fotos y vídeos de tus productos, aunque sean del móvil",
+      "Márgenes, stock y productos que quieres empujar"
+     ]
+    ],
+    "out": [
+     "Qué no hacemos",
+     [
+      "Garantizar un número de ventas o un ROAS",
+      "Quedarnos con tu cuenta, tu píxel o tus públicos",
+      "Subir el presupuesto sin avisarte"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿Qué hace una agencia de Meta Ads?",
+     "Planifica, crea y mejora tus anuncios de Facebook e Instagram. En Grow Nest eso incluye también el catálogo, la medición y la revisión de la página a la que llega la gente."
     ],
     [
      "¿Facebook Ads y Meta Ads son lo mismo?",
-     "Sí. Meta Ads es el nombre actual de la plataforma que publica tus anuncios en Facebook, Instagram, Messenger y el resto de apps de Meta."
-    ],
-    [
-     "¿Cuánto cuesta anunciarse en Facebook e Instagram?",
-     "Meta no tiene una tarifa fija. Tú decides el presupuesto diario y Meta cobra por impresiones o clics. En la auditoría te recomendamos un presupuesto según tu margen y tus objetivos."
+     "Sí. Meta Ads es el nombre actual de la plataforma con la que se publican anuncios en Facebook, Instagram, Messenger y el resto de apps de Meta."
     ],
     [
      "¿Cuánto cobra Grow Nest por gestionar Meta Ads?",
-     "Depende de los mercados, las campañas y las creatividades que necesites. Te damos un precio cerrado después de la auditoría."
+     "Depende de los países, las campañas y los anuncios que haya que preparar. Te damos un precio cerrado después de la auditoría, que es gratis."
+    ],
+    [
+     "¿Cuánto tengo que invertir en anuncios?",
+     "Meta no tiene una tarifa fija: tú decides el presupuesto y lo pagas directamente a Meta. En la auditoría te recomendamos una cantidad según tu margen y tu precio medio."
+    ],
+    [
+     "¿Quién hace las imágenes y los vídeos?",
+     "Nosotros, como parte de la gestión, a partir de fotos y vídeos de tu producto. Tú apruebas los anuncios antes de publicarlos."
     ],
     [
      "¿Cuánto tardan en verse los resultados?",
-     "Los primeros datos llegan en 7 a 14 días. Hacia los 30 días ya se ve con claridad qué funciona."
+     "Los primeros datos llegan en 7 a 14 días. Hacia los 30 días se ve con claridad qué funciona."
     ],
     [
      "¿Hay permanencia?",
@@ -83,10 +702,9 @@
     ],
     [
      "¿Garantizáis ventas?",
-     "No. La publicidad es probar y aprender. Garantizamos el trabajo, informes claros y consejos honestos sobre lo que funciona y lo que no."
+     "No, y desconfía de quien lo haga. Garantizamos el trabajo, informes claros y consejos honestos sobre lo que funciona y lo que no."
     ]
    ],
-   "cta": "Pide tu auditoría de Meta Ads gratis",
    "related": [
     "audit",
     "google"
@@ -99,91 +717,232 @@
   },
   "en": {
    "crumb": "Meta Ads agency",
-   "service": "Meta Ads (Facebook and Instagram) management for ecommerce",
-   "label": "Meta Ads",
+   "service": "Meta Ads (Facebook and Instagram) management for online stores",
    "title": "Meta Ads Agency for Ecommerce: Facebook & Instagram | Grow Nest",
-   "desc": "Meta Ads agency for online stores: Facebook and Instagram campaigns, creatives, catalogue and Conversions API. Free audit.",
+   "desc": "Meta Ads agency for online stores: Facebook and Instagram campaigns, catalogue, pixel and Conversions API. Free audit, no lock-in.",
    "h1": "Meta Ads agency for online stores",
-   "intro": "We build, launch and improve your Facebook and Instagram campaigns every week. We measure against your store's orders, and if the page or the delivery is holding sales back, we fix that too.",
-   "blocks": [
+   "intro": "We build and improve your Facebook and Instagram campaigns every week. We measure against your store's orders, not just what Meta says, and we start with a free audit.",
+   "cta": "Get your free Meta Ads audit",
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "Who it's for",
+      "Online stores that want to sell on Facebook and Instagram, whether they already advertise or are about to start."
+     ],
+     [
+      "What we run",
+      "Strategy, campaigns, ads, catalogue, tracking and reports."
+     ],
+     [
+      "How it starts",
+      "With a free audit. After that, a fixed price and a month-to-month service."
+     ],
+     [
+      "Who owns the account",
+      "You do, along with the pixel, the audiences and the history. We work through partner access."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "Do any of these sound familiar?",
+    "items": [
+     [
+      "Clicks and visits, but hardly any orders",
+      "We look at the page and the checkout on a phone first. Often the ad does its job and the sale gets lost afterwards."
+     ],
+     [
+      "Meta says you're selling and Shopify can't see it",
+      "We check whether purchases are sent twice, whether the value is missing, or whether it's just an attribution difference."
+     ],
+     [
+      "An ad was working and has stopped",
+      "The same people have seen it too often. We prepare new ideas before results drop away completely."
+     ],
+     [
+      "Every change makes things worse",
+      "Touching the campaign every other day restarts the learning. We group changes and leave time to read them."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What's included",
+    "p": "From the idea for the ad to the order in your store.",
+    "groups": [
+     [
+      "Strategy",
+      [
+       "Countries, products and the margin on each",
+       "Offer and message for new customers",
+       "A calendar for launches and campaigns"
+      ]
+     ],
+     [
+      "Campaigns",
+      [
+       "Finding new customers",
+       "Dynamic catalogue ads with your products",
+       "Retargeting people who visited or left a cart"
+      ]
+     ],
+     [
+      "Ads",
+      [
+       "Images and short videos of your product",
+       "Copy in English or Spanish",
+       "Tests of different ideas, not background colours"
+      ]
+     ],
+     [
+      "Catalogue",
+      [
+       "Products synced with the store",
+       "Rejections, prices and variants checked",
+       "Product sets by margin or season"
+      ]
+     ],
+     [
+      "Tracking",
+      [
+       "Pixel and Conversions API",
+       "One purchase per order, with value and currency",
+       "UTM tags on every ad"
+      ]
+     ],
+     [
+      "Reports",
+      [
+       "A monthly report you can actually read",
+       "WhatsApp updates",
+       "What we tested and what we learned"
+      ]
+     ]
+    ]
+   },
+   "deep": [
     {
-     "h2": "What our Meta Ads management includes",
-     "items": [
-      "Strategy by country, product and margin",
-      "Prospecting, dynamic catalogue and retargeting campaigns",
-      "Creatives: images and short product videos",
-      "Meta Pixel and Conversions API set up properly",
-      "Product catalogue synced with your store",
-      "A/B tests of ads and audiences",
-      "A clear monthly report and WhatsApp updates"
+     "h2": "Few campaigns, enough data",
+     "p": [
+      "Meta learns from each purchase. By its own guidance, an ad set needs roughly 50 conversions a week to settle. Spread a small budget over ten ad sets and none of them gets there.",
+      "That's why we keep structures simple. We only split when there's a reason: another country, another margin, or a product that needs its own message. If your store isn't at that volume yet, we fit the plan to what's there and explain it."
      ]
     },
     {
-     "h2": "Creatives included",
-     "para": "We prepare images and short videos with your product: detail, real use, an answer to a doubt, and the offer. We test different ideas, not the same ad with another background colour."
+     "h2": "Which ads we test",
+     "p": [
+      "A new ad isn't the old one in another colour. We test different reasons to buy and let the orders decide."
+     ],
+     "table": [
+      [
+       "Idea",
+       "What it shows",
+       "What it's for"
+      ],
+      [
+       "Product in use",
+       "How it looks, how it works, how big it is",
+       "Helping someone picture it in their life"
+      ],
+      [
+       "Answer to a doubt",
+       "Size, material, delivery time, returns",
+       "Removing the hesitation before the product page"
+      ],
+      [
+       "Close-up",
+       "Finish, fabric, texture",
+       "Justifying the price"
+      ],
+      [
+       "Offer",
+       "What you get and until when, with no small print",
+       "A reason to decide now"
+      ]
+     ],
+     "after": "We work from your real product. We ask for simple photos and videos shot on a phone, and tell you exactly which ones we need."
+    },
+    {
+     "h2": "Measure properly before spending more",
+     "p": [
+      "The pixel sends the purchase from the browser and the Conversions API sends it from the server. Both have to carry the same ID for Meta to count them as one. It's one of the first things we check.",
+      "With the usual settings, Meta claims a sale if the person clicked in the previous seven days, or saw or engaged with the ad in the last day. Shopify uses a different rule. So the numbers differ even when everything is installed correctly.",
+      "To set the budget, we look at the store's total sales next to total spend. That's the number that doesn't depend on who takes credit."
+     ]
     }
    ],
-   "signs": {
-    "h2": "Does any of this sound familiar?",
-    "items": [
-     "You get clicks and visits but hardly any orders",
-     "Meta says you're selling and Shopify says otherwise",
-     "An ad used to work and has stopped",
-     "You change the campaign every two days and it never leaves the learning phase"
-    ]
-   },
    "method": {
     "h2": "How we work on your campaigns",
     "steps": [
      [
-      "Tracking",
-      "We check the pixel, the Conversions API and deduplication. Each purchase has to arrive once, with its value and currency."
+      "Free audit",
+      "We review the account, tracking and store. You get in writing what to fix first, whether you work with us or not."
      ],
      [
-      "Catalogue and page",
-      "We check that price, sizes and stock in the ad match the product page, and that buying on a phone is smooth."
+      "Groundwork",
+      "Pixel, Conversions API, catalogue and product page. We place a test order and follow it through."
      ],
      [
-      "Simple campaigns",
-      "A few campaigns with enough budget learn better than many small ones. We only split for a reason: country, margin or product type."
+      "Launch",
+      "First campaigns with several ad ideas and a budget we agree with you."
      ],
      [
-      "Weekly review",
-      "We read the data next to your store's orders. Sometimes the best decision of the week is to touch nothing."
+      "Every week",
+      "We drop what doesn't sell, give more room to what does and prepare the next ads."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "Partner access to your Business Manager and collaborator access to the store",
+      "Photos and videos of your products, even from a phone",
+      "Margins, stock and the products you want to push"
+     ]
+    ],
+    "out": [
+     "What we don't do",
+     [
+      "Guarantee a number of sales or a ROAS",
+      "Keep your account, your pixel or your audiences",
+      "Raise the budget without telling you"
      ]
     ]
    },
    "faq": [
     [
-     "What does a Facebook Ads agency do?",
-     "It plans, creates and optimises your Facebook and Instagram ads so they sell more on the same budget. At Grow Nest we also set up tracking, the product catalogue and the creatives."
+     "What does a Meta Ads agency do?",
+     "It plans, creates and improves your Facebook and Instagram ads. At Grow Nest that also covers the catalogue, the tracking and a review of the page people land on."
     ],
     [
      "Are Facebook Ads and Meta Ads the same thing?",
-     "Yes. Meta Ads is the current name of the platform that runs your ads on Facebook, Instagram, Messenger and Meta's other apps."
-    ],
-    [
-     "How much does it cost to advertise on Facebook and Instagram?",
-     "Meta has no fixed price. You set a daily budget and Meta charges for impressions or clicks. In the audit we recommend a budget based on your margin and goals."
+     "Yes. Meta Ads is the current name for the platform that runs ads on Facebook, Instagram, Messenger and Meta's other apps."
     ],
     [
      "How much does Grow Nest charge to manage Meta Ads?",
-     "It depends on the markets, campaigns and creatives you need. We give you a fixed quote after the audit."
+     "It depends on the countries, the campaigns and the ads to prepare. We give you a fixed price after the audit, which is free."
     ],
     [
-     "How soon will I see results?",
-     "First data arrives in 7 to 14 days. By around 30 days it's clear what works."
+     "How much should I spend on ads?",
+     "Meta has no set fee: you choose the budget and pay it straight to Meta. In the audit we recommend an amount based on your margin and average order."
+    ],
+    [
+     "Who makes the images and videos?",
+     "We do, as part of the management, from photos and videos of your product. You approve the ads before they go live."
+    ],
+    [
+     "How long before I see results?",
+     "The first data arrives in 7 to 14 days. At around 30 days it's clear what works."
     ],
     [
      "Is there a minimum contract?",
-     "No. After the setup period, the service runs month to month."
+     "No. After setup, the service runs month to month."
     ],
     [
      "Do you guarantee sales?",
-     "No. Advertising means testing and learning. We guarantee the work, clear reporting and honest advice about what is and isn't working."
+     "No, and be wary of anyone who does. We guarantee the work, clear reports and honest advice about what is and isn't working."
     ]
    ],
-   "cta": "Get your free Meta Ads audit",
    "related": [
     "audit",
     "google"
@@ -192,270 +951,266 @@
    "updated": "2026-12-23"
   }
  },
- "google": {
-  "es": {
-   "crumb": "Agencia Google Ads",
-   "service": "Gestión de Google Ads y Google Shopping para ecommerce",
-   "title": "Agencia Google Ads y Shopping para Ecommerce | Grow Nest",
-   "desc": "Agencia Google Ads para tiendas online: Google Shopping, Búsqueda, feed de Merchant Center y palabras negativas, con ventas medidas en tu tienda.",
-   "label": "Google Ads",
-   "h1": "Agencia Google Ads para ecommerce",
-   "intro": "Llevamos tus productos a Google Shopping y a la Búsqueda justo cuando alguien los está buscando. Gestionamos campañas de Google Ads para tiendas online en varios países, con medición limpia y revisión semanal.",
-   "blocks": [
-    {
-     "h2": "Qué incluye nuestra gestión de Google Ads",
-     "items": [
-      "Campañas de Google Shopping, Búsqueda, Display y YouTube",
-      "Alta y revisión de Google Merchant Center y del feed de productos",
-      "Campañas por país: Europa, Reino Unido, Estados Unidos y el Golfo",
-      "Limpieza de términos de búsqueda y listas de palabras clave negativas",
-      "GA4 y Google Tag Manager con las conversiones bien definidas",
-      "Informe mensual con ventas reales, no solo clics"
-     ]
-    },
-    {
-     "h2": "Resultados medidos en tu tienda",
-     "para": "Google Ads cuenta las conversiones a su manera. Nosotros contrastamos cada campaña con los pedidos de tu tienda y las UTM, y decidimos el presupuesto con esos datos."
-    }
-   ],
-   "faq": [
-    [
-     "¿Qué es Google Shopping?",
-     "Son los anuncios con foto, precio y nombre de la tienda que aparecen al buscar un producto. Salen del feed de productos de Merchant Center."
-    ],
-    [
-     "¿Google Ads o Meta Ads?",
-     "Google llega a quien ya busca tu producto. Meta crea demanda en quien todavía no lo busca. La mayoría de tiendas necesita los dos."
-    ],
-    [
-     "¿Cuánto tarda Google Ads en dar resultados?",
-     "Los primeros datos llegan en 7 a 14 días. Hacia los 30 días ya se ve qué campañas merecen más presupuesto."
-    ],
-    [
-     "¿Hace falta mucho presupuesto para empezar?",
-     "Hace falta el suficiente para reunir datos. Con pocos productos y un solo país se puede empezar con poco. En la primera consulta, que es gratis, te decimos qué cantidad tiene sentido."
-    ],
-    [
-     "¿Trabajáis con Performance Max?",
-     "Sí, cuando hay medición fiable y conversiones suficientes. Si no, solemos empezar por Shopping estándar, donde se ve mejor qué búsquedas traen ventas."
-    ]
-   ],
-   "cta": "Pide tu propuesta de Google Ads",
-   "related": [
-    "meta",
-    "shopify"
-   ],
-   "signs": {
-    "h2": "Cuándo merece la pena revisar tu cuenta",
-    "items": [
-     "Shopping gasta, pero casi todo se va en dos o tres productos",
-     "Pagas por búsquedas que no tienen nada que ver con lo que vendes",
-     "Google Ads dice que vendes más de lo que ves en Shopify",
-     "Merchant Center tiene productos rechazados o sin mostrar"
-    ]
-   },
-   "method": {
-    "h2": "Cómo trabajamos una cuenta de Google Ads",
-    "steps": [
-     [
-      "Medición",
-      "Comprobamos que cada compra se cuenta una sola vez. Si GA4 y la etiqueta de Google Ads envían la misma venta como conversión principal, el resultado sale inflado y la puja aprende mal."
-     ],
-     [
-      "Feed",
-      "Reescribimos títulos, categorías y atributos. En Shopping no eliges palabras clave: Google decide cuándo mostrarte con lo que dice tu feed."
-     ],
-     [
-      "Estructura",
-      "Separamos productos y países para que el presupuesto no se lo lleve un solo grupo, y cada mercado tenga su objetivo."
-     ],
-     [
-      "Términos de búsqueda",
-      "Cada semana leemos lo que la gente escribió antes de hacer clic. Lo que no encaja pasa a la lista de negativas; lo que vende recibe más espacio."
-     ]
-    ]
-   },
-   "guides": [
-    "por-que-meta-y-shopify-no-muestran-las-mismas-ventas",
-    "clics-pero-no-ventas"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "Google Ads agency",
-   "service": "Google Ads and Google Shopping management for ecommerce",
-   "title": "Google Ads & Shopping Agency for Ecommerce | Grow Nest",
-   "desc": "Google Ads agency for online stores: Google Shopping, Search, Merchant Center feed and negative keywords, with sales measured in your store.",
-   "label": "Google Ads",
-   "h1": "Google Ads agency for ecommerce",
-   "intro": "We put your products on Google Shopping and Search right when people are looking for them. We run Google Ads for online stores in several countries, with clean tracking and weekly reviews.",
-   "blocks": [
-    {
-     "h2": "What our Google Ads management includes",
-     "items": [
-      "Google Shopping, Search, Display and YouTube campaigns",
-      "Google Merchant Center and product feed setup and review",
-      "Campaigns by country: Europe, the UK, the US and the Gulf",
-      "Search-term clean-up and negative keyword lists",
-      "GA4 and Google Tag Manager with clearly defined conversions",
-      "A monthly report with real sales, not just clicks"
-     ]
-    },
-    {
-     "h2": "Results measured in your store",
-     "para": "Google Ads counts conversions its own way. We check every campaign against your store's orders and UTMs, and set budgets from that data."
-    }
-   ],
-   "faq": [
-    [
-     "What is Google Shopping?",
-     "The ads with a photo, price and store name that appear when you search for a product. They come from your product feed in Merchant Center."
-    ],
-    [
-     "Google Ads or Meta Ads?",
-     "Google reaches people already searching for your product. Meta creates demand among people who aren't searching yet. Most stores need both."
-    ],
-    [
-     "How long does Google Ads take to work?",
-     "First data arrives in 7 to 14 days. By around 30 days you can see which campaigns deserve more budget."
-    ],
-    [
-     "Do I need a big budget to start?",
-     "You need enough to gather data. With few products and one country you can start small. In the first consultation, which is free, we tell you what amount makes sense."
-    ],
-    [
-     "Do you use Performance Max?",
-     "Yes, when tracking is reliable and there are enough conversions. If not, we usually start with standard Shopping, where it's easier to see which searches bring sales."
-    ]
-   ],
-   "cta": "Get a Google Ads proposal",
-   "related": [
-    "meta",
-    "shopify"
-   ],
-   "signs": {
-    "h2": "When your account is worth a second look",
-    "items": [
-     "Shopping spends, but almost all of it goes on two or three products",
-     "You pay for searches that have nothing to do with what you sell",
-     "Google Ads claims more sales than you see in Shopify",
-     "Merchant Center shows disapproved or hidden products"
-    ]
-   },
-   "method": {
-    "h2": "How we work on a Google Ads account",
-    "steps": [
-     [
-      "Tracking",
-      "We check that every purchase is counted once. If GA4 and the Google Ads tag both send the same sale as a primary conversion, results look inflated and bidding learns from bad data."
-     ],
-     [
-      "Feed",
-      "We rewrite titles, categories and attributes. In Shopping you don't pick keywords: Google decides when to show you from what your feed says."
-     ],
-     [
-      "Structure",
-      "We separate products and countries so one group can't take the whole budget and each market has its own target."
-     ],
-     [
-      "Search terms",
-      "Every week we read what people typed before clicking. What doesn't fit goes on the negative list; what sells gets more room."
-     ]
-    ]
-   },
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
  "shopify": {
   "es": {
    "crumb": "Agencia Shopify",
-   "service": "Desarrollo de tiendas Shopify y Shopify B2B",
-   "title": "Agencia Shopify en España: Tiendas y B2B | Grow Nest",
-   "desc": "Creamos tiendas Shopify rápidas, optimizamos cada página para convertir y montamos venta al por mayor con Shopify B2B nativo.",
-   "label": "Shopify",
-   "h1": "Agencia Shopify en España: tiendas y B2B",
-   "intro": "Creamos y mejoramos tiendas Shopify rápidas que venden en el móvil. Y si vendes al por mayor, lo montamos con Shopify B2B nativo, en la misma tienda y sin apps extra.",
-   "blocks": [
-    {
-     "h2": "Desarrollo de tiendas Shopify",
-     "items": [
-      "Tiendas nuevas y rediseños",
-      "Temas y secciones a medida en Liquid",
-      "Mercados, monedas, impuestos y zonas de envío",
-      "Google Merchant Center y feeds de producto",
-      "Shopify Flow, formularios y facturas con Order Printer",
-      "Velocidad, móvil y checkout",
-      "Optimización de fichas de producto y landing pages para convertir más visitas en pedidos"
-     ]
-    },
-    {
-     "h2": "Shopify B2B para vender al por mayor",
-     "items": [
-      "Cuentas de empresa, listas de precios y precios por cantidad",
-      "Productos solo para mayoristas y envíos B2B propios",
-      "Landing de mayoristas que capta clientes profesionales",
-      "CRM de leads con seguimiento por WhatsApp y email"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "¿Shopify sirve para vender al por mayor?",
-     "Sí. Shopify B2B permite cuentas de empresa, precios propios y pedidos por volumen sin abrir una segunda tienda."
-    ],
-    [
-     "¿Podré editar la tienda yo mismo?",
-     "Sí. Creamos secciones que se editan desde el editor de Shopify, sin tocar código."
-    ],
-    [
-     "¿Trabajáis con WooCommerce?",
-     "Sí, si tu tienda ya funciona en WooCommerce. Para tiendas nuevas recomendamos Shopify."
-    ],
-    [
-     "¿Hacéis migraciones a Shopify?",
-     "Sí. Pasamos productos, clientes y pedidos, y creamos las redirecciones de las direcciones antiguas para que los enlaces sigan funcionando."
-    ],
-    [
-     "¿Necesito Shopify Plus para vender al por mayor?",
-     "Ya no. Desde abril de 2026, los planes Basic, Grow y Advanced incluyen las funciones B2B principales. Plus añade catálogos sin límite, depósitos y pagos parciales."
-    ]
-   ],
+   "service": "Diseño y desarrollo de tiendas Shopify D2C y B2B",
+   "title": "Agencia Shopify en España para Tiendas D2C | Grow Nest",
+   "desc": "Agencia Shopify para crear, rediseñar o migrar tu tienda: venta directa al consumidor, venta a mayoristas y páginas que se editan sin tocar código.",
+   "h1": "Agencia Shopify para tiendas D2C y B2B",
+   "intro": "Creamos tiendas Shopify que se entienden y se compran bien desde el móvil. Vendas a particulares, a mayoristas o a los dos, lo montamos en una sola tienda.",
    "cta": "Pide tu propuesta de Shopify",
-   "related": [
-    "b2b",
-    "apps"
-   ],
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Para quién",
+      "Marcas que venden directo al consumidor (D2C), a otras empresas (B2B) o de las dos formas."
+     ],
+     [
+      "Qué hacemos",
+      "Tiendas nuevas, rediseños, migraciones, secciones a medida y mejora de fichas y landing pages."
+     ],
+     [
+      "Dónde",
+      "En remoto, para tiendas de toda España y de otros países, en español y en inglés."
+     ],
+     [
+      "Cómo se contrata",
+      "Propuesta por escrito, con alcance y precio cerrados antes de empezar."
+     ]
+    ]
+   },
    "signs": {
     "h2": "Lo que suele frenar una tienda Shopify",
     "items": [
-     "Se ve bien en el ordenador, pero en el móvil cuesta encontrar el botón de comprar",
-     "El coste de envío aparece por sorpresa en el último paso",
-     "Cada cambio pequeño depende de un desarrollador",
-     "Hay una app para cada cosa y la tienda carga lenta"
+     [
+      "En el móvil cuesta encontrar el botón de comprar",
+      "Reordenamos la ficha para que precio, talla, plazo y botón se vean sin buscar."
+     ],
+     [
+      "El coste de envío aparece en el último paso",
+      "Lo enseñamos antes, en la ficha y en el carrito. Una sorpresa al pagar es un motivo para irse."
+     ],
+     [
+      "Hay una app para cada cosa",
+      "Revisamos cuáles usas de verdad. Muchas se sustituyen con el propio tema o con funciones de Shopify."
+     ],
+     [
+      "Cada cambio depende de un desarrollador",
+      "Creamos secciones que editas tú desde el editor, con textos de ayuda en español."
+     ]
     ]
    },
+   "scope": {
+    "h2": "Qué podemos hacer en tu tienda",
+    "p": "Desde una tienda completa hasta una sola página que no convence.",
+    "groups": [
+     [
+      "Tienda nueva",
+      [
+       "Diseño a partir de tu marca y tu producto",
+       "Catálogo, colecciones, menús y filtros",
+       "Pago con tarjeta y Bizum, impuestos y zonas de envío"
+      ]
+     ],
+     [
+      "Rediseño",
+      [
+       "Portada, colección, ficha y carrito",
+       "Trabajo sobre una copia del tema",
+       "Tu tienda sigue vendiendo mientras tanto"
+      ]
+     ],
+     [
+      "Migración",
+      [
+       "Productos, clientes y pedidos",
+       "Redirecciones de las direcciones antiguas",
+       "Lista de comprobación antes del cambio"
+      ]
+     ],
+     [
+      "Secciones a medida",
+      [
+       "Desarrollo en Liquid, sin apps de más",
+       "Guías de tallas, comparadores, packs",
+       "Editables desde Shopify, sin código"
+      ]
+     ],
+     [
+      "Fichas y landing pages",
+      [
+       "Una página por campaña o producto",
+       "Dudas, pruebas y condiciones a la vista",
+       "El mismo mensaje que el anuncio"
+      ]
+     ],
+     [
+      "Varios países",
+      [
+       "Shopify Markets, monedas e idiomas",
+       "Precios por mercado",
+       "Feed para Google y catálogo para Meta"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "D2C, B2B o las dos en la misma tienda",
+     "p": [
+      "Vender a un particular y vender a una tienda son compras distintas. El primero decide en minutos y necesita confianza. El segundo repite pedidos grandes y necesita su precio, sus cantidades y su forma de pago."
+     ],
+     "table": [
+      [
+       "",
+       "D2C",
+       "B2B"
+      ],
+      [
+       "Quién compra",
+       "Una persona, a menudo por primera vez",
+       "Una empresa, con una o varias sedes"
+      ],
+      [
+       "Precio",
+       "El mismo para todos, con ofertas",
+       "Tarifa propia por nivel de cliente"
+      ],
+      [
+       "Pedido",
+       "Una o dos unidades",
+       "Muchas referencias, con mínimos y múltiplos"
+      ],
+      [
+       "Pago",
+       "Al momento",
+       "Al momento o a plazo"
+      ],
+      [
+       "Qué cuida la tienda",
+       "Fotos, tallas, plazos, cambios",
+       "Lista de pedido rápido, repetir pedido, facturas"
+      ]
+     ],
+     "after": "Shopify permite tener las dos en la misma tienda, con el mismo stock. Las funciones principales para empresas están en Basic, Grow y Advanced, no solo en Plus. Lo contamos con detalle en la página de Shopify B2B.",
+     "link": [
+      "b2b",
+      "Ver Shopify B2B para mayoristas"
+     ]
+    },
+    {
+     "h2": "Una ficha de producto que responde",
+     "p": [
+      "La ficha es donde se decide casi todo, sobre todo si la visita viene de un anuncio. La mayoría no pasa antes por la portada."
+     ],
+     "list": [
+      "Qué es y cuánto cuesta, sin bajar la pantalla",
+      "Fotos que enseñan tamaño, detalle y uso",
+      "Tallas o medidas junto al selector, no en otra página",
+      "Plazo y coste de envío antes del carrito",
+      "Cómo se cambia o se devuelve, en una frase",
+      "Un botón de compra que no compite con otros cuatro"
+     ]
+    },
+    {
+     "h2": "Migrar sin perder lo que ya tienes",
+     "p": [
+      "Si vienes de WooCommerce, PrestaShop u otra plataforma, lo delicado no es copiar los productos. Es que tus direcciones antiguas sigan llevando a algún sitio, porque Google y tus clientes las tienen guardadas.",
+      "Hacemos una lista de las páginas que reciben visitas, creamos una redirección para cada una y la probamos antes del cambio. También te avisamos de lo que no se puede pasar tal cual: por seguridad, las contraseñas de los clientes no se migran, así que preparamos cómo van a entrar en su cuenta la primera vez."
+     ]
+    },
+    {
+     "h2": "Una tienda rápida pesa poco",
+     "p": [
+      "La mayoría de tiendas lentas no lo son por Shopify, sino por lo que se les ha ido añadiendo: apps que ya no se usan, vídeos enormes en la portada y cinco herramientas de medición a la vez.",
+      "Quitamos lo que sobra, servimos cada foto al tamaño que toca y medimos en un móvil normal, no en el ordenador de la oficina. También dejamos la medición de Google y Meta instalada una sola vez, para que los anuncios aprendan de datos correctos desde el primer día."
+     ]
+    }
+   ],
    "method": {
     "h2": "Cómo montamos o mejoramos tu tienda",
     "steps": [
      [
-      "Recorrido de compra",
-      "Abrimos la tienda en un móvil y compramos como un cliente: portada, ficha, carrito, envío y pago. Apuntamos cada punto donde dudamos."
+      "Compramos como un cliente",
+      "Con un móvil, de la portada al pago. Apuntamos cada punto en el que dudamos."
      ],
      [
-      "Lista por prioridad",
-      "Primero lo que impide comprar, después lo que genera dudas y al final lo estético. La recibes por escrito."
+      "Propuesta",
+      "Primero lo que impide comprar, después lo que genera dudas y al final lo estético. Con precio cerrado."
      ],
      [
       "Construcción",
-      "Trabajamos en una copia del tema. Tu tienda sigue vendiendo mientras tanto, y revisas los cambios antes de publicarlos."
+      "Trabajamos en una copia del tema y te enseñamos los avances. Nada se publica sin que lo veas."
      ],
      [
       "Entrega",
-      "Las secciones se editan desde Shopify, sin código. Te explicamos cómo cambiar textos, fotos y ofertas."
+      "Pedido de prueba, revisión en móvil y ordenador, y una explicación de cómo editar cada parte."
      ]
     ]
    },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Acceso de colaborador a Shopify",
+      "Fotos, textos y logotipo, o permiso para proponerlos",
+      "Tus condiciones: envíos, cambios, impuestos y plazos"
+     ]
+    ],
+    "out": [
+     "Qué te quedas tú",
+     [
+      "La tienda, el dominio y el tema, a tu nombre",
+      "Secciones que puedes editar sin nosotros",
+      "Una nota escrita con lo que se ha hecho"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿Cuánto cuesta una tienda Shopify?",
+     "Depende del número de plantillas, de si hay migración y de las secciones a medida. Te damos una propuesta cerrada después de la primera consulta, que es gratis. La cuota de Shopify y las apps de pago van aparte."
+    ],
+    [
+     "¿Cuánto se tarda?",
+     "Depende sobre todo del alcance y de cuándo estén listos fotos y textos. La propuesta incluye un calendario por fases."
+    ],
+    [
+     "¿Podré editar la tienda yo mismo?",
+     "Sí. Textos, fotos, ofertas y orden de las secciones se cambian desde el editor de Shopify, sin código."
+    ],
+    [
+     "¿Usáis un tema comprado o uno a medida?",
+     "Lo que encaje. Un buen tema con secciones propias resuelve la mayoría de tiendas. Un desarrollo completo solo compensa cuando el diseño o el catálogo lo piden."
+    ],
+    [
+     "¿Hacéis migraciones desde WooCommerce o PrestaShop?",
+     "Sí. Pasamos productos, clientes y pedidos, y creamos las redirecciones de las direcciones antiguas."
+    ],
+    [
+     "¿Pierdo mis posiciones en Google si migro?",
+     "Puede haber movimiento unas semanas. Se reduce mucho si cada dirección antigua redirige a su página nueva y se conservan textos y títulos. Es lo que preparamos antes del cambio."
+    ],
+    [
+     "¿Qué plan de Shopify necesito?",
+     "Muchas tiendas empiezan bien con Basic. Miramos cuántas personas la gestionan, en qué países vendes y si tienes mayoristas antes de recomendarte otro."
+    ],
+    [
+     "¿Puedo vender a particulares y a mayoristas en la misma tienda?",
+     "Sí. Cada empresa ve sus precios al entrar en su cuenta y el stock es compartido."
+    ],
+    [
+     "¿Trabajáis con WooCommerce?",
+     "Sí, si tu tienda ya funciona ahí. Para tiendas nuevas recomendamos Shopify."
+    ]
+   ],
+   "related": [
+    "b2b",
+    "apps",
+    "meta"
+   ],
    "guides": [
     "shopify-b2b-sin-plus",
     "clics-pero-no-ventas"
@@ -464,92 +1219,259 @@
   },
   "en": {
    "crumb": "Shopify agency",
-   "service": "Shopify store development and Shopify B2B",
-   "title": "Shopify Agency in Spain: Stores & B2B | Grow Nest",
-   "desc": "We build fast Shopify stores, optimise every page to convert and set up wholesale with native Shopify B2B.",
-   "label": "Shopify",
-   "h1": "Shopify agency in Spain: stores and B2B",
-   "intro": "We build and improve fast Shopify stores that sell on mobile. If you sell wholesale, we set it up with native Shopify B2B, in the same store and without extra apps.",
-   "blocks": [
-    {
-     "h2": "Shopify store development",
-     "items": [
-      "New stores and redesigns",
-      "Custom themes and Liquid sections",
-      "Markets, currencies, taxes and shipping zones",
-      "Google Merchant Center and product feeds",
-      "Shopify Flow, forms, and Order Printer invoices",
-      "Speed, mobile and checkout",
-      "Product page and landing page optimisation to turn more visits into orders"
-     ]
-    },
-    {
-     "h2": "Shopify B2B for wholesale",
-     "items": [
-      "Company accounts, price lists and volume pricing",
-      "Wholesale-only products and separate B2B shipping rules",
-      "Wholesale landing pages that capture trade leads",
-      "A lead CRM with WhatsApp and email follow-up"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "Can Shopify handle wholesale?",
-     "Yes. Shopify B2B gives you company accounts, custom prices and bulk orders without opening a second store."
-    ],
-    [
-     "Will I be able to edit the store myself?",
-     "Yes. We build sections you edit in the Shopify editor, with no code."
-    ],
-    [
-     "Do you work with WooCommerce?",
-     "Yes, if your store already runs on WooCommerce. For new stores we recommend Shopify."
-    ],
-    [
-     "Do you migrate stores to Shopify?",
-     "Yes. We move products, customers and orders, and create redirects from the old addresses so existing links keep working."
-    ],
-    [
-     "Do I need Shopify Plus to sell wholesale?",
-     "Not any more. Since April 2026 the Basic, Grow and Advanced plans include the main B2B features. Plus adds unlimited catalogues, deposits and partial payments."
-    ]
-   ],
+   "service": "Design and development of D2C and B2B Shopify stores",
+   "title": "Shopify Agency in Spain for D2C & B2B Stores | Grow Nest",
+   "desc": "Shopify agency to build, redesign or migrate your store: direct-to-consumer, wholesale and pages you can edit without touching code.",
+   "h1": "Shopify agency for D2C and B2B stores",
+   "intro": "We build Shopify stores that are easy to understand and easy to buy from on a phone. Whether you sell to consumers, to trade buyers or to both, we set it up in one store.",
    "cta": "Get a Shopify proposal",
-   "related": [
-    "b2b",
-    "apps"
-   ],
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "Who it's for",
+      "Brands selling direct to consumers (D2C), to other businesses (B2B), or both."
+     ],
+     [
+      "What we do",
+      "New stores, redesigns, migrations, custom sections, and better product and landing pages."
+     ],
+     [
+      "Where",
+      "Remotely, for stores in Madrid, Barcelona, anywhere else in Spain or abroad, in English and Spanish."
+     ],
+     [
+      "How it works",
+      "A written proposal with a fixed scope and price before we start."
+     ]
+    ]
+   },
    "signs": {
     "h2": "What usually holds a Shopify store back",
     "items": [
-     "It looks good on a laptop, but on a phone the buy button is hard to find",
-     "The shipping cost turns up as a surprise at the last step",
-     "Every small change needs a developer",
-     "There's an app for everything and the store loads slowly"
+     [
+      "On a phone, the buy button is hard to find",
+      "We reorder the product page so price, size, delivery time and button are visible without hunting."
+     ],
+     [
+      "Shipping cost shows up at the last step",
+      "We show it earlier, on the product page and in the cart. A surprise at checkout is a reason to leave."
+     ],
+     [
+      "There's an app for everything",
+      "We check which ones you really use. Many can be replaced by the theme or by Shopify itself."
+     ],
+     [
+      "Every small change needs a developer",
+      "We build sections you edit yourself, with help text next to each setting."
+     ]
     ]
    },
+   "scope": {
+    "h2": "What we can do in your store",
+    "p": "From a full store to a single page that isn't convincing anyone.",
+    "groups": [
+     [
+      "New store",
+      [
+       "Design based on your brand and product",
+       "Catalogue, collections, menus and filters",
+       "Card and local payments, taxes and shipping zones"
+      ]
+     ],
+     [
+      "Redesign",
+      [
+       "Home, collection, product page and cart",
+       "Work on a copy of the theme",
+       "Your store keeps selling meanwhile"
+      ]
+     ],
+     [
+      "Migration",
+      [
+       "Products, customers and orders",
+       "Redirects from your old addresses",
+       "A checklist before the switch"
+      ]
+     ],
+     [
+      "Custom sections",
+      [
+       "Built in Liquid, without extra apps",
+       "Size guides, comparisons, bundles",
+       "Editable in Shopify, no code"
+      ]
+     ],
+     [
+      "Product and landing pages",
+      [
+       "One page per campaign or product",
+       "Doubts, proof and terms in plain sight",
+       "The same message as the ad"
+      ]
+     ],
+     [
+      "Several countries",
+      [
+       "Shopify Markets, currencies and languages",
+       "Prices per market",
+       "Feed for Google and catalogue for Meta"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "D2C, B2B or both in one store",
+     "p": [
+      "Selling to a shopper and selling to a shop are different purchases. The first decides in minutes and needs to trust you. The second repeats large orders and needs their price, their quantities and their payment terms."
+     ],
+     "table": [
+      [
+       "",
+       "D2C",
+       "B2B"
+      ],
+      [
+       "Who buys",
+       "A person, often for the first time",
+       "A company, with one or several locations"
+      ],
+      [
+       "Price",
+       "The same for everyone, with offers",
+       "Its own price list by customer level"
+      ],
+      [
+       "Order",
+       "One or two units",
+       "Many products, with minimums and multiples"
+      ],
+      [
+       "Payment",
+       "Straight away",
+       "Straight away or on terms"
+      ],
+      [
+       "What the store looks after",
+       "Photos, sizes, delivery, returns",
+       "Quick order list, reorder, invoices"
+      ]
+     ],
+     "after": "Shopify lets you run both in the same store with the same stock. The main B2B features are on Basic, Grow and Advanced, not only on Plus. The details are on our Shopify B2B page.",
+     "link": [
+      "b2b",
+      "See Shopify B2B for wholesale"
+     ]
+    },
+    {
+     "h2": "A product page that answers",
+     "p": [
+      "Most of the decision happens on the product page, above all when the visit comes from an ad. Most of those visitors never see your home page first."
+     ],
+     "list": [
+      "What it is and what it costs, without scrolling",
+      "Photos that show size, detail and use",
+      "Sizes or measurements next to the selector, not on another page",
+      "Delivery time and cost before the cart",
+      "How to exchange or return it, in one sentence",
+      "One buy button that isn't competing with four others"
+     ]
+    },
+    {
+     "h2": "Migrate without losing what you have",
+     "p": [
+      "If you're coming from WooCommerce, PrestaShop or another platform, copying products isn't the delicate part. Your old addresses still have to lead somewhere, because Google and your customers have them saved.",
+      "We list the pages that get visits, create a redirect for each one and test them before the switch. We also tell you what can't move as it is: for security, customer passwords don't migrate, so we prepare how people will sign in the first time."
+     ]
+    },
+    {
+     "h2": "A fast store carries little",
+     "p": [
+      "Most slow stores aren't slow because of Shopify, but because of what's been added over time: apps nobody uses, huge videos on the home page and five tracking tools at once.",
+      "We remove what's not needed, serve each photo at the right size and test on an ordinary phone, not the office computer. We also install Google and Meta tracking once, properly, so ads learn from correct data from day one."
+     ]
+    }
+   ],
    "method": {
     "h2": "How we build or improve your store",
     "steps": [
      [
-      "Buying walk-through",
-      "We open the store on a phone and buy like a customer: home, product, cart, shipping and payment. We note every point where we hesitate."
+      "We buy like a customer",
+      "On a phone, from the home page to payment. We note every point where we hesitate."
      ],
      [
-      "Prioritised list",
-      "First what stops people buying, then what makes them doubt, then looks. You get it in writing."
+      "Proposal",
+      "First what stops people buying, then what raises doubts, then the looks. With a fixed price."
      ],
      [
       "Build",
-      "We work on a copy of the theme. Your store keeps selling meanwhile, and you review changes before they go live."
+      "We work on a copy of the theme and show you progress. Nothing goes live until you've seen it."
      ],
      [
       "Handover",
-      "Sections are edited in Shopify, with no code. We show you how to change text, photos and offers."
+      "A test order, a check on phone and desktop, and an explanation of how to edit each part."
      ]
     ]
    },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "Collaborator access to Shopify",
+      "Photos, copy and logo, or your go-ahead to propose them",
+      "Your terms: shipping, returns, taxes and delivery times"
+     ]
+    ],
+    "out": [
+     "What you keep",
+     [
+      "The store, the domain and the theme, in your name",
+      "Sections you can edit without us",
+      "A written note of what was done"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "How much does a Shopify store cost?",
+     "It depends on the number of templates, whether there's a migration, and the custom sections. We send a fixed proposal after the first consultation, which is free. Shopify's subscription and paid apps are separate."
+    ],
+    [
+     "How long does it take?",
+     "Mostly it depends on the scope and on when photos and copy are ready. The proposal includes a calendar by phase."
+    ],
+    [
+     "Will I be able to edit the store myself?",
+     "Yes. Copy, photos, offers and section order all change in Shopify's editor, with no code."
+    ],
+    [
+     "Do you use a bought theme or build one?",
+     "Whatever fits. A good theme with its own sections covers most stores. A full build only pays off when the design or catalogue calls for it."
+    ],
+    [
+     "Do you migrate from WooCommerce or PrestaShop?",
+     "Yes. We move products, customers and orders, and set up redirects from the old addresses."
+    ],
+    [
+     "Will I lose my Google rankings if I migrate?",
+     "There can be some movement for a few weeks. It's much smaller when every old address redirects to its new page and titles and copy are kept. That's what we prepare before the switch."
+    ],
+    [
+     "Which Shopify plan do I need?",
+     "Many stores do fine starting on Basic. We look at how many people run it, where you sell and whether you have trade buyers before recommending another."
+    ],
+    [
+     "Can I sell to shoppers and trade buyers in the same store?",
+     "Yes. Each company sees its own prices after signing in, and stock is shared."
+    ]
+   ],
+   "related": [
+    "b2b",
+    "apps",
+    "meta"
+   ],
    "guides": [],
    "updated": "2026-12-23"
   }
@@ -557,83 +1479,285 @@
  "b2b": {
   "es": {
    "crumb": "Shopify B2B para mayoristas",
-   "service": "Tiendas Shopify B2B y captación de clientes mayoristas",
-   "label": "Shopify B2B",
-   "title": "Shopify B2B para Mayoristas: Tienda y Captación | Grow Nest",
-   "desc": "Montamos tu venta al por mayor en Shopify: precios por cliente, cantidades mínimas, pago a plazo y captación de nuevos clientes profesionales.",
-   "h1": "Shopify B2B para vender al por mayor",
-   "intro": "Tus clientes profesionales entran, ven sus precios y hacen el pedido solos. Montamos la tienda mayorista en Shopify y te ayudamos a llenarla de empresas que compran.",
-   "blocks": [
-    {
-     "h2": "Lo que montamos en tu tienda",
-     "items": [
-      "Cuentas de empresa, con varias sedes y compradores",
-      "Catálogos con precios propios para mayoristas",
-      "Cantidades mínimas, múltiplos y descuentos por volumen",
-      "Pago a plazo, número de pedido del cliente y recordatorios de pago",
-      "Lista de pedido rápido para comprar muchas referencias a la vez",
-      "Formulario de alta para profesionales, con revisión antes de dar acceso"
+   "service": "Tiendas Shopify B2B para venta al por mayor",
+   "title": "Agencia Shopify B2B: Mayoristas con o sin Plus | Grow Nest",
+   "desc": "Montamos tu venta al por mayor en Shopify B2B, también sin Plus: precios por cliente, mínimos, pago a plazo y pedido rápido en Basic, Grow o Advanced.",
+   "h1": "Shopify B2B para mayoristas, también sin Plus",
+   "intro": "Montamos Shopify B2B en los planes Basic, Grow y Advanced, sin necesidad de Shopify Plus. Tus clientes profesionales entran, ven sus precios y hacen el pedido solos.",
+   "cta": "Cuéntanos cómo vendes al por mayor",
+   "short": {
+    "h2": "Shopify B2B sin Plus",
+    "rows": [
+     [
+      "Sí",
+      "Desde el 2 de abril de 2026, las funciones B2B principales están en Basic, Grow y Advanced. No están en Starter ni en Retail."
+     ],
+     [
+      "El límite",
+      "Tres asignaciones de catálogo activas. Un catálogo usado en dos mercados cuenta como dos."
+     ],
+     [
+      "Cuándo mirar Plus",
+      "Si necesitas más catálogos, uno propio para cada empresa, depósitos o pagos parciales."
+     ],
+     [
+      "Qué hacemos",
+      "Miramos tus tarifas, te decimos qué plan necesitas y lo dejamos montado y probado."
      ]
-    },
-    {
-     "h2": "Captación de clientes mayoristas",
-     "items": [
-      "Página de alta que explica condiciones, mínimos y plazos",
-      "Campañas de Meta Ads y Google Ads dirigidas a tiendas y profesionales",
-      "CRM con el estado de cada contacto",
-      "Seguimiento por WhatsApp y email hasta el primer pedido"
-     ]
-    }
-   ],
+    ]
+   },
    "signs": {
     "h2": "Cuándo se queda corto el Excel",
     "items": [
-     "Recibes pedidos por WhatsApp, email y teléfono y alguien los copia a mano",
-     "Cada cliente tiene un precio y solo una persona se los sabe",
-     "Envías el catálogo en PDF y caduca al mes",
-     "Mayoristas y clientes finales compran en dos webs distintas"
+     [
+      "Los pedidos llegan por WhatsApp, email y teléfono",
+      "Alguien los copia a mano y se equivoca. En la tienda, el cliente elige y el pedido entra completo."
+     ],
+     [
+      "Cada cliente tiene un precio y solo una persona se los sabe",
+      "Pasamos las tarifas a niveles dentro de Shopify. Cada empresa ve la suya al entrar."
+     ],
+     [
+      "Envías el catálogo en PDF y caduca al mes",
+      "La tienda enseña el stock y los precios de hoy, sin reenviar nada."
+     ],
+     [
+      "Tienes una web para mayoristas y otra para el público",
+      "Con una sola tienda compartes fichas y stock, y dejas de hacer cada cambio dos veces."
+     ]
     ]
    },
+   "scope": {
+    "h2": "Lo que montamos en tu tienda",
+    "p": "Con funciones propias de Shopify siempre que se puede, para no depender de apps que cobran cada mes.",
+    "groups": [
+     [
+      "Empresas",
+      [
+       "Cuenta por empresa, con varias sedes",
+       "Compradores con permisos distintos",
+       "Alta con revisión antes de dar acceso"
+      ]
+     ],
+     [
+      "Precios",
+      [
+       "Catálogos con tarifa propia",
+       "Descuentos por cantidad",
+       "Productos visibles solo para profesionales"
+      ]
+     ],
+     [
+      "Cantidades",
+      [
+       "Mínimos y máximos por producto",
+       "Múltiplos: por caja, por pack, por palé",
+       "Aviso claro cuando falta para el mínimo"
+      ]
+     ],
+     [
+      "Pedido",
+      [
+       "Lista de pedido rápido para muchas referencias",
+       "Repetir un pedido anterior",
+       "Número de pedido del cliente"
+      ]
+     ],
+     [
+      "Pago",
+      [
+       "Pago a plazo por cliente",
+       "Recordatorios de vencimiento",
+       "Pedidos que entran como borrador para revisarlos"
+      ]
+     ],
+     [
+      "Tu equipo",
+      [
+       "Avisos y tareas con Shopify Flow",
+       "Pedidos creados por ti y enviados por enlace",
+       "Una guía escrita de cómo gestionarlo"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Qué incluye cada plan de Shopify",
+     "p": [
+      "Esta es la diferencia que importa para decidir. La comprobamos en la documentación de Shopify en diciembre de 2026; antes de contratar la revisamos contigo, porque puede cambiar."
+     ],
+     "table": [
+      [
+       "Función",
+       "Basic",
+       "Grow",
+       "Advanced",
+       "Plus"
+      ],
+      [
+       "Empresas, sedes y permisos",
+       "Sí",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Mínimos, múltiplos y precio por volumen",
+       "Sí",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Pago a plazo y recordatorios",
+       "Sí",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Pedido rápido y repetir pedido",
+       "Sí",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Catálogos activos en mercados B2B",
+       "3",
+       "3",
+       "3",
+       "Sin límite"
+      ],
+      [
+       "Permisos para comerciales",
+       "No",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Pago adaptado por mercado",
+       "No",
+       "No",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Catálogo directo por empresa",
+       "No",
+       "No",
+       "No",
+       "Sí"
+      ],
+      [
+       "Depósitos y pagos parciales",
+       "No",
+       "No",
+       "No",
+       "Sí"
+      ]
+     ],
+     "href": [
+      "https://help.shopify.com/en/manual/b2b/getting-started/plan-features",
+      "Tabla completa en Shopify (en inglés)"
+     ]
+    },
+    {
+     "h2": "Veinte tarifas suelen ser tres",
+     "p": [
+      "El límite de tres catálogos asusta al que tiene un precio para cada cliente. Pero al ponerlos en una tabla, casi siempre salen grupos: tiendas pequeñas, distribuidores y clientes de fuera, por ejemplo.",
+      "Hacemos ese ejercicio contigo antes de montar nada. Lo que no cabe en un nivel se resuelve muchas veces con descuentos por cantidad. Y si de verdad necesitas una tarifa por empresa, te decimos que Plus es el camino, con los números delante."
+     ]
+    },
+    {
+     "h2": "Conectar los pedidos con tu ERP",
+     "p": [
+      "Si ya trabajas con un ERP o un programa de facturación, los pedidos de mayoristas tienen que llegar ahí sin que nadie los copie. Primero miramos si existe un conector que sirva. Si no, lo hacemos como app a medida: pedidos hacia el ERP y stock de vuelta a la tienda."
+     ],
+     "link": [
+      "apps",
+      "Ver apps a medida"
+     ]
+    },
+    {
+     "h2": "IVA, recargo y clientes de otros países",
+     "p": [
+      "Una venta a una empresa española no se factura igual que una a una empresa francesa con NIF-IVA válido, ni que una a un comercio en recargo de equivalencia.",
+      "El criterio lo marca tu asesoría. Nosotros lo dejamos configurado, hacemos un pedido de prueba con cada caso y te enseñamos el resultado para que lo valide antes de abrir."
+     ]
+    }
+   ],
    "method": {
     "h2": "Cómo lo ponemos en marcha",
     "steps": [
      [
       "Condiciones",
-      "Reunimos precios, mínimos, plazos, zonas de envío e impuestos por tipo de cliente. Es la parte que más errores evita."
+      "Reunimos precios, mínimos, plazos e impuestos por tipo de cliente. Es la parte que más errores evita."
      ],
      [
-      "Plan de Shopify",
-      "Basic, Grow y Advanced permiten tres catálogos activos. Si necesitas más, depósitos o pagos parciales, te explicamos qué aporta Plus."
+      "Montaje",
+      "Catálogos, empresas de prueba, formulario de alta y páginas para profesionales."
      ],
      [
-      "Montaje y prueba",
-      "Creamos varias empresas de prueba y hacemos un pedido con cada tipo de precio antes de invitar a nadie."
+      "Prueba con pocos",
+      "Dos o tres clientes de confianza hacen un pedido real. Corregimos lo que les cueste."
      ],
      [
-      "Traslado de clientes",
-      "Damos de alta a tus clientes actuales, les enviamos el acceso y les explicamos cómo hacer el primer pedido."
+      "Apertura",
+      "Damos de alta al resto, les enviamos el acceso y les explicamos el primer pedido."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Tus tarifas actuales, aunque estén en un Excel",
+      "Lista de clientes con sus datos fiscales",
+      "Condiciones de pago, mínimos y zonas de entrega"
+     ]
+    ],
+    "out": [
+     "Qué no hacemos",
+     [
+      "Venderte Plus si no lo necesitas",
+      "Decidir el tratamiento fiscal. Eso es de tu asesoría",
+      "Abrir a todos los clientes sin una prueba real"
      ]
     ]
    },
    "faq": [
     [
-     "¿Necesito Shopify Plus?",
-     "Para empezar, no. Desde abril de 2026 las funciones B2B principales están también en Basic, Grow y Advanced, con hasta tres catálogos activos."
+     "¿Necesito Shopify Plus para vender al por mayor?",
+     "Para empezar, no. Basic, Grow y Advanced incluyen las funciones B2B principales, con hasta tres asignaciones de catálogo activas."
     ],
     [
      "¿Puedo vender a particulares y a empresas en la misma tienda?",
-     "Sí. Cada cliente ve sus precios al entrar en su cuenta, y el stock es el mismo para todos."
+     "Sí. Cada empresa ve sus precios al entrar en su cuenta, y el stock es el mismo para todos."
+    ],
+    [
+     "¿El público puede ver los precios de mayorista?",
+     "No. Solo los ve una empresa aprobada cuando entra en su cuenta. También se pueden dejar productos solo para profesionales."
+    ],
+    [
+     "¿Qué pasa si mis clientes prefieren pedir por WhatsApp?",
+     "Pueden seguir haciéndolo. Tu equipo crea el pedido como borrador y el cliente lo revisa y lo paga desde un enlace."
     ],
     [
      "¿Cómo se trata el IVA de un cliente de otro país de la UE?",
-     "Se puede configurar la exención para empresas con NIF-IVA válido. El criterio fiscal lo marca tu asesoría; nosotros lo dejamos montado en la tienda."
+     "Se puede configurar la exención para empresas con NIF-IVA válido. El criterio lo marca tu asesoría y nosotros lo dejamos montado."
     ],
     [
-     "¿Y si mis clientes prefieren seguir pidiendo por WhatsApp?",
-     "Pueden. Tu equipo crea el pedido como borrador y el cliente lo revisa y lo paga desde un enlace."
+     "¿Y si ya uso una app de mayoristas?",
+     "Comparamos qué hace la app y qué hace ya Shopify. Si puedes prescindir de ella, planificamos el cambio sin cortar los pedidos."
+    ],
+    [
+     "¿Cuánto cuesta montarlo?",
+     "Depende del número de tarifas, de los países y de si hay que crear la tienda. Te damos un precio cerrado después de la primera consulta, que es gratis."
     ]
    ],
-   "cta": "Cuéntanos cómo vendes al por mayor",
    "related": [
     "shopify",
     "apps"
@@ -644,84 +1768,1266 @@
    "updated": "2026-12-23"
   },
   "en": {
-   "crumb": "Shopify B2B wholesale",
-   "service": "Shopify B2B stores and wholesale lead generation",
-   "label": "Shopify B2B",
-   "title": "Shopify B2B for Wholesale: Store & Leads | Grow Nest",
-   "desc": "We set up wholesale on Shopify: prices per customer, minimum quantities, payment terms and new trade customer leads.",
-   "h1": "Shopify B2B for wholesale",
-   "intro": "Your trade customers log in, see their prices and place the order themselves. We build your wholesale store on Shopify and help you fill it with businesses that buy.",
-   "blocks": [
+   "crumb": "Shopify B2B for wholesale",
+   "service": "Shopify B2B stores for wholesale",
+   "title": "Shopify B2B Agency: Wholesale With or Without Plus | Grow Nest",
+   "desc": "We set up wholesale on Shopify B2B, with or without Plus: prices per customer, minimums, payment terms and quick ordering on Basic, Grow or Advanced.",
+   "h1": "Shopify B2B for wholesale, with or without Plus",
+   "intro": "We set up Shopify B2B on the Basic, Grow and Advanced plans, with no need for Shopify Plus. Your trade customers sign in, see their prices and place the order themselves.",
+   "cta": "Tell us how you sell wholesale",
+   "short": {
+    "h2": "Shopify B2B without Plus",
+    "rows": [
+     [
+      "Yes, it works",
+      "Since 2 April 2026 the main B2B features are on Basic, Grow and Advanced. They aren't on Starter or Retail."
+     ],
+     [
+      "The limit",
+      "Three active catalogue assignments. One catalogue used in two markets counts as two."
+     ],
+     [
+      "When to look at Plus",
+      "If you need more catalogues, one assigned directly to each company, deposits or partial payments."
+     ],
+     [
+      "What we do",
+      "We look at your price lists, tell you which plan you need, then set it up and test it."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "When Excel stops being enough",
+    "items": [
+     [
+      "Orders arrive by WhatsApp, email and phone",
+      "Someone copies them by hand and makes mistakes. In the store, the customer chooses and the order comes in complete."
+     ],
+     [
+      "Every customer has a price and only one person knows them",
+      "We turn your prices into levels inside Shopify. Each company sees its own after signing in."
+     ],
+     [
+      "You send a PDF catalogue that's out of date in a month",
+      "The store shows today's stock and prices, with nothing to resend."
+     ],
+     [
+      "One website for trade and another for the public",
+      "With a single store you share product pages and stock, and stop making each change twice."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What we set up in your store",
+    "p": "We use Shopify's own features wherever we can, so you don't depend on apps with a monthly fee.",
+    "groups": [
+     [
+      "Companies",
+      [
+       "One account per company, with several locations",
+       "Buyers with different permissions",
+       "Applications reviewed before access is given"
+      ]
+     ],
+     [
+      "Prices",
+      [
+       "Catalogues with their own price list",
+       "Volume discounts",
+       "Products only trade buyers can see"
+      ]
+     ],
+     [
+      "Quantities",
+      [
+       "Minimums and maximums per product",
+       "Multiples: by box, pack or pallet",
+       "A clear message when an order is short"
+      ]
+     ],
+     [
+      "Ordering",
+      [
+       "Quick order list for many products",
+       "Reorder a previous purchase",
+       "The customer's own PO number"
+      ]
+     ],
+     [
+      "Payment",
+      [
+       "Payment terms per customer",
+       "Due date reminders",
+       "Orders that come in as drafts for review"
+      ]
+     ],
+     [
+      "Your team",
+      [
+       "Alerts and tasks with Shopify Flow",
+       "Orders you create and send as a link",
+       "A written guide to running it"
+      ]
+     ]
+    ]
+   },
+   "deep": [
     {
-     "h2": "What we set up in your store",
-     "items": [
-      "Company accounts with several locations and buyers",
-      "Catalogues with their own wholesale prices",
-      "Minimum quantities, multiples and volume discounts",
-      "Payment terms, customer PO numbers and payment reminders",
-      "A quick order list to buy many references at once",
-      "A trade sign-up form, reviewed before access is given"
+     "h2": "What each Shopify plan includes",
+     "p": [
+      "This is the difference that matters when deciding. We checked it in Shopify's documentation in December 2026, and we check it again with you before you sign up, because it can change."
+     ],
+     "table": [
+      [
+       "Feature",
+       "Basic",
+       "Grow",
+       "Advanced",
+       "Plus"
+      ],
+      [
+       "Companies, locations and permissions",
+       "Yes",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Minimums, multiples and volume pricing",
+       "Yes",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Payment terms and reminders",
+       "Yes",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Quick order and reorder",
+       "Yes",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Active catalogues in B2B markets",
+       "3",
+       "3",
+       "3",
+       "Unlimited"
+      ],
+      [
+       "Sales staff permissions",
+       "No",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Checkout adapted per market",
+       "No",
+       "No",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Catalogue direct to a company",
+       "No",
+       "No",
+       "No",
+       "Yes"
+      ],
+      [
+       "Deposits and partial payments",
+       "No",
+       "No",
+       "No",
+       "Yes"
+      ]
+     ],
+     "href": [
+      "https://help.shopify.com/en/manual/b2b/getting-started/plan-features",
+      "Full table in Shopify's help centre"
      ]
     },
     {
-     "h2": "Finding wholesale customers",
-     "items": [
-      "A sign-up page that explains terms, minimums and lead times",
-      "Meta Ads and Google Ads campaigns aimed at shops and professionals",
-      "A CRM with the status of every contact",
-      "WhatsApp and email follow-up until the first order"
+     "h2": "Twenty price lists are usually three",
+     "p": [
+      "The three-catalogue limit worries anyone with a different price for each customer. But put those prices in a table and groups nearly always appear: small shops, distributors and customers abroad, for example.",
+      "We do that exercise with you before building anything. What doesn't fit a level can often be solved with volume discounts. And if you really need a price list per company, we'll tell you Plus is the way, with the numbers in front of you."
+     ]
+    },
+    {
+     "h2": "Connecting orders to your ERP",
+     "p": [
+      "If you already use an ERP or invoicing software, trade orders have to get there without anyone copying them. First we check whether a connector does the job. If not, we build it as a custom app: orders to the ERP and stock back to the store."
+     ],
+     "link": [
+      "apps",
+      "See custom apps"
+     ]
+    },
+    {
+     "h2": "VAT and customers in other countries",
+     "p": [
+      "A sale to a business in your own country isn't invoiced like one to a business elsewhere in the EU with a valid VAT number, or one to a customer in the UK.",
+      "Your accountant sets the rules. We configure them, place a test order for each case and show you the result so it can be approved before you open."
      ]
     }
    ],
-   "signs": {
-    "h2": "When Excel is no longer enough",
-    "items": [
-     "Orders arrive by WhatsApp, email and phone and someone copies them by hand",
-     "Each customer has a price and only one person knows them all",
-     "You send a PDF catalogue that's out of date in a month",
-     "Trade and retail customers buy on two different websites"
-    ]
-   },
    "method": {
     "h2": "How we get it running",
     "steps": [
      [
       "Terms",
-      "We gather prices, minimums, payment terms, shipping zones and taxes by customer type. This step prevents the most mistakes."
+      "We gather prices, minimums, payment terms and taxes by customer type. This is the part that prevents the most mistakes."
      ],
      [
-      "Shopify plan",
-      "Basic, Grow and Advanced allow three active catalogues. If you need more, deposits or partial payments, we explain what Plus adds."
+      "Setup",
+      "Catalogues, test companies, an application form and pages for trade buyers."
      ],
      [
-      "Build and test",
-      "We create several test companies and place an order with each price type before inviting anyone."
+      "A small test",
+      "Two or three customers you trust place a real order. We fix whatever they find hard."
      ],
      [
-      "Moving customers over",
-      "We add your current customers, send them access and explain how to place the first order."
+      "Opening",
+      "We add the rest, send them access and walk them through their first order."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "Your current price lists, even in Excel",
+      "A customer list with their tax details",
+      "Payment terms, minimums and delivery areas"
+     ]
+    ],
+    "out": [
+     "What we don't do",
+     [
+      "Sell you Plus if you don't need it",
+      "Decide the tax treatment. That's for your accountant",
+      "Open to every customer without a real test"
      ]
     ]
    },
    "faq": [
     [
-     "Do I need Shopify Plus?",
-     "Not to start. Since April 2026 the main B2B features are also in Basic, Grow and Advanced, with up to three active catalogues."
+     "Do I need Shopify Plus to sell wholesale?",
+     "Not to start. Basic, Grow and Advanced include the main B2B features, with up to three active catalogue assignments."
     ],
     [
-     "Can I sell to consumers and businesses in the same store?",
-     "Yes. Each customer sees their own prices after logging in, and stock is shared."
+     "Can I sell to shoppers and businesses in the same store?",
+     "Yes. Each company sees its prices after signing in, and stock is the same for everyone."
     ],
     [
-     "How is VAT handled for a customer in another EU country?",
-     "You can set an exemption for companies with a valid VAT number. Your accountant decides the tax treatment; we set it up in the store."
+     "Can the public see wholesale prices?",
+     "No. Only an approved company sees them once signed in. You can also keep products for trade buyers only."
     ],
     [
-     "What if my customers prefer to keep ordering on WhatsApp?",
-     "They can. Your team creates the order as a draft and the customer reviews and pays from a link."
+     "What if my customers prefer ordering on WhatsApp?",
+     "They still can. Your team creates the order as a draft, and the customer reviews and pays it from a link."
+    ],
+    [
+     "How is VAT handled for customers in another EU country?",
+     "You can set up the exemption for businesses with a valid VAT number. Your accountant sets the rule and we configure it."
+    ],
+    [
+     "What if I already use a wholesale app?",
+     "We compare what the app does with what Shopify now does. If you can drop it, we plan the switch without interrupting orders."
+    ],
+    [
+     "How much does it cost to set up?",
+     "It depends on the number of price lists, the countries and whether the store has to be built. We give you a fixed price after the first consultation, which is free."
     ]
    ],
-   "cta": "Tell us how you sell wholesale",
+   "related": [
+    "shopify",
+    "apps"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "apps": {
+  "es": {
+   "crumb": "Apps a medida",
+   "service": "Desarrollo de apps y paneles a medida para tiendas online",
+   "title": "Desarrollo de Apps Shopify a Medida | Grow Nest",
+   "desc": "Creamos apps a medida para tu tienda: apps privadas de Shopify, paneles internos, integraciones por API y herramientas que quitan trabajo manual.",
+   "h1": "Apps Shopify a medida para tu tienda",
+   "intro": "Cuando ninguna app hace lo que necesitas, la programamos. Apps privadas de Shopify, paneles para tu equipo y conexiones entre los programas que ya usas.",
+   "cta": "Cuéntanos qué necesitas",
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Para quién",
+      "Tiendas que pagan varias apps y aun así siguen copiando datos a mano."
+     ],
+     [
+      "Qué construimos",
+      "Apps privadas de Shopify, paneles internos, integraciones por API y herramientas de navegador."
+     ],
+     [
+      "Cómo se trabaja",
+      "Por fases. La primera versión es pequeña y se usa con datos reales."
+     ],
+     [
+      "De quién es",
+      "Lo dejamos por escrito antes de empezar: código, accesos y alojamiento."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "Cuándo conviene una herramienta propia",
+    "items": [
+     [
+      "Pagas cinco apps y ninguna hace justo lo que quieres",
+      "Juntamos lo que usas de verdad en una sola herramienta."
+     ],
+     [
+      "Alguien pasa horas cada semana en un Excel",
+      "Si la tarea sigue siempre los mismos pasos, se puede automatizar."
+     ],
+     [
+      "Los datos viven en sitios que no se hablan",
+      "Conectamos la tienda con tu almacén, tu facturación o tu CRM a través de sus APIs."
+     ],
+     [
+      "Tu forma de trabajar no encaja en una app estándar",
+      "La herramienta se adapta a tu proceso, y no al revés."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "Qué construimos",
+    "p": "Elegimos la solución más pequeña que resuelve el problema.",
+    "groups": [
+     [
+      "Apps de Shopify",
+      [
+       "Privadas, instaladas solo en tu tienda",
+       "Dentro del panel que ya usas",
+       "Permisos limitados a lo necesario"
+      ]
+     ],
+     [
+      "Paneles internos",
+      [
+       "Pedidos, ventas y devoluciones en una pantalla",
+       "Filtros y avisos para tu equipo",
+       "Acceso por usuario"
+      ]
+     ],
+     [
+      "Integraciones",
+      [
+       "Shopify, TikTok Shop, transportistas y CRM",
+       "Datos que pasan solos de un sistema a otro",
+       "Registro de errores para saber qué ha fallado"
+      ]
+     ],
+     [
+      "Automatizaciones",
+      [
+       "Shopify Flow cuando es suficiente",
+       "Tareas programadas cuando no lo es",
+       "Archivos convertidos al formato que te piden"
+      ]
+     ],
+     [
+      "Herramientas de navegador",
+      [
+       "Funcionan sin instalar nada",
+       "Algunas, también sin conexión",
+       "Útiles en almacén o en mostrador"
+      ]
+     ],
+     [
+      "Facturación",
+      [
+       "Facturas y documentos con tus datos",
+       "Numeración y formatos propios",
+       "Exportación para tu asesoría"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Herramientas que ya hemos creado",
+     "p": [
+      "Son ejemplos reales de trabajo hecho. No damos nombres de clientes."
+     ],
+     "cards": [
+      [
+       "Panel de ventas de TikTok Shop",
+       "Cruza pedidos, comisiones y liquidaciones para ver qué queda de cada venta."
+      ],
+      [
+       "Seguimiento diario de pedidos",
+       "Consulta el estado de cada paquete y avisa de los que llevan días parados."
+      ],
+      [
+       "Lector de etiquetas para almacén",
+       "Se escanea la etiqueta con el navegador y el pedido queda registrado."
+      ],
+      [
+       "Convertidor de archivos",
+       "Pasa los pedidos de un canal al formato que pide otro, sin copiar columnas."
+      ]
+     ]
+    },
+    {
+     "h2": "¿App del App Store, Shopify Flow o a medida?",
+     "p": [
+      "Programar no siempre es la respuesta. Antes de proponerte un desarrollo miramos si hay algo más sencillo."
+     ],
+     "table": [
+      [
+       "Opción",
+       "Cuándo encaja",
+       "Qué tener en cuenta"
+      ],
+      [
+       "App del App Store",
+       "El problema es común y la app lo resuelve entero",
+       "Cuota mensual y funciones que no usas"
+      ],
+      [
+       "Shopify Flow",
+       "Reglas del tipo «si pasa esto, haz aquello»",
+       "Se queda corto con cálculos o sistemas externos"
+      ],
+      [
+       "App a medida",
+       "Tu proceso es propio o hay que unir varios sistemas",
+       "Hay que mantenerla. Lo hablamos desde el principio"
+      ]
+     ]
+    },
+    {
+     "h2": "Accesos, datos y mantenimiento",
+     "p": [
+      "Desde enero de 2026, las apps privadas nuevas de Shopify se crean en su panel para desarrolladores y ya no desde el administrador de la tienda. Las antiguas siguen funcionando.",
+      "Una app no se entrega y se olvida. Shopify publica versiones nuevas de su API cada trimestre y retira las antiguas, así que hay que actualizarla. Lo acordamos por escrito desde el principio."
+     ],
+     "list": [
+      "Pruebas en una tienda de desarrollo antes de tocar la tuya",
+      "Solo los permisos que la app necesita",
+      "Claves guardadas en el servidor, nunca en la página",
+      "Para leer datos personales de clientes, como nombre o dirección, Shopify exige el plan Grow o superior en una app privada",
+      "Quién la aloja, quién la vigila y quién responde si falla"
+     ],
+     "href": [
+      "https://help.shopify.com/es/manual/apps/app-types/custom-apps",
+      "Apps personalizadas en la ayuda de Shopify"
+     ]
+    }
+   ],
+   "method": {
+    "h2": "Cómo construimos",
+    "steps": [
+     [
+      "El problema",
+      "Vemos cómo se hace hoy la tarea, con quién y con qué archivos. A veces basta con ordenar lo que ya tienes."
+     ],
+     [
+      "Propuesta por fases",
+      "Qué hace la primera versión, qué queda fuera, cuánto cuesta y cuándo está."
+     ],
+     [
+      "Primera versión",
+      "Pequeña y usable. Tu equipo la prueba con casos reales y corregimos lo que estorba."
+     ],
+     [
+      "Entrega",
+      "Accesos, una explicación escrita de cómo funciona y un plan para los cambios siguientes."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Una persona que conozca bien la tarea",
+      "Ejemplos reales: archivos, capturas, pedidos",
+      "Acceso de prueba a los sistemas que hay que conectar"
+     ]
+    ],
+    "out": [
+     "Qué dejamos claro antes de empezar",
+     [
+      "De quién es el código y dónde está alojado",
+      "Qué datos usa la app y quién puede verlos",
+      "Qué incluye el mantenimiento y qué se presupuesta aparte"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿Cuánto cuesta una app a medida?",
+     "Depende de los sistemas que conecta y de lo que tiene que hacer. Partimos el trabajo en fases con precio cerrado, para que puedas parar después de la primera si ya te sirve."
+    ],
+    [
+     "¿Cuánto tarda?",
+     "Una herramienta pequeña es mucho más rápida que una integración entre varios sistemas. En la propuesta ves qué se entrega en cada fase y cuándo."
+    ],
+    [
+     "¿Qué diferencia hay entre una app privada y una del App Store?",
+     "La privada se instala solo en tu tienda y se hace para tu proceso. La del App Store la usan muchas tiendas y cobra una cuota."
+    ],
+    [
+     "¿Se conecta con lo que ya uso?",
+     "Si tu programa tiene API o permite exportar archivos, casi siempre sí. Lo comprobamos antes de darte un precio."
+    ],
+    [
+     "¿Con qué tecnología trabajáis?",
+     "Sobre todo con Next.js y Supabase, y con las APIs de Shopify. Elegimos herramientas conocidas para que otro equipo pueda continuar si hace falta."
+    ],
+    [
+     "¿De quién es el código?",
+     "Queda por escrito en la propuesta, junto con los accesos y el alojamiento."
+    ],
+    [
+     "¿Y si después necesito cambios?",
+     "Los hacemos por fases, igual que la primera versión: qué cambia, para qué y cuándo está listo."
+    ]
+   ],
+   "related": [
+    "shopify",
+    "tiktok"
+   ],
+   "guides": [
+    "shopify-b2b-sin-plus"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "Custom apps",
+   "service": "Custom apps and dashboards for online stores",
+   "title": "Custom Shopify App Development for Your Store | Grow Nest",
+   "desc": "Custom Shopify apps, internal dashboards, API integrations and tools that take manual work off your team. Built in phases at a fixed price.",
+   "h1": "Custom Shopify apps for your store",
+   "intro": "When no app does what you need, we build it. Private Shopify apps, dashboards for your team and connections between the software you already use.",
+   "cta": "Tell us what you need",
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "Who it's for",
+      "Stores that pay for several apps and still copy data by hand."
+     ],
+     [
+      "What we build",
+      "Private Shopify apps, internal dashboards, API integrations and browser tools."
+     ],
+     [
+      "How we work",
+      "In phases. The first version is small and used with real data."
+     ],
+     [
+      "Who owns it",
+      "We put it in writing before we start: code, access and hosting."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "When your own tool makes sense",
+    "items": [
+     [
+      "You pay for five apps and none does quite what you want",
+      "We bring what you really use into a single tool."
+     ],
+     [
+      "Someone spends hours in a spreadsheet every week",
+      "If the task always follows the same steps, it can be automated."
+     ],
+     [
+      "Your data lives in places that don't talk",
+      "We connect the store to your warehouse, invoicing or CRM through their APIs."
+     ],
+     [
+      "The way you work doesn't fit a standard app",
+      "The tool adapts to your process, not the other way round."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What we build",
+    "p": "We choose the smallest solution that solves the problem.",
+    "groups": [
+     [
+      "Shopify apps",
+      [
+       "Private, installed only in your store",
+       "Inside the admin you already use",
+       "Only the permissions they need"
+      ]
+     ],
+     [
+      "Internal dashboards",
+      [
+       "Orders, sales and returns on one screen",
+       "Filters and alerts for your team",
+       "Access per user"
+      ]
+     ],
+     [
+      "Integrations",
+      [
+       "Shopify, TikTok Shop, carriers and CRM",
+       "Data that moves between systems on its own",
+       "An error log, so you know what failed"
+      ]
+     ],
+     [
+      "Automation",
+      [
+       "Shopify Flow when it's enough",
+       "Scheduled jobs when it isn't",
+       "Files converted to the format you're asked for"
+      ]
+     ],
+     [
+      "Browser tools",
+      [
+       "Work with nothing to install",
+       "Some work offline too",
+       "Handy in a warehouse or at a counter"
+      ]
+     ],
+     [
+      "Invoicing",
+      [
+       "Invoices and documents with your details",
+       "Your own numbering and formats",
+       "Exports for your accountant"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Tools we've already built",
+     "p": [
+      "These are real examples of finished work. We don't name clients."
+     ],
+     "cards": [
+      [
+       "TikTok Shop sales dashboard",
+       "Matches orders, commissions and payouts to show what's left from each sale."
+      ],
+      [
+       "Daily order tracking",
+       "Checks the status of each parcel and flags the ones stuck for days."
+      ],
+      [
+       "Label scanner for a warehouse",
+       "Scan the label in the browser and the order is logged."
+      ],
+      [
+       "File converter",
+       "Turns one channel's orders into the format another one wants, with no copying of columns."
+      ]
+     ]
+    },
+    {
+     "h2": "App Store app, Shopify Flow or custom?",
+     "p": [
+      "Code isn't always the answer. Before proposing a build, we check whether something simpler would do."
+     ],
+     "table": [
+      [
+       "Option",
+       "When it fits",
+       "What to keep in mind"
+      ],
+      [
+       "App Store app",
+       "The problem is common and the app solves all of it",
+       "A monthly fee and features you don't use"
+      ],
+      [
+       "Shopify Flow",
+       "Rules like “if this happens, do that”",
+       "Falls short with calculations or outside systems"
+      ],
+      [
+       "Custom app",
+       "Your process is your own, or several systems must connect",
+       "It has to be maintained. We discuss that from the start"
+      ]
+     ]
+    },
+    {
+     "h2": "Access, data and upkeep",
+     "p": [
+      "Since January 2026, new private Shopify apps are created in its developer dashboard, no longer in the store admin. Older ones keep working.",
+      "An app isn't something you deliver and forget. Shopify releases new versions of its API every quarter and retires the old ones, so the app has to be updated. We agree on that in writing from the start."
+     ],
+     "list": [
+      "Testing on a development store before touching yours",
+      "Only the permissions the app needs",
+      "Keys kept on the server, never in the page",
+      "To read customers' personal data, such as names or addresses, Shopify requires the Grow plan or higher for a private app",
+      "Who hosts it, who watches it and who answers if it fails"
+     ],
+     "href": [
+      "https://help.shopify.com/es/manual/apps/app-types/custom-apps",
+      "Custom apps in Shopify's help centre (in Spanish)"
+     ]
+    }
+   ],
+   "method": {
+    "h2": "How we build",
+    "steps": [
+     [
+      "The problem",
+      "We look at how the task is done today, by whom and with which files. Sometimes tidying up what you have is enough."
+     ],
+     [
+      "Proposal in phases",
+      "What the first version does, what's left out, what it costs and when it's ready."
+     ],
+     [
+      "First version",
+      "Small and usable. Your team tries it on real cases and we fix what gets in the way."
+     ],
+     [
+      "Handover",
+      "Access, a written explanation of how it works and a plan for what comes next."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "Someone who knows the task well",
+      "Real examples: files, screenshots, orders",
+      "Test access to the systems to connect"
+     ]
+    ],
+    "out": [
+     "What we settle before starting",
+     [
+      "Who owns the code and where it's hosted",
+      "What data the app uses and who can see it",
+      "What upkeep includes and what's quoted separately"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "How much does a custom app cost?",
+     "It depends on the systems it connects and what it has to do. We split the work into phases with a fixed price, so you can stop after the first if it already does the job."
+    ],
+    [
+     "How long does it take?",
+     "A small tool is far quicker than an integration across several systems. The proposal shows what's delivered in each phase and when."
+    ],
+    [
+     "What's the difference between a private app and an App Store app?",
+     "A private app is installed only in your store and built for your process. An App Store app is used by many stores and charges a fee."
+    ],
+    [
+     "Will it connect to what I already use?",
+     "If your software has an API or can export files, almost always. We check before giving you a price."
+    ],
+    [
+     "What technology do you use?",
+     "Mostly Next.js and Supabase, plus Shopify's APIs. We pick well-known tools so another team can take over if needed."
+    ],
+    [
+     "Who owns the code?",
+     "It's set out in the proposal, together with access and hosting."
+    ],
+    [
+     "What if I need changes later?",
+     "We do them in phases, like the first version: what changes, why and when it's ready."
+    ]
+   ],
+   "related": [
+    "shopify",
+    "tiktok"
+   ],
+   "guides": [],
+   "updated": "2026-12-23"
+  }
+ },
+ "tiktok": {
+  "es": {
+   "crumb": "TikTok Shop con Shopify",
+   "service": "Alta e integración de TikTok Shop con Shopify",
+   "title": "Integrar TikTok Shop con Shopify: Pedidos y Stock | Grow Nest",
+   "desc": "Conectamos TikTok Shop con tu tienda Shopify: alta en España, catálogo, stock, pedidos y revisión de liquidaciones. Servicio técnico, sin anuncios.",
+   "h1": "TikTok Shop, conectado a tu tienda Shopify",
+   "intro": "Damos de alta tu TikTok Shop, conectamos el catálogo y hacemos que los pedidos entren en Shopify. Es un servicio técnico: no gestionamos anuncios en TikTok.",
+   "cta": "Cuéntanos qué vendes en TikTok",
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Para quién",
+      "Tiendas Shopify que quieren vender dentro de TikTok, o que ya venden y tienen los datos descuadrados."
+     ],
+     [
+      "Qué hacemos",
+      "Alta, conexión, fichas, stock, pedidos y revisión de lo que te paga TikTok."
+     ],
+     [
+      "Países",
+      "La conexión de Shopify admite España, Reino Unido, Irlanda, Francia, Italia, Alemania y otros mercados."
+     ],
+     [
+      "Qué no hacemos",
+      "Anuncios en TikTok, vídeos ni gestión de creadores."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "Cuándo te hace falta",
+    "items": [
+     [
+      "La cuenta se queda en revisión o rechazada",
+      "Miramos qué dato no coincide entre tus documentos, tu tienda y lo que pide TikTok, y lo corregimos."
+     ],
+     [
+      "Vendes algo que ya no tienes",
+      "El stock no se actualiza entre los dos canales. Dejamos uno como referencia y comprobamos la sincronización."
+     ],
+     [
+      "Copias los pedidos a mano",
+      "Los pedidos de TikTok entran en Shopify, y tu equipo trabaja desde un solo sitio."
+     ],
+     [
+      "No sabes cuánto te queda de cada venta",
+      "Entre comisiones, afiliados, descuentos y devoluciones, el ingreso no se parece al precio. Lo cruzamos pedido a pedido."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "Qué incluye la integración",
+    "p": "Desde el registro hasta el primer cuadre de cuentas.",
+    "groups": [
+     [
+      "Alta",
+      [
+       "Lista de documentos antes de empezar",
+       "Datos de la tienda iguales en todas partes",
+       "Respuesta a los avisos de la revisión"
+      ]
+     ],
+     [
+      "Conexión",
+      [
+       "App de TikTok en Shopify",
+       "Ubicaciones y dirección verificables",
+       "Política de devoluciones visible en tu web"
+      ]
+     ],
+     [
+      "Fichas",
+      [
+       "Categoría y atributos correctos",
+       "Títulos y descripciones en el idioma del país",
+       "Fotos según las normas de TikTok"
+      ]
+     ],
+     [
+      "Stock y precio",
+      [
+       "Qué productos se publican y cuáles no",
+       "Sincronización comprobada con un cambio real",
+       "Margen de seguridad en productos con pocas unidades"
+      ]
+     ],
+     [
+      "Pedidos",
+      [
+       "Entrada en Shopify con sus datos",
+       "Estado del pedido de vuelta a TikTok",
+       "Cancelaciones y devoluciones probadas"
+      ]
+     ],
+     [
+      "Cuentas",
+      [
+       "Comisiones de la plataforma y de afiliados",
+       "Liquidaciones frente a pedidos",
+       "Un resumen que se entiende"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Qué necesitas para conectar TikTok Shop con Shopify",
+     "p": [
+      "Shopify pide unas condiciones antes de activar la conexión. Las revisamos primero, porque casi todos los bloqueos salen de aquí."
+     ],
+     "list": [
+      "Una tienda online activa y una cuenta de TikTok for Business",
+      "Una dirección verificable en las ubicaciones de Shopify, escrita igual que en Google Maps",
+      "Nombres de ubicación de 35 caracteres como máximo",
+      "Una página con la política de devoluciones",
+      "Productos permitidos por TikTok en tu país"
+     ],
+     "href": [
+      "https://help.shopify.com/en/manual/online-sales-channels/tiktok/setup",
+      "Requisitos en la ayuda de Shopify (en inglés)"
+     ]
+    },
+    {
+     "h2": "El precio de venta no es lo que cobras",
+     "p": [
+      "TikTok Shop descuenta su comisión, la del creador que ha traído la venta si trabajas con afiliados, y las devoluciones. A veces también hay descuentos que paga la plataforma y otros que pagas tú.",
+      "El dinero llega días después, agrupado en liquidaciones. Si nadie las compara con los pedidos, es difícil saber qué productos ganan dinero. Hemos creado un panel propio para hacer ese cruce y lo usamos para enseñarte el resultado por producto."
+     ]
+    },
+    {
+     "h2": "¿Tiene sentido para tu tienda?",
+     "p": [
+      "No para todas. Antes de dar de alta nada, lo hablamos con estos puntos delante."
+     ],
+     "table": [
+      [
+       "Encaja mejor",
+       "Encaja peor"
+      ],
+      [
+       "Producto que se entiende en un vídeo corto",
+       "Producto que necesita mucha explicación o medidas"
+      ],
+      [
+       "Margen que aguanta comisiones y afiliados",
+       "Margen muy justo"
+      ],
+      [
+       "Stock estable y envío rápido",
+       "Unidades únicas o hechas por encargo"
+      ],
+      [
+       "Alguien que publique vídeo con frecuencia",
+       "Nadie que pueda grabar"
+      ]
+     ]
+    }
+   ],
+   "method": {
+    "h2": "Cómo lo hacemos",
+    "steps": [
+     [
+      "Revisión",
+      "Miramos tu tienda, tus documentos y tus productos. Si falta algo, lo sabes antes de enviar la solicitud."
+     ],
+     [
+      "Alta y conexión",
+      "Registramos la tienda contigo delante, porque la cuenta es tuya, y la unimos a Shopify."
+     ],
+     [
+      "Prueba",
+      "Publicamos unos pocos productos y seguimos un pedido de principio a fin."
+     ],
+     [
+      "Cuadre",
+      "Con las primeras liquidaciones comparamos pedidos, comisiones y pagos."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Documentos de la empresa o de autónomo que pida TikTok",
+      "Acceso de colaborador a Shopify",
+      "La lista de productos que quieres vender ahí"
+     ]
+    ],
+    "out": [
+     "Qué no hacemos",
+     [
+      "Anuncios en TikTok",
+      "Grabar vídeos o buscar creadores",
+      "Prometer que TikTok apruebe la cuenta. Lo decide TikTok"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "¿TikTok Shop funciona en España?",
+     "Sí, desde diciembre de 2024. Shopify incluye a España entre los países con los que se puede conectar."
+    ],
+    [
+     "¿Se sincronizan los pedidos y el stock con Shopify?",
+     "Sí. La conexión sincroniza catálogo, stock, pedidos y su preparación. Lo comprobamos con cambios y pedidos reales antes de publicar todo el catálogo."
+    ],
+    [
+     "¿Gestionáis anuncios en TikTok?",
+     "No. Hacemos la parte técnica: alta, fichas, conexión y cuentas. Los anuncios los llevamos en Google y en Meta."
+    ],
+    [
+     "¿Revisáis lo que me paga TikTok Shop?",
+     "Sí. Cruzamos pedidos, comisiones, afiliados y liquidaciones para que veas cuánto te queda."
+    ],
+    [
+     "¿Y si mi tienda no está en Shopify?",
+     "Lo miramos en la primera consulta. Según la plataforma, se puede usar un conector o hacer una integración a medida."
+    ],
+    [
+     "¿Puedo vender en varios países?",
+     "Depende de los países que TikTok permita a tu cuenta. Empezamos por uno, lo dejamos estable y después ampliamos."
+    ],
+    [
+     "¿Cuánto cuesta?",
+     "Depende del número de productos y de si hay que corregir una cuenta existente. Te damos un precio cerrado después de la primera consulta, que es gratis."
+    ]
+   ],
+   "related": [
+    "shopify",
+    "apps"
+   ],
+   "guides": [
+    "shopify-b2b-sin-plus"
+   ],
+   "updated": "2026-12-23"
+  },
+  "en": {
+   "crumb": "TikTok Shop integration",
+   "service": "TikTok Shop setup and integration with Shopify",
+   "title": "TikTok Shop Integration with Shopify | Grow Nest",
+   "desc": "We connect TikTok Shop to your Shopify store: setup, catalogue, stock, orders and payout checks. A technical service, with no ad management.",
+   "h1": "TikTok Shop, connected to your Shopify store",
+   "intro": "We set up your TikTok Shop, connect the catalogue and get orders flowing into Shopify. It's a technical service: we don't manage TikTok ads.",
+   "cta": "Tell us what you sell on TikTok",
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "Who it's for",
+      "Shopify stores that want to sell inside TikTok, or already do and can't make the numbers add up."
+     ],
+     [
+      "What we do",
+      "Setup, connection, listings, stock, orders and a check on what TikTok pays you."
+     ],
+     [
+      "Countries",
+      "Shopify's connection supports Spain, the UK, Ireland, France, Italy, Germany and other markets."
+     ],
+     [
+      "What we don't do",
+      "TikTok ads, videos or creator management."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "When you need it",
+    "items": [
+     [
+      "The account is stuck in review or rejected",
+      "We find which detail doesn't match between your documents, your store and what TikTok asks for, and correct it."
+     ],
+     [
+      "You sell things you no longer have",
+      "Stock isn't updating between the two channels. We make one the reference and test the sync."
+     ],
+     [
+      "You copy orders by hand",
+      "TikTok orders arrive in Shopify, and your team works from one place."
+     ],
+     [
+      "You don't know what's left from each sale",
+      "Between commissions, affiliates, discounts and returns, income looks nothing like the price. We match it order by order."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What the integration includes",
+    "p": "From registration to the first reconciled payout.",
+    "groups": [
+     [
+      "Setup",
+      [
+       "A list of documents before you start",
+       "Store details that match everywhere",
+       "Answers to review notices"
+      ]
+     ],
+     [
+      "Connection",
+      [
+       "TikTok's app in Shopify",
+       "Locations and a verifiable address",
+       "A returns policy visible on your site"
+      ]
+     ],
+     [
+      "Listings",
+      [
+       "The right category and attributes",
+       "Titles and descriptions in the local language",
+       "Photos that follow TikTok's rules"
+      ]
+     ],
+     [
+      "Stock and price",
+      [
+       "Which products are listed and which aren't",
+       "Sync tested with a real change",
+       "A safety margin on low-stock products"
+      ]
+     ],
+     [
+      "Orders",
+      [
+       "Arriving in Shopify with their details",
+       "Order status sent back to TikTok",
+       "Cancellations and returns tested"
+      ]
+     ],
+     [
+      "Accounts",
+      [
+       "Platform and affiliate commissions",
+       "Payouts matched to orders",
+       "A summary you can understand"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "What you need to connect TikTok Shop to Shopify",
+     "p": [
+      "Shopify sets some conditions before it turns the connection on. We check them first, because most blocks come from here."
+     ],
+     "list": [
+      "A live online store and a TikTok for Business account",
+      "A verifiable address in your Shopify locations, written as it appears in Google Maps",
+      "Location names of 35 characters or fewer",
+      "A page with your returns policy",
+      "Products TikTok allows in your country"
+     ],
+     "href": [
+      "https://help.shopify.com/en/manual/online-sales-channels/tiktok/setup",
+      "Requirements in Shopify's help centre"
+     ]
+    },
+    {
+     "h2": "The sale price isn't what you're paid",
+     "p": [
+      "TikTok Shop takes its commission, the creator's if you work with affiliates, and any returns. Sometimes there are discounts paid by the platform and others paid by you.",
+      "The money arrives days later, grouped into payouts. If nobody compares them with the orders, it's hard to know which products make money. We've built our own dashboard for that, and use it to show you the result per product."
+     ]
+    },
+    {
+     "h2": "Does it make sense for your store?",
+     "p": [
+      "Not for every store. Before setting anything up, we talk it through with these points in front of us."
+     ],
+     "table": [
+      [
+       "A better fit",
+       "A worse fit"
+      ],
+      [
+       "A product you understand in a short video",
+       "A product that needs a lot of explaining or measuring"
+      ],
+      [
+       "A margin that can take commissions and affiliates",
+       "A very thin margin"
+      ],
+      [
+       "Steady stock and quick dispatch",
+       "One-off or made-to-order pieces"
+      ],
+      [
+       "Someone who posts video often",
+       "Nobody who can film"
+      ]
+     ]
+    }
+   ],
+   "method": {
+    "h2": "How we do it",
+    "steps": [
+     [
+      "Review",
+      "We look at your store, documents and products. If something's missing, you know before applying."
+     ],
+     [
+      "Setup and connection",
+      "We register the shop with you present, because the account is yours, and link it to Shopify."
+     ],
+     [
+      "Test",
+      "We list a few products and follow one order from start to finish."
+     ],
+     [
+      "Reconciliation",
+      "With the first payouts we compare orders, commissions and payments."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "The company or sole trader documents TikTok asks for",
+      "Collaborator access to Shopify",
+      "The list of products you want to sell there"
+     ]
+    ],
+    "out": [
+     "What we don't do",
+     [
+      "TikTok ads",
+      "Film videos or find creators",
+      "Promise that TikTok will approve the account. That's up to TikTok"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Does TikTok Shop work in Spain?",
+     "Yes, since December 2024. Shopify lists Spain among the countries you can connect."
+    ],
+    [
+     "Do orders and stock sync with Shopify?",
+     "Yes. The connection syncs catalogue, stock, orders and fulfilment. We test it with real changes and orders before listing the whole catalogue."
+    ],
+    [
+     "Do you manage TikTok ads?",
+     "No. We do the technical side: setup, listings, connection and accounts. The ads we run are on Google and Meta."
+    ],
+    [
+     "Do you check what TikTok Shop pays me?",
+     "Yes. We match orders, commissions, affiliates and payouts so you can see what's left."
+    ],
+    [
+     "What if my store isn't on Shopify?",
+     "We look at it in the first consultation. Depending on the platform, there may be a connector or we can build an integration."
+    ],
+    [
+     "Can I sell in several countries?",
+     "It depends on which countries TikTok allows for your account. We start with one, get it stable, then expand."
+    ],
+    [
+     "How much does it cost?",
+     "It depends on the number of products and whether an existing account needs fixing. We give you a fixed price after the first consultation, which is free."
+    ]
+   ],
    "related": [
     "shopify",
     "apps"
@@ -734,37 +3040,144 @@
   "es": {
    "crumb": "Auditoría de Meta Ads gratis",
    "service": "Auditoría gratuita de Meta Ads para tiendas online",
-   "label": "Auditoría gratis",
    "title": "Auditoría de Meta Ads Gratis para tu Tienda | Grow Nest",
-   "desc": "Revisamos gratis tu cuenta de Meta Ads, tu medición y tu tienda, y te decimos por escrito qué arreglar primero. Sin permanencia ni compromiso.",
+   "desc": "Auditoría de Meta Ads gratis: revisamos tu cuenta, tu medición y tu tienda, y te decimos por escrito qué arreglar primero. Sin compromiso.",
    "h1": "Auditoría de Meta Ads gratis",
    "intro": "Si pagas anuncios y no llegan las ventas, te decimos por qué. Miramos la cuenta, la medición y la tienda, y recibes por escrito qué arreglar primero.",
-   "blocks": [
-    {
-     "h2": "Qué revisamos",
-     "items": [
-      "Píxel y API de Conversiones: compras duplicadas, perdidas o sin importe",
-      "Estructura de campañas, presupuesto y fase de aprendizaje",
-      "Anuncios: cuáles gastan, cuáles venden y cuáles se han agotado",
-      "Catálogo: productos rechazados, precios y stock",
-      "Tu ficha de producto, el carrito y el pago desde un móvil",
-      "Envío y devoluciones: lo que el cliente ve antes de pagar"
+   "cta": "Pide tu auditoría gratis",
+   "short": {
+    "h2": "En pocas palabras",
+    "rows": [
+     [
+      "Qué es",
+      "Una revisión de tu cuenta de Meta Ads hecha por una persona, no un informe automático."
+     ],
+     [
+      "Cuánto cuesta",
+      "Nada. La primera consulta tampoco."
+     ],
+     [
+      "Qué recibes",
+      "Un documento con los problemas por orden de importancia y qué hacer con cada uno."
+     ],
+     [
+      "A qué te compromete",
+      "A nada. El documento es tuyo, trabajes con nosotros o no."
      ]
-    },
-    {
-     "h2": "Qué recibes",
-     "para": "Un documento corto con los problemas por orden de importancia, qué haríamos con cada uno y qué puedes arreglar tú sin ayuda. Es tuyo, trabajes con nosotros o no."
-    }
-   ],
+    ]
+   },
    "signs": {
     "h2": "Pídela si te pasa esto",
     "items": [
-     "Llevas semanas con anuncios y no sabes si seguir",
-     "Has subido el presupuesto y las ventas no se han movido",
-     "Otra agencia te enseña gráficos, pero tú no ves los pedidos",
-     "Vas a empezar con Meta Ads y quieres la base bien puesta"
+     [
+      "Llevas semanas anunciando y no sabes si seguir",
+      "Te decimos si el problema está en el anuncio, en la tienda o en los números."
+     ],
+     [
+      "Has subido el presupuesto y vendes lo mismo",
+      "Buscamos dónde se va el dinero de más."
+     ],
+     [
+      "Te enseñan gráficos, pero no ves los pedidos",
+      "Comparamos lo que dice Meta con lo que dice tu tienda."
+     ],
+     [
+      "Vas a empezar y quieres la base bien puesta",
+      "Revisamos la medición, el catálogo y la página antes del primer euro."
+     ]
     ]
    },
+   "scope": {
+    "h2": "Qué revisamos",
+    "p": "La misma lista en todas las cuentas, en este orden.",
+    "groups": [
+     [
+      "Medición",
+      [
+       "Compras duplicadas, perdidas o sin importe",
+       "Píxel y API de Conversiones con el mismo identificador",
+       "Dominio y evento de compra"
+      ]
+     ],
+     [
+      "Estructura",
+      [
+       "Objetivo de cada campaña",
+       "Presupuesto repartido entre demasiados conjuntos",
+       "Fase de aprendizaje y cambios recientes"
+      ]
+     ],
+     [
+      "Anuncios",
+      [
+       "Cuáles gastan y cuáles venden",
+       "Cuáles se han agotado",
+       "Si prueban ideas distintas o la misma repetida"
+      ]
+     ],
+     [
+      "Públicos",
+      [
+       "Clientes nuevos frente a los de siempre",
+       "Exclusión de compradores",
+       "Países mezclados sin motivo"
+      ]
+     ],
+     [
+      "Catálogo",
+      [
+       "Productos rechazados",
+       "Precio y stock al día",
+       "Variantes, fotos y conjuntos de productos"
+      ]
+     ],
+     [
+      "Tienda",
+      [
+       "Ficha, carrito y pago desde un móvil",
+       "Coste de envío antes del último paso",
+       "Si el anuncio y la página dicen lo mismo"
+      ]
+     ]
+    ]
+   },
+   "deep": [
+    {
+     "h2": "Cómo es el documento",
+     "p": [
+      "Corto y en orden. Cada punto dice qué pasa, por qué importa y qué haríamos. Este es un ejemplo inventado para enseñarte el formato, no el caso de un cliente."
+     ],
+     "table": [
+      [
+       "Prioridad",
+       "Qué pasa",
+       "Qué hacer"
+      ],
+      [
+       "1. Urgente",
+       "Cada compra llega dos veces a Meta",
+       "Usar el mismo identificador en el píxel y en la API de Conversiones"
+      ],
+      [
+       "2. Importante",
+       "El envío aparece solo al pagar",
+       "Mostrar el coste en la ficha y en el carrito"
+      ],
+      [
+       "3. Después",
+       "Ocho conjuntos con poco presupuesto",
+       "Unirlos en dos y dejar una semana sin cambios"
+      ]
+     ]
+    },
+    {
+     "h2": "Cuándo no te va a servir",
+     "p": [
+      "Si la cuenta no ha tenido campañas en mucho tiempo, hay poco que leer y nos centramos en la tienda y la medición. Si el producto no deja margen para pagar publicidad, ninguna campaña lo arregla, y te lo diremos.",
+      "Tampoco es una segunda opinión sobre tu agencia para usarla en una discusión. Miramos la cuenta, no a las personas."
+     ]
+    }
+   ],
    "method": {
     "h2": "Cómo funciona",
     "steps": [
@@ -774,15 +3187,33 @@
      ],
      [
       "Nos das acceso de lectura",
-      "Como partner, desde tu Business Manager. No necesitamos contraseñas y puedes quitar el acceso cuando quieras."
+      "Como partner, desde tu Business Manager. Sin contraseñas, y lo quitas cuando quieras."
      ],
      [
       "Revisamos",
-      "Comparamos la cuenta con los pedidos reales y hacemos el recorrido de compra desde un móvil."
+      "Comparamos la cuenta con los pedidos y hacemos el recorrido de compra desde un móvil."
      ],
      [
       "Te lo explicamos",
-      "Recibes el documento y resolvemos tus dudas en la primera consulta, que también es gratis."
+      "Recibes el documento y resolvemos tus dudas en la primera consulta."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "Qué necesitamos de ti",
+     [
+      "Acceso de lectura a la cuenta publicitaria",
+      "El enlace de tu tienda",
+      "Ventas aproximadas del último mes, para comparar"
+     ]
+    ],
+    "out": [
+     "Qué no hacemos",
+     [
+      "Cambiar nada en tu cuenta durante la auditoría",
+      "Pedirte contraseñas ni tarjeta",
+      "Insistir si decides no seguir"
      ]
     ]
    },
@@ -790,6 +3221,10 @@
     [
      "¿De verdad es gratis?",
      "Sí. La auditoría de Meta Ads y la primera consulta no cuestan nada. Si después quieres que llevemos la cuenta, te damos un precio cerrado."
+    ],
+    [
+     "¿Por qué la hacéis gratis?",
+     "Porque es la mejor forma de saber si podemos ayudarte, y de que tú veas cómo trabajamos antes de pagar."
     ],
     [
      "¿Vais a cambiar algo en mi cuenta?",
@@ -800,11 +3235,14 @@
      "Sí. En ese caso revisamos la tienda, la medición y el catálogo para que empieces con la base bien montada."
     ],
     [
-     "¿También auditáis Google Ads?",
-     "La auditoría gratuita es la de Meta Ads. Si también usas Google Ads, cuéntanoslo en la consulta y vemos cómo ayudarte."
+     "¿Puedo pedirla si ya trabajo con otra agencia?",
+     "Sí. El acceso de lectura no interfiere con su trabajo, y puedes compartir el documento con ellos."
+    ],
+    [
+     "¿También auditáis Google Ads gratis?",
+     "No. La gratuita es la de Meta Ads. Si también usas Google Ads, cuéntanoslo en la primera consulta."
     ]
    ],
-   "cta": "Pide tu auditoría gratis",
    "related": [
     "meta",
     "google"
@@ -818,55 +3256,180 @@
   "en": {
    "crumb": "Free Meta Ads audit",
    "service": "Free Meta Ads audit for online stores",
-   "label": "Free audit",
    "title": "Free Meta Ads Audit for Your Online Store | Grow Nest",
-   "desc": "We review your Meta Ads account, tracking and store for free, and tell you in writing what to fix first. No contract, no obligation.",
+   "desc": "Free Meta Ads audit: we review your account, your tracking and your store, and tell you in writing what to fix first. No commitment.",
    "h1": "Free Meta Ads audit",
-   "intro": "If you're paying for ads and sales aren't coming, we tell you why. We look at the account, the tracking and the store, and you get what to fix first in writing.",
-   "blocks": [
+   "intro": "If you're paying for ads and the sales aren't coming, we tell you why. We look at the account, the tracking and the store, and you get in writing what to fix first.",
+   "cta": "Get your free audit",
+   "short": {
+    "h2": "In short",
+    "rows": [
+     [
+      "What it is",
+      "A review of your Meta Ads account by a person, not an automatic report."
+     ],
+     [
+      "What it costs",
+      "Nothing. Neither does the first consultation."
+     ],
+     [
+      "What you get",
+      "A document with the problems in order of importance and what to do about each."
+     ],
+     [
+      "What you commit to",
+      "Nothing. The document is yours, whether you work with us or not."
+     ]
+    ]
+   },
+   "signs": {
+    "h2": "Ask for it if this sounds like you",
+    "items": [
+     [
+      "You've advertised for weeks and don't know whether to go on",
+      "We tell you if the problem is the ad, the store or the numbers."
+     ],
+     [
+      "You raised the budget and sell the same",
+      "We look for where the extra money goes."
+     ],
+     [
+      "You're shown charts but don't see the orders",
+      "We compare what Meta says with what your store says."
+     ],
+     [
+      "You're about to start and want solid groundwork",
+      "We check tracking, catalogue and page before the first euro."
+     ]
+    ]
+   },
+   "scope": {
+    "h2": "What we check",
+    "p": "The same list for every account, in this order.",
+    "groups": [
+     [
+      "Tracking",
+      [
+       "Duplicate, missing or zero-value purchases",
+       "Pixel and Conversions API sharing the same ID",
+       "Domain and purchase event"
+      ]
+     ],
+     [
+      "Structure",
+      [
+       "The objective of each campaign",
+       "Budget spread over too many ad sets",
+       "Learning phase and recent changes"
+      ]
+     ],
+     [
+      "Ads",
+      [
+       "Which ones spend and which ones sell",
+       "Which ones have worn out",
+       "Whether they test different ideas or repeat one"
+      ]
+     ],
+     [
+      "Audiences",
+      [
+       "New customers against existing ones",
+       "Buyers excluded",
+       "Countries mixed for no reason"
+      ]
+     ],
+     [
+      "Catalogue",
+      [
+       "Rejected products",
+       "Up-to-date price and stock",
+       "Variants, photos and product sets"
+      ]
+     ],
+     [
+      "Store",
+      [
+       "Product page, cart and checkout on a phone",
+       "Shipping cost before the last step",
+       "Whether the ad and the page say the same"
+      ]
+     ]
+    ]
+   },
+   "deep": [
     {
-     "h2": "What we check",
-     "items": [
-      "Pixel and Conversions API: duplicate, missing or valueless purchases",
-      "Campaign structure, budget and learning phase",
-      "Ads: which spend, which sell and which are worn out",
-      "Catalogue: disapproved products, prices and stock",
-      "Your product page, cart and payment on a phone",
-      "Shipping and returns: what the customer sees before paying"
+     "h2": "What the document looks like",
+     "p": [
+      "Short and in order. Each point says what's happening, why it matters and what we'd do. This is a made-up example to show the format, not a client's case."
+     ],
+     "table": [
+      [
+       "Priority",
+       "What's happening",
+       "What to do"
+      ],
+      [
+       "1. Urgent",
+       "Every purchase reaches Meta twice",
+       "Use the same ID in the pixel and the Conversions API"
+      ],
+      [
+       "2. Important",
+       "Shipping only appears at checkout",
+       "Show the cost on the product page and in the cart"
+      ],
+      [
+       "3. Later",
+       "Eight ad sets on a small budget",
+       "Merge them into two and leave a week without changes"
+      ]
      ]
     },
     {
-     "h2": "What you get",
-     "para": "A short document with the problems in order of importance, what we'd do about each and what you can fix without help. It's yours whether you work with us or not."
+     "h2": "When it won't help",
+     "p": [
+      "If the account hasn't run campaigns for a long time, there's little to read and we focus on the store and the tracking. If the product leaves no margin to pay for advertising, no campaign fixes that, and we'll tell you so.",
+      "It isn't a second opinion to win an argument with your agency either. We look at the account, not the people."
+     ]
     }
    ],
-   "signs": {
-    "h2": "Ask for it if this is you",
-    "items": [
-     "You've run ads for weeks and don't know whether to carry on",
-     "You raised the budget and sales didn't move",
-     "Another agency shows you charts, but you don't see the orders",
-     "You're about to start with Meta Ads and want a solid base"
-    ]
-   },
    "method": {
     "h2": "How it works",
     "steps": [
      [
       "You write to us",
-      "Through the form or on WhatsApp, with your store link and what worries you."
+      "Through the form or WhatsApp, with your store link and what's worrying you."
      ],
      [
-      "You give us view access",
-      "As a partner, from your Business Manager. We don't need passwords and you can remove access whenever you like."
+      "You give us read access",
+      "As a partner, from your Business Manager. No passwords, and you can remove it whenever you like."
      ],
      [
       "We review",
-      "We compare the account with real orders and go through the purchase on a phone."
+      "We compare the account with your orders and go through the purchase on a phone."
      ],
      [
       "We explain it",
-      "You get the document and we answer your questions in the first consultation, which is also free."
+      "You get the document, and we answer your questions in the first consultation."
+     ]
+    ]
+   },
+   "need": {
+    "yours": [
+     "What we need from you",
+     [
+      "Read access to the ad account",
+      "Your store link",
+      "Rough sales for the last month, to compare"
+     ]
+    ],
+    "out": [
+     "What we don't do",
+     [
+      "Change anything in your account during the audit",
+      "Ask for passwords or a card",
+      "Keep pushing if you decide not to go on"
      ]
     ]
    },
@@ -876,883 +3439,30 @@
      "Yes. The Meta Ads audit and the first consultation cost nothing. If you then want us to run the account, we give you a fixed price."
     ],
     [
+     "Why is it free?",
+     "Because it's the best way to know whether we can help, and for you to see how we work before paying."
+    ],
+    [
      "Will you change anything in my account?",
      "No. During the audit we only look. Any change is your decision."
     ],
     [
-     "Is it useful if I'm not advertising yet?",
-     "Yes. In that case we check the store, tracking and catalogue so you start on a solid base."
+     "Is it useful if I don't advertise yet?",
+     "Yes. In that case we review the store, tracking and catalogue so you start on solid ground."
     ],
     [
-     "Do you also audit Google Ads?",
-     "The free audit covers Meta Ads. If you use Google Ads too, tell us in the consultation and we'll see how to help."
+     "Can I ask for it if I already have an agency?",
+     "Yes. Read access doesn't interfere with their work, and you can share the document with them."
+    ],
+    [
+     "Do you also audit Google Ads for free?",
+     "No. The free one is for Meta Ads. If you also use Google Ads, tell us in the first consultation."
     ]
    ],
-   "cta": "Get your free audit",
    "related": [
     "meta",
     "google"
    ],
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
- "whatsapp": {
-  "es": {
-   "crumb": "WhatsApp marketing",
-   "service": "WhatsApp marketing y WhatsApp Business API para ecommerce",
-   "title": "Agencia WhatsApp Marketing para Ecommerce | Grow Nest",
-   "desc": "WhatsApp Business API conectado a tu tienda: carritos recuperados, avisos de pedido y envío, y campañas que se leen.",
-   "label": "WhatsApp marketing",
-   "h1": "Agencia de WhatsApp marketing para ecommerce",
-   "intro": "Conectamos la API de WhatsApp Business a tu tienda y automatizamos los mensajes que recuperan ventas y ahorran trabajo a tu equipo. Mensajes que tus clientes sí abren.",
-   "blocks": [
-    {
-     "h2": "Qué automatizamos en WhatsApp",
-     "items": [
-      "Alta de WhatsApp Business API y aprobación de plantillas",
-      "Recuperación de carritos y checkouts abandonados",
-      "Confirmación de pedido, envío y entrega",
-      "Avisos de vuelta al stock",
-      "Campañas a listas grandes de clientes",
-      "Bandeja compartida para tu equipo"
-     ]
-    },
-    {
-     "h2": "Cómo recuperamos un carrito abandonado",
-     "flow": [
-      "El cliente deja productos en el carrito sin pagar.",
-      "Recibe un WhatsApp con su carrito y un enlace directo para terminar la compra.",
-      "Si no compra, le llega un segundo recordatorio más tarde."
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "¿Qué es la API de WhatsApp Business?",
-     "Es la versión oficial de WhatsApp para empresas. Permite enviar mensajes automáticos desde tu tienda con plantillas aprobadas por Meta."
-    ],
-    [
-     "¿Puedo escribir a todos mis clientes por WhatsApp?",
-     "Solo a los que han dado su consentimiento. Te ayudamos a recogerlo en el checkout y en tus formularios."
-    ],
-    [
-     "¿Funciona con Shopify?",
-     "Sí. Conectamos WhatsApp a los eventos de tu tienda: carrito, pedido, envío y entrega."
-    ],
-    [
-     "¿Pierdo mi WhatsApp actual al pasar a la API?",
-     "Depende de cómo se conecte el número. Antes de tocar nada revisamos las opciones contigo, incluida la de usar un número nuevo."
-    ],
-    [
-     "¿Cuánto cuesta enviar mensajes?",
-     "Meta cobra por mensaje de plantilla, según el país y el tipo. Te pasamos la tarifa vigente de tus mercados antes de lanzar la primera campaña."
-    ]
-   ],
-   "cta": "Pide tu propuesta de WhatsApp",
-   "related": [
-    "email",
-    "envios"
-   ],
-   "signs": {
-    "h2": "Cuándo tiene sentido usar WhatsApp",
-    "items": [
-     "Tus clientes ya te escriben por WhatsApp para preguntar por su pedido",
-     "Muchos carritos se quedan sin pagar y el email no los recupera",
-     "Tu equipo copia y pega los mismos mensajes cada día",
-     "Los paquetes vuelven porque el cliente no vio el aviso"
-    ]
-   },
-   "method": {
-    "h2": "Cómo lo ponemos en marcha",
-    "steps": [
-     [
-      "Número y verificación",
-      "Damos de alta la API oficial y revisamos el número, el nombre visible y la cuenta de empresa en Meta."
-     ],
-     [
-      "Consentimiento",
-      "Añadimos la casilla de WhatsApp en el checkout y en tus formularios. Sin permiso claro no se envía ninguna campaña."
-     ],
-     [
-      "Plantillas",
-      "Escribimos los mensajes en el idioma de cada cliente y los enviamos a aprobación de Meta."
-     ],
-     [
-      "Conexión y prueba",
-      "Hacemos un pedido real de prueba y comprobamos que cada aviso sale una vez, a la hora correcta y con el enlace bueno."
-     ]
-    ]
-   },
-   "guides": [
-    "clics-pero-no-ventas"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "WhatsApp marketing",
-   "service": "WhatsApp marketing and WhatsApp Business API for ecommerce",
-   "title": "WhatsApp Marketing Agency for Ecommerce | Grow Nest",
-   "desc": "WhatsApp Business API connected to your store: recovered carts, order and delivery updates, and campaigns people read.",
-   "label": "WhatsApp marketing",
-   "h1": "WhatsApp marketing agency for ecommerce",
-   "intro": "We connect the WhatsApp Business API to your store and automate the messages that recover sales and save your team time. Messages your customers actually open.",
-   "blocks": [
-    {
-     "h2": "What we automate on WhatsApp",
-     "items": [
-      "WhatsApp Business API setup and template approval",
-      "Abandoned cart and checkout recovery",
-      "Order, shipping and delivery updates",
-      "Back-in-stock alerts",
-      "Campaigns to large customer lists",
-      "A shared inbox for your team"
-     ]
-    },
-    {
-     "h2": "How we recover an abandoned cart",
-     "flow": [
-      "The customer leaves products in the cart without paying.",
-      "They get a WhatsApp message with their cart and a direct link to finish buying.",
-      "If they don't buy, a second reminder arrives later."
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "What is the WhatsApp Business API?",
-     "The official version of WhatsApp for businesses. It sends automatic messages from your store using templates approved by Meta."
-    ],
-    [
-     "Can I message all my customers on WhatsApp?",
-     "Only those who have given consent. We help you collect it at checkout and in your forms."
-    ],
-    [
-     "Does it work with Shopify?",
-     "Yes. We connect WhatsApp to your store's events: cart, order, shipping and delivery."
-    ],
-    [
-     "Will I lose my current WhatsApp if I move to the API?",
-     "It depends on how the number is connected. Before touching anything we go through the options with you, including using a new number."
-    ],
-    [
-     "How much do messages cost?",
-     "Meta charges per template message, by country and type. We give you the current rates for your markets before the first campaign."
-    ]
-   ],
-   "cta": "Get a WhatsApp proposal",
-   "related": [
-    "email",
-    "envios"
-   ],
-   "signs": {
-    "h2": "When WhatsApp makes sense",
-    "items": [
-     "Customers already message you on WhatsApp to ask about their order",
-     "Many carts go unpaid and email doesn't bring them back",
-     "Your team copies and pastes the same messages every day",
-     "Parcels come back because the customer missed the delivery notice"
-    ]
-   },
-   "method": {
-    "h2": "How we set it up",
-    "steps": [
-     [
-      "Number and verification",
-      "We register the official API and check the number, display name and business account in Meta."
-     ],
-     [
-      "Consent",
-      "We add the WhatsApp opt-in to checkout and to your forms. Without clear permission no campaign goes out."
-     ],
-     [
-      "Templates",
-      "We write the messages in each customer's language and submit them to Meta for approval."
-     ],
-     [
-      "Connection and test",
-      "We place a real test order and check that each message goes out once, at the right time and with the right link."
-     ]
-    ]
-   },
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
- "email": {
-  "es": {
-   "crumb": "Email marketing",
-   "service": "Email marketing y Klaviyo para ecommerce",
-   "title": "Agencia Email Marketing Ecommerce y Klaviyo | Grow Nest",
-   "desc": "Flujos de Klaviyo que venden después del primer pedido, enviados desde un dominio que llega a la bandeja de entrada.",
-   "label": "Email marketing",
-   "h1": "Agencia de email marketing para ecommerce",
-   "intro": "Creamos flujos y campañas en Klaviyo o Shopify Email que siguen vendiendo después del primer pedido. Enviados desde un dominio que llega a la bandeja de entrada, no a spam.",
-   "blocks": [
-    {
-     "h2": "Flujos de email que montamos",
-     "items": [
-      "Bienvenida para nuevos suscriptores",
-      "Carrito y checkout abandonado",
-      "Productos vistos y no comprados",
-      "Post-compra: gracias, reseña y siguiente compra",
-      "Recuperación de clientes inactivos"
-     ]
-    },
-    {
-     "h2": "Qué más incluye",
-     "items": [
-      "Formularios y popups de suscripción",
-      "Segmentos y calendario de campañas",
-      "Entregabilidad: SPF, DKIM, DMARC y dominio de envío propio"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "¿Klaviyo o Shopify Email?",
-     "Shopify Email basta para empezar. Klaviyo es mejor cuando necesitas segmentos avanzados y flujos con varias ramas."
-    ],
-    [
-     "¿Por qué mis emails llegan a spam?",
-     "Casi siempre es la configuración del dominio: SPF, DKIM o DMARC. Lo revisamos y lo corregimos."
-    ],
-    [
-     "¿Podéis trabajar con mi cuenta de Klaviyo actual?",
-     "Sí. Revisamos lo que ya tienes, conservamos lo que funciona y corregimos el resto. La cuenta sigue siendo tuya."
-    ],
-    [
-     "¿Escribís vosotros los correos?",
-     "Sí, en español y en inglés. Tú los apruebas antes de que salgan."
-    ]
-   ],
-   "cta": "Pide tu propuesta de email marketing",
-   "related": [
-    "whatsapp",
-    "shopify"
-   ],
-   "signs": {
-    "h2": "Señales de que tu email puede dar más",
-    "items": [
-     "Solo envías correos cuando hay rebajas",
-     "El flujo de bienvenida es el que traía la plantilla",
-     "Nadie en tu equipo sabe si los correos llegan a la bandeja de entrada",
-     "Quien compró una vez no vuelve a saber de ti"
-    ]
-   },
-   "method": {
-    "h2": "Cómo montamos tu email marketing",
-    "steps": [
-     [
-      "Dominio",
-      "Antes de diseñar nada revisamos SPF, DKIM y DMARC. Un buen correo no sirve si acaba en spam."
-     ],
-     [
-      "Flujos primero",
-      "Empezamos por los automáticos: bienvenida, checkout abandonado y post-compra. Trabajan todos los días sin que nadie pulse enviar."
-     ],
-     [
-      "Segmentos",
-      "Separamos a quien compra a menudo, a quien compró una vez y a quien ya no abre. Cada grupo recibe algo distinto."
-     ],
-     [
-      "Limpieza",
-      "Dejamos de escribir a quien no abre desde hace meses. La lista es más pequeña, pero llega mejor."
-     ]
-    ]
-   },
-   "guides": [
-    "clics-pero-no-ventas"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "Email marketing",
-   "service": "Email marketing and Klaviyo for ecommerce",
-   "title": "Email Marketing & Klaviyo Agency for Ecommerce | Grow Nest",
-   "desc": "Klaviyo flows that keep selling after the first order, sent from a domain that reaches the inbox.",
-   "label": "Email marketing",
-   "h1": "Email marketing agency for ecommerce",
-   "intro": "We build Klaviyo or Shopify Email flows and campaigns that keep selling after the first order. Sent from a domain that lands in the inbox, not in spam.",
-   "blocks": [
-    {
-     "h2": "Email flows we build",
-     "items": [
-      "Welcome series for new subscribers",
-      "Abandoned cart and checkout",
-      "Browse abandonment",
-      "Post-purchase: thank you, review and next order",
-      "Win-back for inactive customers"
-     ]
-    },
-    {
-     "h2": "What else is included",
-     "items": [
-      "Signup forms and pop-ups",
-      "Segments and a campaign calendar",
-      "Deliverability: SPF, DKIM, DMARC and your own sending domain"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "Klaviyo or Shopify Email?",
-     "Shopify Email is enough to start. Klaviyo is better when you need advanced segments and flows with several branches."
-    ],
-    [
-     "Why do my emails land in spam?",
-     "Almost always it's the domain setup: SPF, DKIM or DMARC. We check it and fix it."
-    ],
-    [
-     "Can you work with my existing Klaviyo account?",
-     "Yes. We review what you have, keep what works and fix the rest. The account stays yours."
-    ],
-    [
-     "Do you write the emails?",
-     "Yes, in Spanish and English. You approve them before they go out."
-    ]
-   ],
-   "cta": "Get an email marketing proposal",
-   "related": [
-    "whatsapp",
-    "shopify"
-   ],
-   "signs": {
-    "h2": "Signs your email could do more",
-    "items": [
-     "You only send emails when there's a sale on",
-     "The welcome flow is the one that came with the template",
-     "Nobody on your team knows whether emails reach the inbox",
-     "People who bought once never hear from you again"
-    ]
-   },
-   "method": {
-    "h2": "How we set up your email marketing",
-    "steps": [
-     [
-      "Domain",
-      "Before designing anything we check SPF, DKIM and DMARC. A good email is no use in the spam folder."
-     ],
-     [
-      "Flows first",
-      "We start with the automatic ones: welcome, abandoned checkout and post-purchase. They work every day without anyone pressing send."
-     ],
-     [
-      "Segments",
-      "We separate frequent buyers, one-time buyers and people who no longer open. Each group gets something different."
-     ],
-     [
-      "Clean-up",
-      "We stop writing to people who haven't opened in months. The list is smaller, but it lands better."
-     ]
-    ]
-   },
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
- "envios": {
-  "es": {
-   "crumb": "Envíos y devoluciones",
-   "service": "Logística de envíos y devoluciones para ecommerce",
-   "title": "Envíos y Devoluciones para Ecommerce | Grow Nest",
-   "desc": "Tarifas, etiquetas, seguimiento diario y alertas de devolución para que cada paquete llegue a su destino.",
-   "label": "Envíos y devoluciones",
-   "h1": "Envíos y devoluciones para ecommerce",
-   "intro": "Nuestro trabajo no acaba en el checkout. Configuramos tarifas, etiquetas y seguimiento para que cada paquete llegue a su destino, y te avisamos antes de que vuelva.",
-   "blocks": [
-    {
-     "h2": "Qué hacemos en logística",
-     "items": [
-      "Tarifas de transportistas y zonas de envío por peso (FedEx, Correos)",
-      "Calculadoras de envío en la tienda y barras de envío gratis por país",
-      "Generación de etiquetas y archivos de envío masivos",
-      "Seguimiento diario de cada pedido, con alertas de paquetes parados",
-      "Recordatorios al cliente para recoger su paquete antes de que se devuelva",
-      "App de escaneo para paquetes de salida y devueltos en el almacén"
-     ]
-    },
-    {
-     "h2": "Menos devoluciones, más pedidos entregados",
-     "para": "Muchos paquetes vuelven porque el cliente no estaba en casa o no sabe que su pedido le espera en la oficina. Nuestro seguimiento detecta esos casos a tiempo y le envía al cliente la dirección de recogida."
-    }
-   ],
-   "faq": [
-    [
-     "¿Con qué transportistas trabajáis?",
-     "FedEx y Correos. Si usas otro, cuéntanoslo y lo revisamos."
-    ],
-    [
-     "¿Sirve también para pedidos de marketplace?",
-     "Sí. Los pedidos de Shopify, TikTok Shop y Amazon se siguen en el mismo sistema."
-    ],
-    [
-     "¿Hacéis vosotros el transporte?",
-     "No. El transporte lo hace tu empresa de mensajería, con tu contrato. Nosotros ponemos el sistema, el seguimiento y los avisos."
-    ],
-    [
-     "¿Puedo usar solo el seguimiento?",
-     "Sí. Se puede empezar por el seguimiento diario y añadir etiquetas y tarifas más adelante."
-    ]
-   ],
-   "cta": "Pide tu propuesta de logística",
-   "related": [
-    "whatsapp",
-    "marketplaces"
-   ],
-   "signs": {
-    "h2": "Dónde se pierde el dinero en los envíos",
-    "items": [
-     "Direcciones incompletas que nadie corrige antes de imprimir la etiqueta",
-     "Paquetes que esperan en la oficina de Correos sin que el cliente lo sepa",
-     "Etiquetas y números de seguimiento copiados a mano",
-     "Devoluciones que llegan al almacén y tardan días en registrarse"
-    ]
-   },
-   "method": {
-    "h2": "Cómo ordenamos tus envíos",
-    "steps": [
-     [
-      "Tarifas",
-      "Revisamos peso, zonas y transportista para que el precio que ve el cliente sea el que pagas tú."
-     ],
-     [
-      "Etiquetas",
-      "Pasamos los pedidos al formato de tu transportista en bloque, sin copiar datos uno a uno."
-     ],
-     [
-      "Seguimiento diario",
-      "Cada día miramos el estado de todos los envíos y separamos los que no se mueven."
-     ],
-     [
-      "Aviso al cliente",
-      "Si un paquete espera recogida o falta un dato, el cliente recibe un mensaje con lo que tiene que hacer y hasta cuándo."
-     ]
-    ]
-   },
-   "guides": [
-    "clics-pero-no-ventas"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "Shipping & returns",
-   "service": "Shipping and returns logistics for ecommerce",
-   "title": "Ecommerce Shipping & Returns Management | Grow Nest",
-   "desc": "Rates, labels, daily tracking and return alerts so every parcel reaches its destination.",
-   "label": "Shipping & returns",
-   "h1": "Shipping and returns for ecommerce",
-   "intro": "Our work doesn't stop at checkout. We set up rates, labels and tracking so every parcel arrives, and we warn you before one comes back.",
-   "blocks": [
-    {
-     "h2": "What we do in logistics",
-     "items": [
-      "Carrier rates and weight-based shipping zones (FedEx, Correos)",
-      "Shipping calculators and free-shipping bars by country",
-      "Label generation and bulk shipping files",
-      "Daily tracking of every order, with alerts for stuck parcels",
-      "Reminders that get customers to collect parcels before they're returned",
-      "A warehouse scanning app for outgoing and returned parcels"
-     ]
-    },
-    {
-     "h2": "Fewer returns, more delivered orders",
-     "para": "Many parcels come back because the customer wasn't home or doesn't know the order is waiting at the post office. Our tracking spots these cases in time and sends the customer the pickup address."
-    }
-   ],
-   "faq": [
-    [
-     "Which carriers do you work with?",
-     "FedEx and Correos. If you use another one, tell us and we'll look at it."
-    ],
-    [
-     "Does it work for marketplace orders too?",
-     "Yes. Orders from Shopify, TikTok Shop and Amazon are tracked in the same system."
-    ],
-    [
-     "Do you carry the parcels yourselves?",
-     "No. Your courier does, under your contract. We provide the system, the tracking and the notices."
-    ],
-    [
-     "Can I use only the tracking?",
-     "Yes. You can start with daily tracking and add labels and rates later."
-    ]
-   ],
-   "cta": "Get a shipping proposal",
-   "related": [
-    "whatsapp",
-    "marketplaces"
-   ],
-   "signs": {
-    "h2": "Where shipping loses you money",
-    "items": [
-     "Incomplete addresses nobody fixes before the label is printed",
-     "Parcels waiting at the post office without the customer knowing",
-     "Labels and tracking numbers copied by hand",
-     "Returns that reach the warehouse and take days to be logged"
-    ]
-   },
-   "method": {
-    "h2": "How we put your shipping in order",
-    "steps": [
-     [
-      "Rates",
-      "We check weight, zones and carrier so the price the customer sees matches what you pay."
-     ],
-     [
-      "Labels",
-      "We turn orders into your carrier's format in bulk, with no copying one by one."
-     ],
-     [
-      "Daily tracking",
-      "Every day we look at the status of all shipments and pick out the ones that aren't moving."
-     ],
-     [
-      "Customer notice",
-      "If a parcel is waiting for collection or a detail is missing, the customer gets a message with what to do and by when."
-     ]
-    ]
-   },
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
- "marketplaces": {
-  "es": {
-   "crumb": "TikTok Shop y Amazon",
-   "service": "Integración de pedidos y fichas de TikTok Shop y Amazon",
-   "title": "Integrar TikTok Shop y Amazon con Shopify | Grow Nest",
-   "desc": "Conectamos TikTok Shop y Amazon con tu tienda: alta, fichas, pedidos, archivos de envío y seguimiento. Sin gestión de anuncios en esas plataformas.",
-   "label": "TikTok Shop y Amazon",
-   "h1": "TikTok Shop y Amazon, conectados a tu tienda",
-   "intro": "Damos de alta tus fichas, pasamos los pedidos a tu sistema y subimos el seguimiento. Es un servicio técnico: no gestionamos anuncios en TikTok ni en Amazon.",
-   "blocks": [
-    {
-     "h2": "TikTok Shop",
-     "items": [
-      "Alta de la tienda, fichas de producto y procesamiento de pedidos",
-      "Archivos de envío y subida del número de seguimiento",
-      "Auditorías de ventas, afiliados y liquidaciones"
-     ]
-    },
-    {
-     "h2": "Amazon",
-     "items": [
-      "Fichas de producto: título, bullets, descripción y palabras clave, también para Amazon.es",
-      "Archivos de envío y seguimiento"
-     ]
-    },
-    {
-     "h2": "Todo bajo el mismo control",
-     "para": "Los pedidos de TikTok Shop y Amazon entran en el mismo sistema de seguimiento de envíos que tu tienda. Ves en un solo sitio qué está en camino, qué está parado y qué vuelve."
-    }
-   ],
-   "faq": [
-    [
-     "¿Podéis adaptar mis fichas de Shopify a Amazon.es?",
-     "Sí. Convertimos tus descripciones de Shopify en fichas de Amazon.es en español: título, bullets, descripción y palabras clave."
-    ],
-    [
-     "¿Revisáis lo que me paga TikTok Shop?",
-     "Sí. Cruzamos pedidos, comisiones de afiliados y liquidaciones para que sepas cuánto ganas de verdad."
-    ],
-    [
-     "¿Gestionáis anuncios en TikTok o Amazon?",
-     "No. Ahí hacemos solo la parte técnica: fichas, pedidos, envíos e integración. Los anuncios los llevamos en Meta y en Google."
-    ]
-   ],
-   "cta": "Cuéntanos qué canales usas",
-   "related": [
-    "envios",
-    "apps"
-   ],
-   "signs": {
-    "h2": "Cuándo te hace falta",
-    "items": [
-     "Entras en tres paneles distintos para preparar los envíos del día",
-     "El stock de un canal no coincide con el de los demás",
-     "Subes los números de seguimiento uno a uno",
-     "No sabes qué queda después de comisiones y afiliados"
-    ]
-   },
-   "method": {
-    "h2": "Cómo hacemos la integración",
-    "steps": [
-     [
-      "Revisión de la cuenta",
-      "Miramos el estado de la tienda, los avisos pendientes y los datos fiscales y de envío."
-     ],
-     [
-      "Fichas",
-      "Adaptamos título, descripción, medidas y fotos a las normas de cada marketplace, en su idioma."
-     ],
-     [
-      "Pedidos y envíos",
-      "Convertimos los pedidos al archivo de tu transportista y devolvemos el seguimiento a cada canal."
-     ],
-     [
-      "Cuadre",
-      "Comparamos pedidos, comisiones y pagos para que los números coincidan."
-     ]
-    ]
-   },
-   "guides": [
-    "shopify-b2b-sin-plus"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "TikTok Shop & Amazon",
-   "service": "TikTok Shop and Amazon order and listing integration",
-   "title": "Connect TikTok Shop & Amazon to Shopify | Grow Nest",
-   "desc": "We connect TikTok Shop and Amazon to your store: setup, listings, orders, shipping files and tracking. No ad management on those platforms.",
-   "label": "TikTok Shop & Amazon",
-   "h1": "TikTok Shop and Amazon, connected to your store",
-   "intro": "We set up your listings, bring orders into your system and upload tracking. This is a technical service: we don't manage ads on TikTok or Amazon.",
-   "blocks": [
-    {
-     "h2": "TikTok Shop",
-     "items": [
-      "Shop setup, product listings and order processing",
-      "Shipping files and tracking number uploads",
-      "Sales, affiliate and settlement audits"
-     ]
-    },
-    {
-     "h2": "Amazon",
-     "items": [
-      "Product listings: title, bullet points, description and keywords, including Amazon.es",
-      "Shipping files and tracking"
-     ]
-    },
-    {
-     "h2": "Everything under one control",
-     "para": "TikTok Shop and Amazon orders go into the same shipment-tracking system as your store. You see in one place what's on the way, what's stuck and what's coming back."
-    }
-   ],
-   "faq": [
-    [
-     "Can you turn my Shopify listings into Amazon.es listings?",
-     "Yes. We turn your Shopify descriptions into Spanish Amazon.es listings: title, bullet points, description and keywords."
-    ],
-    [
-     "Do you check what TikTok Shop pays me?",
-     "Yes. We match orders, affiliate commissions and settlements so you know what you really earn."
-    ],
-    [
-     "Do you manage ads on TikTok or Amazon?",
-     "No. There we only do the technical side: listings, orders, shipping and integration. We run ads on Meta and Google."
-    ]
-   ],
-   "cta": "Tell us which channels you use",
-   "related": [
-    "envios",
-    "apps"
-   ],
-   "signs": {
-    "h2": "When you need it",
-    "items": [
-     "You open three dashboards to prepare the day's shipments",
-     "Stock in one channel doesn't match the others",
-     "You upload tracking numbers one by one",
-     "You don't know what's left after commissions and affiliates"
-    ]
-   },
-   "method": {
-    "h2": "How we do the integration",
-    "steps": [
-     [
-      "Account check",
-      "We look at the shop's status, pending warnings, and tax and shipping details."
-     ],
-     [
-      "Listings",
-      "We adapt title, description, sizes and photos to each marketplace's rules, in its language."
-     ],
-     [
-      "Orders and shipping",
-      "We turn orders into your carrier's file and send tracking back to each channel."
-     ],
-     [
-      "Reconciliation",
-      "We compare orders, commissions and payouts so the numbers match."
-     ]
-    ]
-   },
-   "guides": [],
-   "updated": "2026-12-23"
-  }
- },
- "apps": {
-  "es": {
-   "crumb": "Apps a medida",
-   "service": "Desarrollo de apps y dashboards a medida para ecommerce",
-   "title": "Desarrollo de Apps a Medida para Ecommerce | Grow Nest",
-   "desc": "Cuando ninguna app hace lo que necesitas, la creamos: apps web, integraciones y paneles para tu equipo.",
-   "label": "Apps a medida",
-   "h1": "Desarrollo de apps y dashboards a medida para ecommerce",
-   "intro": "Cuando ninguna app hace lo que necesitas, la construimos. Apps web, herramientas internas y paneles conectados a tu tienda Shopify, tus marketplaces y tus transportistas.",
-   "blocks": [
-    {
-     "h2": "Qué construimos",
-     "items": [
-      "Apps web con Next.js y Supabase",
-      "Paneles de pedidos, ventas y devoluciones",
-      "Herramientas de navegador que funcionan sin conexión, sin instalar nada",
-      "Apps de facturación",
-      "Integraciones por API entre Shopify, TikTok Shop, Amazon, transportistas y CRM"
-     ]
-    },
-    {
-     "h2": "Herramientas que ya hemos creado",
-     "items": [
-      "Un sistema que sigue cada envío a diario y avisa de los paquetes parados",
-      "Una app de escaneo de etiquetas para el almacén",
-      "Un convertidor de archivos de envío entre marketplaces",
-      "Un panel de auditoría de ventas de TikTok Shop"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "¿Cuánto tarda una herramienta a medida?",
-     "Depende del alcance. Después de la auditoría te damos un plan por fases, con lo que entregamos en cada una."
-    ],
-    [
-     "¿Se conecta con lo que ya uso?",
-     "Sí. Trabajamos con las APIs de Shopify, marketplaces, transportistas y CRM."
-    ],
-    [
-     "¿De quién es el código?",
-     "Lo dejamos claro en la propuesta antes de empezar, junto con los accesos y el alojamiento."
-    ],
-    [
-     "¿Y si después necesito cambios?",
-     "Los hacemos por fases, igual que la primera versión: qué se cambia, para qué y cuándo está listo."
-    ]
-   ],
-   "cta": "Cuéntanos qué necesitas",
-   "related": [
-    "shopify",
-    "envios"
-   ],
-   "signs": {
-    "h2": "Cuándo conviene una herramienta propia",
-    "items": [
-     "Pagas varias apps y ninguna hace justo lo que necesitas",
-     "Alguien del equipo pasa horas en Excel cada semana",
-     "Los datos viven en sitios que no se hablan entre sí",
-     "Tu forma de trabajar no encaja en una app estándar"
-    ]
-   },
-   "method": {
-    "h2": "Cómo construimos",
-    "steps": [
-     [
-      "El problema, no la app",
-      "Vemos cómo se hace la tarea hoy, con quién y con qué archivos. A veces basta con ordenar lo que ya tienes."
-     ],
-     [
-      "Primera versión",
-      "Entregamos pronto una versión pequeña que resuelve lo principal, para usarla con pedidos reales."
-     ],
-     [
-      "Ajustes",
-      "Tu equipo la prueba y corregimos lo que estorba en el día a día."
-     ],
-     [
-      "Entrega",
-      "Recibes la herramienta, los accesos y una explicación escrita de cómo funciona."
-     ]
-    ]
-   },
-   "guides": [
-    "shopify-b2b-sin-plus"
-   ],
-   "updated": "2026-12-23"
-  },
-  "en": {
-   "crumb": "Custom apps",
-   "service": "Custom apps and dashboards for ecommerce",
-   "title": "Custom Apps & Dashboards for Ecommerce | Grow Nest",
-   "desc": "When no app does what you need, we build it: web apps, integrations and dashboards for your team.",
-   "label": "Custom apps",
-   "h1": "Custom apps and dashboards for ecommerce",
-   "intro": "When no app does what you need, we build it. Web apps, internal tools and dashboards connected to your Shopify store, your marketplaces and your carriers.",
-   "blocks": [
-    {
-     "h2": "What we build",
-     "items": [
-      "Web apps with Next.js and Supabase",
-      "Order, sales and returns dashboards",
-      "Browser tools that work offline, with nothing to install",
-      "Invoicing and billing apps",
-      "API integrations between Shopify, TikTok Shop, Amazon, carriers and CRMs"
-     ]
-    },
-    {
-     "h2": "Tools we have already built",
-     "items": [
-      "A system that tracks every shipment daily and flags stuck parcels",
-      "A label-scanning app for the warehouse",
-      "A shipping-file converter between marketplaces",
-      "A TikTok Shop sales audit dashboard"
-     ]
-    }
-   ],
-   "faq": [
-    [
-     "How long does a custom tool take?",
-     "It depends on the scope. After the audit we give you a phased plan with what we deliver in each phase."
-    ],
-    [
-     "Will it connect to what I already use?",
-     "Yes. We work with the APIs of Shopify, marketplaces, carriers and CRMs."
-    ],
-    [
-     "Who owns the code?",
-     "We make that clear in the proposal before starting, along with access and hosting."
-    ],
-    [
-     "What if I need changes later?",
-     "We do them in phases, like the first version: what changes, why, and when it's ready."
-    ]
-   ],
-   "cta": "Tell us what you need",
-   "related": [
-    "shopify",
-    "envios"
-   ],
-   "signs": {
-    "h2": "When your own tool makes sense",
-    "items": [
-     "You pay for several apps and none does quite what you need",
-     "Someone on the team spends hours in Excel every week",
-     "Your data lives in places that don't talk to each other",
-     "The way you work doesn't fit a standard app"
-    ]
-   },
-   "method": {
-    "h2": "How we build",
-    "steps": [
-     [
-      "The problem, not the app",
-      "We see how the task is done today, by whom and with which files. Sometimes tidying up what you have is enough."
-     ],
-     [
-      "First version",
-      "We deliver a small version early that solves the main thing, so you can use it with real orders."
-     ],
-     [
-      "Adjustments",
-      "Your team tries it and we fix what gets in the way day to day."
-     ],
-     [
-      "Handover",
-      "You get the tool, the access details and a written explanation of how it works."
-     ]
-    ]
-   },
    "guides": [],
    "updated": "2026-12-23"
   }

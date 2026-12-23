@@ -20,7 +20,7 @@ Every push to `main` goes live on www.grownest.pro by itself. Every push to anot
    ---
    ```
 
-   `service` is one of `meta`, `google`, `shopify`, `b2b`, `audit`, `whatsapp`, `email`, `envios`, `marketplaces`, `apps`.
+   `service` is one of `google`, `meta`, `shopify`, `b2b`, `apps`, `tiktok`, `audit`.
    Optional: `updated: 2027-02-01` when the text changes, `translation: file-name` for the same guide in the other language (set it in both files), `draft: true` to keep it hidden.
 3. Write the text in Markdown. Use `##` for headings; the title is added for you.
 4. Push. The guides list, home page, service page, sitemap and structured data update on their own.

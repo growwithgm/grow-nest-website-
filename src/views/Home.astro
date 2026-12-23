@@ -21,7 +21,7 @@ const contact = es ? '#contacto' : '#contact';
   </section>
   <Shopfront lang={lang} />
   <section class="sec two"><h2>{h.pain_h2}</h2><ul class="rows">{h.pain.map(([a, b, k]) => <li><a href={PATHS[k][lang]}><b>{a}</b><span>{b}</span><Arrow /></a></li>)}</ul></section>
-  <section class="sec blue on-dark" id={es ? 'servicios' : 'services'}><h2>{h.svc_h2}</h2><ul class="tags">{h.svc.map(([k, a, b], i) => <li id={i === 0 ? 'meta-ads' : undefined}><a href={PATHS[k][lang]}><h3>{a}</h3><p>{b}</p></a></li>)}</ul></section>
+  <section class="sec blue on-dark" id={es ? 'servicios' : 'services'}><h2>{h.svc_h2}</h2><ul class="tags three">{h.svc.map(([k, a, b]) => <li id={k === 'meta' ? 'meta-ads' : undefined}><a href={PATHS[k][lang]}><h3>{a}</h3><p>{b}</p></a></li>)}</ul></section>
   <section class="sec" id={es ? 'como-trabajamos' : 'how-we-work'}><h2>{h.how_h2}</h2><ol class="steps">{h.steps.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
   <section class="sec sig greenbg">{h.proof.map(([a, b]) => <p><b>{a}</b>{b}</p>)}</section>
   <section class="sec me">

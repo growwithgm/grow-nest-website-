@@ -4,8 +4,8 @@ const { name, lang } = Astro.props;
 const es = lang === 'es';
 const L = (a: string, b: string) => (es ? a : b);
 const sign: Record<string, string> = {
-  meta: 'Meta Ads', google: 'Google Ads', shopify: 'Shopify', b2b: L('Mayoristas', 'Wholesale'), audit: L('Gratis', 'Free'), whatsapp: 'WhatsApp', email: 'Email',
-  envios: L('Envíos', 'Shipping'), marketplaces: L('Todo conectado', 'All connected'), apps: L('A medida', 'Made to fit'), guides: L('Guías', 'Guides'), contact: L('Pasa', 'Come in'),
+  meta: 'Meta Ads', google: 'Google Ads', shopify: 'Shopify', b2b: L('Mayoristas', 'Wholesale'), audit: L('Gratis', 'Free'),
+  tiktok: 'TikTok Shop', apps: L('A medida', 'Made to fit'), guides: L('Guías', 'Guides'), contact: L('Pasa', 'Come in'),
 };
 const w = Math.max(150, sign[name].length * 17 + 40);
 ---
@@ -36,24 +36,11 @@ const w = Math.max(150, sign[name].length * 17 + 40);
     <circle cx="438" cy="222" r="56" fill="#BFE6F2" fill-opacity=".75" stroke="#0B5D7E" stroke-width="13"/><path d="M478 264l48 58" stroke="#E2543E" stroke-width="18" stroke-linecap="round"/><path d="M414 240l16-22 14 12 20-30" fill="none" stroke="#063E55" stroke-width="7"/>
     <rect x="84" y="250" width="60" height="80" rx="30" fill="#F0A6B4"/><rect x="99" y="232" width="30" height="22" rx="3" fill="#A9465C"/>
   </g>}
-  {name === 'whatsapp' && <g>
-    <rect x="240" y="122" width="150" height="208" rx="20" fill="#0C2430"/><rect x="250" y="134" width="130" height="186" rx="10" fill="#EAF6EE"/><rect x="250" y="134" width="130" height="26" rx="10" fill="#178051"/><rect x="260" y="172" width="80" height="34" rx="9" fill="#fff"/><path d="M270 184h56M270 194h34" stroke="#8AA3AD" stroke-width="4"/><rect x="292" y="216" width="80" height="28" rx="9" fill="#5FD487"/><path d="M302 230h50" stroke="#06281A" stroke-width="4"/><rect x="260" y="254" width="96" height="54" rx="9" fill="#fff"/><rect x="268" y="262" width="36" height="38" fill="#F0A6B4"/><path d="M314 272h32M314 284h22" stroke="#8AA3AD" stroke-width="4"/>
-    <path d="M96 196h92a14 14 0 0 1 14 14v44a14 14 0 0 1-14 14h-50l-26 24v-24H96a14 14 0 0 1-14-14v-44a14 14 0 0 1 14-14Z" fill="#fff"/><path d="M104 224h76M104 242h48" stroke="#24596E" stroke-width="6"/>
-    <path d="M440 262h96l14 68H426Z" fill="#0B5D7E"/><path d="M424 246h20l10 16h88" fill="none" stroke="#0C2430" stroke-width="7"/><path d="M462 262l10-44h40l8 44" fill="#E2543E"/>
-  </g>}
-  {name === 'email' && <g>
-    <path d="M118 176h206v132H118Z" fill="#fff"/><path d="M118 176l103 78 103-78" fill="none" stroke="#0B5D7E" stroke-width="7"/><path d="M118 308l74-74M324 308l-74-74" stroke="#DCE9EC" stroke-width="6"/><rect x="118" y="308" width="206" height="22" fill="#BD8A4E"/>
-    <path d="M372 210a46 46 0 0 1 46-46h108a46 46 0 0 1 46 46v84H372Z" fill="#E2543E"/><path d="M372 294v-84a46 46 0 0 1 92 0v84Z" fill="#C23F2C"/><rect x="386" y="212" width="64" height="10" fill="#7E2215"/><path d="M394 178h48v34h-48Z" fill="#fff"/><path d="M536 196v-42h26v18h-18" fill="#F3C64B" stroke="#F3C64B" stroke-width="7"/><rect x="456" y="294" width="28" height="36" fill="#5B3B1E"/>
-  </g>}
-  {name === 'envios' && <g>
-    <rect x="66" y="216" width="236" height="96" fill="#fff"/><rect x="66" y="282" width="236" height="30" fill="#2FB35B"/><path d="M302 236h46q14 0 20 14l16 34v28h-82Z" fill="#0B5D7E"/><path d="M314 248h30l14 30h-44Z" fill="#BFE6F2"/><g fill="#0C2430"><circle cx="122" cy="312" r="20"/><circle cx="330" cy="312" r="20"/></g><g fill="#DCE9EC"><circle cx="122" cy="312" r="8"/><circle cx="330" cy="312" r="8"/></g><path d="M156 246h60m-18-14l18 14-18 14" fill="none" stroke="#0B5D7E" stroke-width="8"/>
-    <rect x="430" y="236" width="132" height="94" fill="#CE9A5C"/><rect x="430" y="236" width="40" height="94" fill="#B07E43"/><rect x="508" y="236" width="18" height="94" fill="#EBD0A4"/><rect x="450" y="162" width="92" height="74" fill="#DBAA6E"/><rect x="450" y="162" width="28" height="74" fill="#BD8A4E"/><rect x="488" y="178" width="44" height="30" fill="#fff"/><path d="M494 187h32M494 196h20" stroke="#0C2430" stroke-width="4"/>
-  </g>}
-  {name === 'marketplaces' && <g>
+  {name === 'tiktok' && <g>
     <path d="M162 226C220 150 260 150 320 206M478 226C420 150 380 150 320 206" fill="none" stroke="#0B5D7E" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"/>
     <rect x="108" y="180" width="96" height="150" rx="14" fill="#0C2430"/><rect x="116" y="190" width="80" height="130" rx="7" fill="#F0A6B4"/><path d="M142 226l34 20-34 20Z" fill="#fff"/><rect x="124" y="286" width="64" height="24" rx="5" fill="#E2543E"/>
     <rect x="252" y="226" width="136" height="104" fill="#fff"/><path d="M244 200h152l10 32H234Z" fill="#2FB35B"/><path d="M282 200l-6 32M320 200v32M358 200l6 32" stroke="#fff" stroke-width="12"/><rect x="268" y="248" width="52" height="46" fill="#BFE6F2"/><rect x="334" y="248" width="38" height="82" fill="#178051"/>
-    <rect x="430" y="222" width="118" height="108" fill="#CE9A5C"/><rect x="430" y="222" width="36" height="108" fill="#B07E43"/><path d="M482 270q26 18 50 0" fill="none" stroke="#0C2430" stroke-width="6"/><rect x="496" y="222" width="18" height="30" fill="#EBD0A4"/>
+    <rect x="430" y="222" width="118" height="108" fill="#CE9A5C"/><rect x="430" y="222" width="36" height="108" fill="#B07E43"/><rect x="480" y="266" width="48" height="30" fill="#fff"/><path d="M487 276h34M487 286h20" stroke="#0C2430" stroke-width="4"/><rect x="496" y="222" width="18" height="30" fill="#EBD0A4"/>
   </g>}
   {name === 'apps' && <g>
     <rect x="72" y="132" width="270" height="198" rx="8" fill="#0C2430"/><g stroke-width="7" stroke-linecap="round"><path d="M98 168h54" stroke="#5FD487"/><path d="M168 168h96" stroke="#8AA3AD"/><path d="M118 194h80" stroke="#F3C64B"/><path d="M214 194h60" stroke="#8AA3AD"/><path d="M118 220h42" stroke="#F0A6B4"/><path d="M176 220h112" stroke="#8AA3AD"/><path d="M98 246h66" stroke="#5FD487"/><path d="M98 290h120" stroke="#BFE6F2"/></g>
