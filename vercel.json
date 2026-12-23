@@ -4,20 +4,87 @@
   "outputDirectory": "dist",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/twill/", "destination": "/weftora/", "permanent": false },
-    { "source": "/twill/:path+/", "destination": "/weftora/:path+/", "permanent": false },
-    { "source": "/weft/", "destination": "/weftora/", "permanent": true },
-    { "source": "/weft/:path+/", "destination": "/weftora/:path+/", "permanent": true },
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/index-es.html", "destination": "/", "permanent": true }
+    {
+      "source": "/twill/",
+      "destination": "/weftora/",
+      "permanent": false
+    },
+    {
+      "source": "/twill/:path+/",
+      "destination": "/weftora/:path+/",
+      "permanent": false
+    },
+    {
+      "source": "/weft/",
+      "destination": "/weftora/",
+      "permanent": true
+    },
+    {
+      "source": "/weft/:path+/",
+      "destination": "/weftora/:path+/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index-es.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/img/favicon.svg",
+      "destination": "/assets/img/icon-tienda.svg",
+      "permanent": false
+    },
+    {
+      "source": "/assets/img/favicon-32.png",
+      "destination": "/assets/img/icon-tienda-48.png",
+      "permanent": false
+    },
+    {
+      "source": "/assets/img/apple-touch-icon.png",
+      "destination": "/assets/img/icon-tienda-apple.png",
+      "permanent": false
+    }
   ],
   "headers": [
-    { "source": "/assets/_build/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/assets/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
-    ] }
+    {
+      "source": "/assets/_build/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
   ]
 }
