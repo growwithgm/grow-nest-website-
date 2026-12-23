@@ -25,7 +25,8 @@ Spanish (es-ES) is the main version at the root. A full English version lives un
 - All copy lives in `tools/build.py`, in Spanish and English side by side. Edit it, then run `python3 tools/build.py` to regenerate every page in both languages, `sitemap.xml` (with hreflang alternates) and `robots.txt`.
 - Each page has its own title, meta description, canonical URL, Open Graph tags and JSON-LD (Organization, WebSite, WebPage, Service, FAQPage, BreadcrumbList).
 - `assets/js/hero.js` draws the dot animation in each hero (WebGL, Canvas 2D fallback, paused off screen, static with reduced motion).
-- `assets/js/site.js` runs the menu, the copy buttons and the contact form, with messages in the page's language. The form posts to FormSubmit, which emails `hello@grownest.pro`.
+- `assets/js/site.js` runs the menu, the copy buttons and the contact form, with messages in the page's language. The form posts to `api/contact.js`.
+- `api/contact.js` is a Vercel function that sends the contact and Weft support forms to `hello@grownest.pro` through Resend. It needs the environment variable `RESEND_API_KEY` in Vercel, and grownest.pro verified as a domain in Resend.
 
 ## Run locally
 

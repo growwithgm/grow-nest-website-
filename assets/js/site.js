@@ -4,13 +4,11 @@
   const T = EN ? {
     copied: 'Copied', selected: 'Selected', name: 'Please enter your name.', email: 'Check your email: it looks incomplete.',
     msg: 'Tell us in one line what you need.', sending: 'Sending…', none: 'Not specified',
-    ok: 'Thank you. We have received your message and will reply soon.', err: "We couldn't send it. Check your email or message us on WhatsApp.",
-    subject: 'New enquiry from grownest.pro (EN)'
+    ok: 'Thank you. We have received your message and will reply soon.', err: "We couldn't send it. Check your email or message us on WhatsApp."
   } : {
     copied: 'Copiado', selected: 'Seleccionado', name: 'Escribe tu nombre.', email: 'Revisa tu email: parece incompleto.',
     msg: 'Cuéntanos en una línea qué necesitas.', sending: 'Enviando…', none: 'Sin indicar',
-    ok: 'Gracias. Hemos recibido tu mensaje y te responderemos pronto.', err: 'No se ha podido enviar. Revisa tu email o escríbenos por WhatsApp.',
-    subject: 'Nueva solicitud desde grownest.pro'
+    ok: 'Gracias. Hemos recibido tu mensaje y te responderemos pronto.', err: 'No se ha podido enviar. Revisa tu email o escríbenos por WhatsApp.'
   };
   const header = document.querySelector('.site-header');
   const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 8);
@@ -41,7 +39,7 @@
     });
   });
 
-  // Contact form (FormSubmit, sent to hello@grownest.pro)
+  // Contact form (api/contact.js sends it to hello@grownest.pro through Resend)
   document.querySelectorAll('form[data-contact]').forEach(form => {
     const status = form.querySelector('.form-status');
     const submit = form.querySelector('button[type="submit"]');
@@ -58,13 +56,13 @@
       if (!data.mensaje || !data.mensaje.trim()) { say(T.msg, 'error'); form.mensaje.focus(); return; }
       submit.disabled = true; say(T.sending, 'info');
       try {
-        const res = await fetch('https://formsubmit.co/ajax/hello@grownest.pro', {
+        const res = await fetch('/api/contact/', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ ...data, _subject: T.subject, _template: 'table', pagina: location.pathname })
+          body: JSON.stringify({ ...data, form: 'contact', pagina: location.pathname })
         });
         const out = await res.json().catch(() => ({}));
-        if (!res.ok || out.success === 'false' || out.success === false) throw new Error('send');
+        if (!res.ok || !out.ok) throw new Error('send');
         form.reset(); say(T.ok, 'ok');
       } catch (err) {
         say(T.err, 'error');

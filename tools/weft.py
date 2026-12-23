@@ -73,9 +73,7 @@ def field(name, label, kind="text", req=True, extra="", hint=""):
 def support():
     p = {"path": SUPPORT, "crumb": "Weft support", "title": "Weft theme support | Grow Nest", "pagetype": "ContactPage",
          "desc": "Contact the makers of the Weft Shopify theme. Send your store URL and what went wrong, and we reply within two business days."}
-    auto = ("Thank you for contacting Weft support. We have received your request and will reply within two business days "
-            f"(Monday to Friday). Meanwhile, the Weft documentation is at {b.BASE}{DOCS}")
-    form = f"""<form class="form" id="support-form" action="https://formsubmit.co/{b.EMAIL}" method="POST" enctype="multipart/form-data">
+    form = f"""<form class="form" id="support-form" action="/api/contact/" method="POST">
   <div class="row">{field("first_name", "First name", extra='autocomplete="given-name"')}{field("last_name", "Last name", extra='autocomplete="family-name"')}</div>
   <div class="row">{field("email", "Email", "email", extra='autocomplete="email"', hint="We reply to this address.")}{field("store_url", "Store URL", extra='inputmode="url" placeholder="your-store.myshopify.com"', hint="Example: your-store.myshopify.com")}</div>
   <div class="row">
@@ -83,15 +81,12 @@ def support():
     {field("subject", "Subject")}
   </div>
   <label class="field" for="s-problem"><span>What do you need help with?</span><textarea id="s-problem" name="problem" required placeholder="The page where it happens, the steps to see it, and what you expected."></textarea></label>
-  <label class="field" for="s-file"><span>Screenshot or file <small>(optional)</small></span><input id="s-file" name="attachment" type="file" accept="image/*,.pdf" aria-describedby="s-file-h"><small class="hint" id="s-file-h">Image or PDF, up to 10 MB.</small></label>
-  <input type="hidden" name="_subject" value="Weft theme support request">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="{b.BASE}{THANKS}">
-  <input type="hidden" name="_autoresponse" value="{a(auto)}">
+  <label class="field" for="s-file"><span>Screenshot or file <small>(optional)</small></span><input id="s-file" name="attachment" type="file" accept="image/png,image/jpeg,image/webp,image/gif,.pdf" aria-describedby="s-file-h"><small class="hint" id="s-file-h">Image or PDF, up to 3 MB.</small></label>
+  <input type="hidden" name="form" value="support">
   <div class="hp" aria-hidden="true"><label>Do not fill <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
   <button class="btn btn-primary" type="submit">Send request</button>
   <p class="form-status" role="status" aria-live="polite"></p>
-  <p class="form-note">Never send passwords or API keys. The form is delivered through FormSubmit and we only use your details to reply to you. More in our <a href="/en/privacy-policy/">privacy policy</a>.</p>
+  <p class="form-note">Never send passwords or API keys. The form is delivered through Resend and we only use your details to reply to you. More in our <a href="/en/privacy-policy/">privacy policy</a>.</p>
 </form>"""
     body = top(crumbs(("Home", "/en/"), ("Weft documentation", DOCS), ("Support", None)), "Weft theme support", "How can we help?",
                "Tell us what is happening in your store. We send a first reply within two business days, Monday to Friday.")
@@ -111,7 +106,28 @@ def support():
     </aside>
   </div>
 </section>
-<script>(()=>{{const f=document.getElementById('support-form'),i=document.getElementById('s-file'),s=f.querySelector('.form-status');f.addEventListener('submit',v=>{{if(i.files[0]&&i.files[0].size>1e7){{v.preventDefault();s.dataset.kind='error';s.textContent='That file is over 10 MB. Please choose a smaller one.';i.focus()}}}});i.addEventListener('change',()=>{{s.textContent=''}})}})()</script>
+<script>(()=>{{
+const f=document.getElementById('support-form'),i=document.getElementById('s-file'),s=f.querySelector('.form-status'),b=f.querySelector('button[type="submit"]');
+const say=(m,k)=>{{s.textContent=m;s.dataset.kind=k}};
+i.addEventListener('change',()=>{{s.textContent=''}});
+f.addEventListener('submit',async v=>{{
+  v.preventDefault();
+  const file=i.files[0];
+  if(file&&file.size>3145728){{say('That file is over 3 MB. Please choose a smaller one.','error');i.focus();return}}
+  const d=Object.fromEntries(new FormData(f).entries());delete d.attachment;
+  b.disabled=true;say('Sending…','info');
+  try{{
+    if(file)d.file={{name:file.name,type:file.type,content:await new Promise((y,n)=>{{const r=new FileReader();r.onload=()=>y(r.result.split(',')[1]);r.onerror=n;r.readAsDataURL(file)}})}};
+    const r=await fetch('/api/contact/',{{method:'POST',headers:{{'Content-Type':'application/json',Accept:'application/json'}},body:JSON.stringify(d)}});
+    const o=await r.json().catch(()=>({{}}));
+    if(!r.ok||!o.ok)throw o;
+    location.href='{THANKS}';
+  }}catch(o){{
+    b.disabled=false;
+    say(o&&o.error==='email'?'Check your email address: it looks incomplete.':o&&o.error==='file'?'We can only take PNG, JPG, WebP, GIF or PDF files.':"We couldn't send it. Please write to {b.EMAIL}.",'error');
+  }}
+}});
+}})()</script>
 """
     return b.write(SUPPORT, page(p, body))
 
