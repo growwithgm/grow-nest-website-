@@ -28,11 +28,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=202612220521">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612230607">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.grownest.pro/#org","name":"Grow Nest","url":"https://www.grownest.pro/","logo":"https://www.grownest.pro/assets/img/grownest-logo.png","email":"hello@grownest.pro","telephone":"+447429917026","slogan":"Donde el crecimiento digital despega","description":"Agencia de performance marketing para ecommerce: Meta Ads, Google Ads, Shopify, WhatsApp, email y envíos en un solo equipo.","founder":{"@type":"Person","name":"Ghulam Muhammad"},"address":{"@type":"PostalAddress","streetAddress":"18 Albert Road","addressLocality":"Ilford","postalCode":"IG1 1HN","addressCountry":"GB"},"areaServed":["ES","GB","DE","FR","NL","IT","PT","US","AE","SA","AU"],"knowsLanguage":["es","en"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+447429917026","email":"hello@grownest.pro","availableLanguage":["es","en"]}},{"@type":"WebSite","@id":"https://www.grownest.pro/#website","url":"https://www.grownest.pro/","name":"Grow Nest","inLanguage":["es-ES","en"],"publisher":{"@id":"https://www.grownest.pro/#org"}},{"@type":"WebPage","@id":"https://www.grownest.pro/weft/#webpage","url":"https://www.grownest.pro/weft/","name":"Weft theme documentation | Grow Nest","description":"How to set up Weft, the Shopify theme for retail and wholesale: products, size guides, B2B ordering, cart, languages and updates.","inLanguage":"en","isPartOf":{"@id":"https://www.grownest.pro/#website"},"about":{"@id":"https://www.grownest.pro/#org"}}]}</script>
-<script src="/assets/js/site.js?v=202612220521" defer></script>
-<script type="module" src="/assets/js/hero.js?v=202612220521"></script>
-<link rel="stylesheet" href="/assets/css/weft.css?v=202612220521">
+<script src="/assets/js/site.js?v=202612230607" defer></script>
+<script type="module" src="/assets/js/hero.js?v=202612230607"></script>
+<link rel="stylesheet" href="/assets/css/weft.css?v=202612230607">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -97,14 +97,23 @@ stay where they are.</p>
 <h2 id="1-first-steps">1. First steps</h2>
 <ol>
 <li><strong>Online Store › Themes › Customize.</strong> Pick a preset under <em>Theme settings › Theme style</em>.</li>
-<li><strong>Header and menus.</strong> <em>Header</em> uses your <em>Main menu</em>. Add a second level to a link to get a
-   dropdown, and a third level to get a mega menu with promo slots.</li>
+<li><strong>Logo.</strong> <em>Theme settings › Logo and favicon</em>: logo, its width on large screens and on phones,
+   and the favicon. Without a logo the store name is shown.</li>
+<li><strong>Header and menus.</strong> <em>Header</em> uses your <em>Main menu</em>. Links with a second level open a dropdown.
+   For a mega menu see section 9.</li>
 <li><strong>Home page.</strong> Every section ships with placeholder content. Pick collections in the <em>Featured
    collection</em> and <em>Collection list</em> sections and add images to the <em>Image banner</em> sections.</li>
 <li><strong>Search &amp; Discovery app.</strong> Collection and search filters come from Shopify's free Search &amp;
    Discovery app. Filtering is on by default in the collection template. Color filters can show
    swatches (<em>Theme settings › Swatches</em>).</li>
 <li><strong>Cart.</strong> <em>Theme settings › Cart › Cart type</em> (drawer or page) and <em>After adding to cart</em>.</li>
+<li><strong>Announcement bar.</strong> Add one <em>Announcement</em> block per message; they take turns. A <em>Scheduled
+   message</em> block shows only between two dates (<code>YYYY-MM-DD HH:MM</code>, store time zone) and, if you
+   like, only in some countries. On phones each message stays on one line: words in <code>{wide: …}</code> show on
+   larger screens only, or turn on <em>Wrap long messages on phones</em>. Remove the sample text or the section
+   if you have nothing to announce.</li>
+<li><strong>Replace the sample texts.</strong> Headings, questions and lines such as "Say what makes your products
+   different." are there to show the layout. Write your own before you publish.</li>
 </ol>
 <h2 id="2-product-pages">2. Product pages</h2>
 <p>The product template is built from blocks you can reorder: vendor/SKU line, labels, title, price,
@@ -112,23 +121,36 @@ rating, variant picker, size guide, purchase options, buy buttons, description, 
 share and more.</p>
 <ul>
 <li><strong>Variant picker.</strong> Buttons, dropdowns or swatches. Swatches use, in order: the variant image
-  (when <em>Theme settings › Swatches › Swatch content</em> is <em>variant image</em>, the default), Shopify's
+  (when <em>Theme settings › Swatches › Swatch content</em> is <em>Variant image</em>, as in the Weft preset), Shopify's
   own swatch for the option value, a color listed under <em>Swatches › Fallback colors</em>
   (<code>Name: #hex</code>, one per line), and otherwise the value's name as text.</li>
+<li><strong>Long options.</strong> Options without swatches that have more than 25 values open as a list with a
+  search field. Change the number in <em>Variant picker › Searchable list above</em>; 0 turns it off.</li>
 <li><strong>Combined listings.</strong> If your plan uses Shopify's Combined Listings app, choosing an option that
   belongs to another product switches to it without reloading the page.</li>
 <li><strong>Purchase options (subscriptions).</strong> Appears automatically for products with selling plans,
   on the product page and in quick add. If a product <em>requires</em> a plan, the first plan is
   preselected.</li>
-<li><strong>Quick add / quick view.</strong> Cards show <em>Add to cart</em> for single-variant products and <em>Choose
-  options</em> (a drawer with the full picker) for the rest. On touch screens a bag icon opens the same
-  drawer.</li>
+<li><strong>Quick add / quick view.</strong> Cards add single-variant products straight to the cart and show size
+  buttons or <em>Choose options</em> (a drawer with the full picker) for the rest. On phones a bag icon does
+  the same. Style: <em>Theme settings › Product cards › Quick add</em>. What the drawer shows (all photos and
+  videos, description, preselected variant) is set in the editor under <em>Overlay group › Quick add</em>;
+  the drawer opens in the preview while you edit it.</li>
+<li><strong>No preselected variant.</strong> Turn off <em>Preselect the first available variant</em> in the <em>Product</em>
+  section (or in <em>Quick add</em>) if shoppers must choose first. The button then names the next choice.</li>
 <li><strong>Sticky add to cart</strong> appears whenever the main buy buttons are out of view.</li>
 <li><strong>Stock line</strong> shows real inventory only. <strong>Pickup availability</strong> uses Shopify's local pickup.</li>
+<li><strong>Delivery list.</strong> This block answers delivery, installments, sold-out options and returns in short
+  rows. Write the shipping prices in <em>Theme settings › Delivery information</em>, one line per zone:
+  <code>ES, AD = 4.95 / 69</code> means 4.95 for Spain and Andorra, free from 69. Without rules the shipping row
+  stays hidden. Keep the amounts equal to your real rates in <em>Settings › Shipping and delivery</em>.</li>
+<li><strong>Back in stock.</strong> The <em>Back in stock</em> block lets shoppers leave their email for a sold-out option.
+  The request reaches you as a contact form email with the product, its link and the options they
+  chose. You send the reply; the theme does not send stock emails by itself.</li>
 </ul>
 <h3 id="size-guide-fashion">Size guide (fashion)</h3>
-<p>Add the <em>Size guide</em> block (<code>product-guide</code>) to the product template. It opens a modal (a bottom
-sheet on phones) and can contain any of:</p>
+<p>Add the <em>Product guide</em> block to the product template (<em>Size guide</em> is its default link text). It
+opens a modal (a bottom sheet on phones) and can contain any of:</p>
 <ul>
 <li>an image, a page, or rich text, each of which can be bound to a metafield with the dynamic-source
   button;</li>
@@ -183,21 +205,23 @@ sheet on phones) and can contain any of:</p>
 (cm/inch), the name used for bottoms and the note under the table are block settings, so you set
 them once. Empty columns are hidden per product. A product that fills two garments (a suit:
 kurti + pant) gets two titled tables, each with its own measuring diagram.</p>
-<p>The guide link appears next to the option named in the variant picker's <em>Guide option</em> setting
-(default <code>Size</code>).</p>
+<p>The guide link appears next to the options named in <em>Variant picker › Show the product guide link
+next to</em> (sizes in all storefront languages, shade and volume by default).</p>
 <h3 id="hair-tress">Hair (Tress)</h3>
 <ul>
 <li><em>Attribute chips</em> and <em>Specifications</em> blocks show length, texture, density, cap size, lace type,
   weight, origin, method and pack quantity from your own product metafields.</li>
 <li><em>Before/after</em> slideshow and <em>Routine steps</em> sections. Use only your own photographs.</li>
-<li>The <code>product.hair-care</code> template includes purchase options and the hair blocks.</li>
+<li>The <code>product.hair-care</code> template includes purchase options and the hair blocks. Some blocks are
+  added but hidden (eye icon), because they need your own content first. Show the ones you fill in.</li>
 </ul>
 <h3 id="skin-balm">Skin (Balm)</h3>
 <ul>
 <li><em>Ingredients</em> block and <em>Ingredient spotlight</em> section, <em>How to use</em>, <em>Routine steps</em>, and a
-  period-after-opening icon. The <code>product.body-care</code> template is ready to assign.</li>
-<li>Weft never adds claims of its own. Any efficacy, certification or review statement shown on your
-  store comes from content you enter.</li>
+  period-after-opening icon. The <code>product.body-care</code> template is ready to assign; blocks that need
+  your own content are hidden until you show them.</li>
+<li>The sample texts make no efficacy or certification claims. Anything you add about effects,
+  ingredients, certifications or reviews is your own statement and must be true for your product.</li>
 </ul>
 <h2 id="3-wholesale-and-b2b">3. Wholesale and B2B</h2>
 <p>Weft uses Shopify's native B2B objects. Prices, catalogs, quantity rules and volume pricing are
@@ -254,6 +278,41 @@ No tags are needed.</p>
 <td><code>wholesale-units-cases</code></td>
 <td>Quantity box with the Units / Cases switch (starts in cases) + volume table</td>
 <td>Normal page</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Which one fits?</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>You sell</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clothes or shoes in several colors and sizes</td>
+<td><code>wholesale-size-color-grid</code></td>
+</tr>
+<tr>
+<td>One option only (shades, lengths, volumes), or each variant has its own minimum</td>
+<td><code>wholesale-variant-rows</code></td>
+</tr>
+<tr>
+<td>Fixed size runs</td>
+<td><code>wholesale-prepacks</code></td>
+</tr>
+<tr>
+<td>Cases or boxes of the same item</td>
+<td><code>wholesale-units-cases</code></td>
+</tr>
+<tr>
+<td>Few variants, with lower prices for larger quantities</td>
+<td><code>wholesale-volume-pricing</code></td>
+</tr>
+<tr>
+<td>None of these</td>
+<td>Default product</td>
 </tr>
 </tbody>
 </table></div>
@@ -472,8 +531,8 @@ section). With <em>new</em> customer accounts, Shopify hosts sign-in, including 
   button that opened a drawer; visible focus rings; reduced-motion support.</li>
 <li>Section CSS loads only on pages that use the section; menus, drawers and the lightbox load their
   CSS and JavaScript on demand.</li>
-<li>Keep alt text on your images and pick color-scheme combinations with enough contrast. The
-  shipped schemes pass WCAG AA.</li>
+<li>Keep alt text on your images. In the color schemes that come with the theme, text and button labels
+  have a contrast of at least 5:1 with their background. If you change colors, keep at least 4.5:1.</li>
 </ul>
 <h2 id="7-privacy">7. Privacy</h2>
 <p>Weft does not ship analytics, tracking pixels or third-party scripts. Add tracking through Shopify's
@@ -493,9 +552,20 @@ section). With <em>new</em> customer accounts, Shopify hosts sign-in, including 
 </ol>
 <h2 id="9-navigation-and-collections">9. Navigation and collections</h2>
 <ul>
-<li><strong>Main menu.</strong> <em>Online Store › Navigation</em>. One level = links; two levels = dropdown; three
-  levels = mega menu. Promo tiles are added as blocks in the <em>Header</em> section.</li>
+<li><strong>Main menu.</strong> <em>Content › Menus</em> in Shopify admin. A link with a second level opens a dropdown; a third level
+  opens inside it.</li>
+<li><strong>Mega menu.</strong> In the editor open <em>Header › Add Mega menu</em> and type the name of the menu link in
+  <em>Menu item</em>, written exactly as in your menu. The second level becomes the column headings, the
+  third level the links below them. The block also holds up to three promotions, icons or images next
+  to links, and three link badges with their own colors.</li>
+<li><strong>Menu position.</strong> <em>Header › Menu position</em>: <em>Automatic</em> moves the menu below the logo from 8 items.</li>
+<li><strong>Menu icons.</strong> In a <em>Mega menu</em> block choose <em>Images next to links › Icons</em> and write one line per
+  link, for example <code>Shoes: shoe</code>.</li>
+<li><strong>Sold-out products last.</strong> A setting of the collection's product grid. Shopify sorts across pages,
+  so this works within each page, or across the products shown with <em>Load more</em>.</li>
 <li><strong>Footer menu.</strong> The footer <em>Menu</em> blocks default to the <em>Footer</em> menu.</li>
+<li><strong>Guided finder.</strong> The finder's answers are product tags (or filters you set up in Search &amp;
+  Discovery). Tag your products first; the editor names every answer that no product is tagged with.</li>
 <li><strong>Collections.</strong> The collection template shows the collection image, title and description in
   the <em>Collection banner</em>, then the product grid with filters and sorting.</li>
 <li><strong>Pagination.</strong> <em>Theme settings › Layout and design › Pagination</em>: page numbers, a <em>Load more</em>
@@ -508,6 +578,15 @@ section). With <em>new</em> customer accounts, Shopify hosts sign-in, including 
 <ul>
 <li><strong>Quick add</strong> on cards (<em>Theme settings › Product cards › Quick add</em>) opens a drawer with the
   variant picker, selling plans and buy buttons.</li>
+<li><strong>Free shipping bar</strong> in the cart (<em>Theme settings › Cart › Free shipping bar</em>): one threshold per
+  currency, for example <code>EUR: 69</code>. Other currencies show no bar.</li>
+<li><strong>Pop-up</strong> (<em>Overlay group › Pop-up</em>, hidden until you show it): email sign-up, promotion or age
+  check; when it opens, for whom, in which countries, and how long it stays away after closing.</li>
+<li><strong>WhatsApp button</strong> (<em>Overlay group › WhatsApp chat</em>, hidden until you show it): your number, an
+  optional chat window with several contacts, and the pages where it shows.</li>
+<li><strong>Pre-order, coming soon and countdown.</strong> Assign the <code>preorder</code>, <code>coming-soon</code> or <code>countdown</code>
+  product template. In <em>coming soon</em> and <em>countdown</em> wholesale buyers cannot order either; add the
+  <em>Wholesale quantity</em> block if they should.</li>
 <li><strong>Product recommendations.</strong> The <em>Product recommendations</em> section uses Shopify's automatic
   related products. The <em>Complementary products</em> block (in the product information column) shows
   the products you pick in the Search &amp; Discovery app; it stays hidden until you set some.</li>
@@ -518,8 +597,8 @@ section). With <em>new</em> customer accounts, Shopify hosts sign-in, including 
   on the cart line.</li>
 <li><strong>Shop Pay Installments</strong> appear under the price when your store is eligible (<em>Show Shop Pay
   Installments</em> on the <em>Price</em> block, on by default).</li>
-<li><strong>Gift cards.</strong> Gift card products show <em>Send as a gift</em> with recipient email, name, message and
-  send date (a <em>Buy buttons</em> block setting, on in the default product template).</li>
+<li><strong>Gift cards.</strong> Gift card products show <em>I want to send this as a gift</em> with recipient email, name,
+  message and send date (<em>Buy buttons › Show recipient form for gift cards</em>, on by default).</li>
 </ul>
 <h2 id="11-performance-recommendations">11. Performance recommendations</h2>
 <ul>
@@ -557,6 +636,18 @@ section). With <em>new</em> customer accounts, Shopify hosts sign-in, including 
 <tr>
 <td>Wholesale prices not shown</td>
 <td>The customer must be logged in as a B2B company contact; prices come from the company's catalog.</td>
+</tr>
+<tr>
+<td>A mega menu stays a plain dropdown</td>
+<td><em>Menu item</em> in the <em>Mega menu</em> block must be written exactly like the link in your menu.</td>
+</tr>
+<tr>
+<td>The shipping row is missing</td>
+<td>Add rules in <em>Theme settings › Delivery information</em> and check that the visitor's country is listed.</td>
+</tr>
+<tr>
+<td>A finder answer gives no products</td>
+<td>No product has that tag. The editor lists such answers under the question.</td>
 </tr>
 <tr>
 <td>Size guide link missing</td>

@@ -13,14 +13,23 @@ stay where they are.
 ## 1. First steps
 
 1. **Online Store › Themes › Customize.** Pick a preset under *Theme settings › Theme style*.
-2. **Header and menus.** *Header* uses your *Main menu*. Add a second level to a link to get a
-   dropdown, and a third level to get a mega menu with promo slots.
-3. **Home page.** Every section ships with placeholder content. Pick collections in the *Featured
+2. **Logo.** *Theme settings › Logo and favicon*: logo, its width on large screens and on phones,
+   and the favicon. Without a logo the store name is shown.
+3. **Header and menus.** *Header* uses your *Main menu*. Links with a second level open a dropdown.
+   For a mega menu see section 9.
+4. **Home page.** Every section ships with placeholder content. Pick collections in the *Featured
    collection* and *Collection list* sections and add images to the *Image banner* sections.
-4. **Search & Discovery app.** Collection and search filters come from Shopify's free Search &
+5. **Search & Discovery app.** Collection and search filters come from Shopify's free Search &
    Discovery app. Filtering is on by default in the collection template. Color filters can show
    swatches (*Theme settings › Swatches*).
-5. **Cart.** *Theme settings › Cart › Cart type* (drawer or page) and *After adding to cart*.
+6. **Cart.** *Theme settings › Cart › Cart type* (drawer or page) and *After adding to cart*.
+7. **Announcement bar.** Add one *Announcement* block per message; they take turns. A *Scheduled
+   message* block shows only between two dates (`YYYY-MM-DD HH:MM`, store time zone) and, if you
+   like, only in some countries. On phones each message stays on one line: words in `{wide: …}` show on
+   larger screens only, or turn on *Wrap long messages on phones*. Remove the sample text or the section
+   if you have nothing to announce.
+8. **Replace the sample texts.** Headings, questions and lines such as "Say what makes your products
+   different." are there to show the layout. Write your own before you publish.
 
 ## 2. Product pages
 
@@ -29,24 +38,37 @@ rating, variant picker, size guide, purchase options, buy buttons, description, 
 share and more.
 
 - **Variant picker.** Buttons, dropdowns or swatches. Swatches use, in order: the variant image
-  (when *Theme settings › Swatches › Swatch content* is *variant image*, the default), Shopify's
+  (when *Theme settings › Swatches › Swatch content* is *Variant image*, as in the Weft preset), Shopify's
   own swatch for the option value, a color listed under *Swatches › Fallback colors*
   (`Name: #hex`, one per line), and otherwise the value's name as text.
+- **Long options.** Options without swatches that have more than 25 values open as a list with a
+  search field. Change the number in *Variant picker › Searchable list above*; 0 turns it off.
 - **Combined listings.** If your plan uses Shopify's Combined Listings app, choosing an option that
   belongs to another product switches to it without reloading the page.
 - **Purchase options (subscriptions).** Appears automatically for products with selling plans,
   on the product page and in quick add. If a product *requires* a plan, the first plan is
   preselected.
-- **Quick add / quick view.** Cards show *Add to cart* for single-variant products and *Choose
-  options* (a drawer with the full picker) for the rest. On touch screens a bag icon opens the same
-  drawer.
+- **Quick add / quick view.** Cards add single-variant products straight to the cart and show size
+  buttons or *Choose options* (a drawer with the full picker) for the rest. On phones a bag icon does
+  the same. Style: *Theme settings › Product cards › Quick add*. What the drawer shows (all photos and
+  videos, description, preselected variant) is set in the editor under *Overlay group › Quick add*;
+  the drawer opens in the preview while you edit it.
+- **No preselected variant.** Turn off *Preselect the first available variant* in the *Product*
+  section (or in *Quick add*) if shoppers must choose first. The button then names the next choice.
 - **Sticky add to cart** appears whenever the main buy buttons are out of view.
 - **Stock line** shows real inventory only. **Pickup availability** uses Shopify's local pickup.
+- **Delivery list.** This block answers delivery, installments, sold-out options and returns in short
+  rows. Write the shipping prices in *Theme settings › Delivery information*, one line per zone:
+  `ES, AD = 4.95 / 69` means 4.95 for Spain and Andorra, free from 69. Without rules the shipping row
+  stays hidden. Keep the amounts equal to your real rates in *Settings › Shipping and delivery*.
+- **Back in stock.** The *Back in stock* block lets shoppers leave their email for a sold-out option.
+  The request reaches you as a contact form email with the product, its link and the options they
+  chose. You send the reply; the theme does not send stock emails by itself.
 
 ### Size guide (fashion)
 
-Add the *Size guide* block (`product-guide`) to the product template. It opens a modal (a bottom
-sheet on phones) and can contain any of:
+Add the *Product guide* block to the product template (*Size guide* is its default link text). It
+opens a modal (a bottom sheet on phones) and can contain any of:
 
 - an image, a page, or rich text, each of which can be bound to a metafield with the dynamic-source
   button;
@@ -75,22 +97,24 @@ Column headings and measuring tips appear in the customer's language automatical
 them once. Empty columns are hidden per product. A product that fills two garments (a suit:
 kurti + pant) gets two titled tables, each with its own measuring diagram.
 
-The guide link appears next to the option named in the variant picker's *Guide option* setting
-(default `Size`).
+The guide link appears next to the options named in *Variant picker › Show the product guide link
+next to* (sizes in all storefront languages, shade and volume by default).
 
 ### Hair (Tress)
 
 - *Attribute chips* and *Specifications* blocks show length, texture, density, cap size, lace type,
   weight, origin, method and pack quantity from your own product metafields.
 - *Before/after* slideshow and *Routine steps* sections. Use only your own photographs.
-- The `product.hair-care` template includes purchase options and the hair blocks.
+- The `product.hair-care` template includes purchase options and the hair blocks. Some blocks are
+  added but hidden (eye icon), because they need your own content first. Show the ones you fill in.
 
 ### Skin (Balm)
 
 - *Ingredients* block and *Ingredient spotlight* section, *How to use*, *Routine steps*, and a
-  period-after-opening icon. The `product.body-care` template is ready to assign.
-- Weft never adds claims of its own. Any efficacy, certification or review statement shown on your
-  store comes from content you enter.
+  period-after-opening icon. The `product.body-care` template is ready to assign; blocks that need
+  your own content are hidden until you show them.
+- The sample texts make no efficacy or certification claims. Anything you add about effects,
+  ingredients, certifications or reviews is your own statement and must be true for your product.
 
 ## 3. Wholesale and B2B
 
@@ -121,6 +145,17 @@ No tags are needed.
 | `wholesale-variant-rows` | Order matrix as one row per variant, with the rules bar + volume table | Normal page |
 | `wholesale-prepacks` | Prepack picker (ready-made size runs) + quantity box | Normal page |
 | `wholesale-units-cases` | Quantity box with the Units / Cases switch (starts in cases) + volume table | Normal page |
+
+**Which one fits?**
+
+| You sell | Use |
+|---|---|
+| Clothes or shoes in several colors and sizes | `wholesale-size-color-grid` |
+| One option only (shades, lengths, volumes), or each variant has its own minimum | `wholesale-variant-rows` |
+| Fixed size runs | `wholesale-prepacks` |
+| Cases or boxes of the same item | `wholesale-units-cases` |
+| Few variants, with lower prices for larger quantities | `wholesale-volume-pricing` |
+| None of these | Default product |
 
 Every wholesale template also holds the normal retail buy box, so retail shoppers always see the
 normal price and page. A product with only one variant on the grid or rows template gets a single
@@ -250,8 +285,8 @@ section). With *new* customer accounts, Shopify hosts sign-in, including Shop.
   button that opened a drawer; visible focus rings; reduced-motion support.
 - Section CSS loads only on pages that use the section; menus, drawers and the lightbox load their
   CSS and JavaScript on demand.
-- Keep alt text on your images and pick color-scheme combinations with enough contrast. The
-  shipped schemes pass WCAG AA.
+- Keep alt text on your images. In the color schemes that come with the theme, text and button labels
+  have a contrast of at least 5:1 with their background. If you change colors, keep at least 4.5:1.
 
 ## 7. Privacy
 
@@ -273,9 +308,20 @@ Weft does not ship analytics, tracking pixels or third-party scripts. Add tracki
 
 ## 9. Navigation and collections
 
-- **Main menu.** *Online Store › Navigation*. One level = links; two levels = dropdown; three
-  levels = mega menu. Promo tiles are added as blocks in the *Header* section.
+- **Main menu.** *Content › Menus* in Shopify admin. A link with a second level opens a dropdown; a third level
+  opens inside it.
+- **Mega menu.** In the editor open *Header › Add Mega menu* and type the name of the menu link in
+  *Menu item*, written exactly as in your menu. The second level becomes the column headings, the
+  third level the links below them. The block also holds up to three promotions, icons or images next
+  to links, and three link badges with their own colors.
+- **Menu position.** *Header › Menu position*: *Automatic* moves the menu below the logo from 8 items.
+- **Menu icons.** In a *Mega menu* block choose *Images next to links › Icons* and write one line per
+  link, for example `Shoes: shoe`.
+- **Sold-out products last.** A setting of the collection's product grid. Shopify sorts across pages,
+  so this works within each page, or across the products shown with *Load more*.
 - **Footer menu.** The footer *Menu* blocks default to the *Footer* menu.
+- **Guided finder.** The finder's answers are product tags (or filters you set up in Search &
+  Discovery). Tag your products first; the editor names every answer that no product is tagged with.
 - **Collections.** The collection template shows the collection image, title and description in
   the *Collection banner*, then the product grid with filters and sorting.
 - **Pagination.** *Theme settings › Layout and design › Pagination*: page numbers, a *Load more*
@@ -288,6 +334,15 @@ Weft does not ship analytics, tracking pixels or third-party scripts. Add tracki
 
 - **Quick add** on cards (*Theme settings › Product cards › Quick add*) opens a drawer with the
   variant picker, selling plans and buy buttons.
+- **Free shipping bar** in the cart (*Theme settings › Cart › Free shipping bar*): one threshold per
+  currency, for example `EUR: 69`. Other currencies show no bar.
+- **Pop-up** (*Overlay group › Pop-up*, hidden until you show it): email sign-up, promotion or age
+  check; when it opens, for whom, in which countries, and how long it stays away after closing.
+- **WhatsApp button** (*Overlay group › WhatsApp chat*, hidden until you show it): your number, an
+  optional chat window with several contacts, and the pages where it shows.
+- **Pre-order, coming soon and countdown.** Assign the `preorder`, `coming-soon` or `countdown`
+  product template. In *coming soon* and *countdown* wholesale buyers cannot order either; add the
+  *Wholesale quantity* block if they should.
 - **Product recommendations.** The *Product recommendations* section uses Shopify's automatic
   related products. The *Complementary products* block (in the product information column) shows
   the products you pick in the Search & Discovery app; it stays hidden until you set some.
@@ -298,8 +353,8 @@ Weft does not ship analytics, tracking pixels or third-party scripts. Add tracki
   on the cart line.
 - **Shop Pay Installments** appear under the price when your store is eligible (*Show Shop Pay
   Installments* on the *Price* block, on by default).
-- **Gift cards.** Gift card products show *Send as a gift* with recipient email, name, message and
-  send date (a *Buy buttons* block setting, on in the default product template).
+- **Gift cards.** Gift card products show *I want to send this as a gift* with recipient email, name,
+  message and send date (*Buy buttons › Show recipient form for gift cards*, on by default).
 
 ## 11. Performance recommendations
 
@@ -318,6 +373,9 @@ Weft does not ship analytics, tracking pixels or third-party scripts. Add tracki
 | No Shop Pay Installments banner | Installments need Shop Pay and an eligible store currency and country. |
 | No *Follow on Shop* button | Needs Shop Pay; turn it on in the footer's social block. |
 | Wholesale prices not shown | The customer must be logged in as a B2B company contact; prices come from the company's catalog. |
+| A mega menu stays a plain dropdown | *Menu item* in the *Mega menu* block must be written exactly like the link in your menu. |
+| The shipping row is missing | Add rules in *Theme settings › Delivery information* and check that the visitor's country is listed. |
+| A finder answer gives no products | No product has that tag. The editor lists such answers under the question. |
 | Size guide link missing | The size guide shows when the block has an image, page, text or size-chart metafields for that product. |
 | Arabic layout not right-to-left | Publish Arabic in *Settings › Languages*; the layout follows the visitor's language. |
 
