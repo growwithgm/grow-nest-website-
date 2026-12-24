@@ -116,3 +116,4 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:600;font-siz
 @media(max-width:355px){.top-wa{display:none}}
 @media(max-width:350px){.tags{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fig{margin:1.4em 0 1.8em}.fig svg{display:block;width:100%;max-width:560px;height:auto}.fig figcaption{font-size:16px;line-height:1.45;color:var(--soft);margin-top:14px;max-width:560px}

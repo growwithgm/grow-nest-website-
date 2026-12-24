@@ -2,6 +2,8 @@
 title: Tengo clics en Meta Ads, pero no ventas
 description: Siete comprobaciones, en orden, para saber si falla el anuncio, la página, el pago o la medición antes de tocar el presupuesto.
 date: 2026-12-23
+updated: 2026-12-24
+translation: clicks-but-no-sales
 service: audit
 ---
 
@@ -52,6 +54,8 @@ Mira en Shopify o en GA4 cuántas personas llegan a cada paso:
 | Ni siquiera miran el producto | El anuncio promete algo distinto de lo que ven al llegar |
 
 Con esto ya sabes qué página hay que arreglar.
+
+<figure class="fig"><svg viewBox="0 0 400 400" role="img" aria-labelledby="embudo-t embudo-d"><title id="embudo-t">En qué paso se pierde la venta</title><desc id="embudo-d">Seis pasos desde el clic hasta la compra medida en Meta y qué revisar si el recorrido se corta en cada uno.</desc><rect x="0" y="0" width="400" height="38" fill="#0B5D7E"/><text x="14" y="25" font-size="17" font-weight="800" fill="#fff" text-anchor="start">1. Clic en el enlace</text><path d="M14 38v30" stroke="#E2543E" stroke-width="3" stroke-dasharray="5 4"/><text x="26" y="58" font-size="15" font-weight="500" fill="#0C2430" text-anchor="start">Se corta aquí: la página carga lenta</text><rect x="0" y="72" width="372" height="38" fill="#0B5D7E"/><text x="14" y="97" font-size="17" font-weight="800" fill="#fff" text-anchor="start">2. Ve el producto</text><path d="M14 110v30" stroke="#E2543E" stroke-width="3" stroke-dasharray="5 4"/><text x="26" y="130" font-size="15" font-weight="500" fill="#0C2430" text-anchor="start">Se corta aquí: precio, fotos o confianza</text><rect x="0" y="144" width="344" height="38" fill="#0B5D7E"/><text x="14" y="169" font-size="17" font-weight="800" fill="#fff" text-anchor="start">3. Añade al carrito</text><path d="M14 182v30" stroke="#E2543E" stroke-width="3" stroke-dasharray="5 4"/><text x="26" y="202" font-size="15" font-weight="500" fill="#0C2430" text-anchor="start">Se corta aquí: envío o plazos por sorpresa</text><rect x="0" y="216" width="316" height="38" fill="#0B5D7E"/><text x="14" y="241" font-size="17" font-weight="800" fill="#fff" text-anchor="start">4. Empieza el pago</text><path d="M14 254v30" stroke="#E2543E" stroke-width="3" stroke-dasharray="5 4"/><text x="26" y="274" font-size="15" font-weight="500" fill="#0C2430" text-anchor="start">Se corta aquí: falta su método de pago</text><rect x="0" y="288" width="288" height="38" fill="#0B5D7E"/><text x="14" y="313" font-size="17" font-weight="800" fill="#fff" text-anchor="start">5. Pedido hecho</text><path d="M14 326v30" stroke="#E2543E" stroke-width="3" stroke-dasharray="5 4"/><text x="26" y="346" font-size="15" font-weight="500" fill="#0C2430" text-anchor="start">Se corta aquí: la medición falla</text><rect x="0" y="360" width="260" height="38" fill="#2FB35B"/><text x="14" y="385" font-size="17" font-weight="800" fill="#06281A" text-anchor="start">6. Compra en Meta</text></svg><figcaption>El recorrido de una venta. Busca el primer paso en el que caen los números y empieza por ahí.</figcaption></figure>
 
 ## 6. Compara el anuncio con la página
 
