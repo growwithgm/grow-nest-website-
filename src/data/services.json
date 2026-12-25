@@ -472,7 +472,10 @@
     "shopify",
     "audit"
    ],
-   "guides": [],
+   "guides": [
+    "why-meta-and-shopify-sales-do-not-match",
+    "clicks-but-no-sales"
+   ],
    "updated": "2026-12-23"
   }
  },
@@ -947,7 +950,10 @@
     "audit",
     "google"
    ],
-   "guides": [],
+   "guides": [
+    "clicks-but-no-sales",
+    "why-meta-and-shopify-sales-do-not-match"
+   ],
    "updated": "2026-12-23"
   }
  },
@@ -1127,6 +1133,39 @@
       "La mayoría de tiendas lentas no lo son por Shopify, sino por lo que se les ha ido añadiendo: apps que ya no se usan, vídeos enormes en la portada y cinco herramientas de medición a la vez.",
       "Quitamos lo que sobra, servimos cada foto al tamaño que toca y medimos en un móvil normal, no en el ordenador de la oficina. También dejamos la medición de Google y Meta instalada una sola vez, para que los anuncios aprendan de datos correctos desde el primer día."
      ]
+    },
+    {
+     "h2": "Cómo elegir una agencia Shopify",
+     "p": [
+      "No hay un tamaño bueno para todo el mundo. Una agencia grande, una pequeña y un freelance resuelven problemas distintos, y lo que importa es quién va a tocar tu tienda y qué pasa cuando algo falla."
+     ],
+     "table": [
+      [
+       "",
+       "Suele encajar si",
+       "Pregunta antes de firmar"
+      ],
+      [
+       "Agencia grande",
+       "Tienes varios departamentos y muchos proyectos a la vez",
+       "¿Quién llevará mi tienda cada semana, con nombre?"
+      ],
+      [
+       "Agencia pequeña",
+       "Quieres hablar con quien hace el trabajo",
+       "¿Qué partes hacéis vosotros y cuáles encargáis fuera?"
+      ],
+      [
+       "Freelance",
+       "El encargo es concreto y tiene un final claro",
+       "¿Quién responde si estás de vacaciones o enfermo?"
+      ]
+     ],
+     "after": "Con cualquiera de los tres, pide el alcance por escrito, que el tema y el dominio queden a tu nombre y ver los cambios en una copia antes de publicarlos. Y no des nunca tu contraseña: Shopify tiene cuentas de colaborador, con los permisos que tú elijas, que no cuentan para el límite de usuarios de tu plan y que puedes quitar cuando quieras.",
+     "href": [
+      "https://help.shopify.com/es/manual/your-account/users/security/collaborator-accounts",
+      "Cuentas de colaborador, en la ayuda de Shopify"
+     ]
     }
    ],
    "method": {
@@ -1178,6 +1217,10 @@
      "Depende sobre todo del alcance y de cuándo estén listos fotos y textos. La propuesta incluye un calendario por fases."
     ],
     [
+     "¿Es mejor una agencia Shopify grande o pequeña?",
+     "Depende del encargo. Una grande encaja con proyectos de muchos departamentos; una pequeña, cuando quieres hablar con quien hace el trabajo. En los dos casos, pregunta quién llevará tu tienda y qué pasa después de la entrega."
+    ],
+    [
      "¿Podré editar la tienda yo mismo?",
      "Sí. Textos, fotos, ofertas y orden de las secciones se cambian desde el editor de Shopify, sin código."
     ],
@@ -1215,7 +1258,7 @@
     "shopify-b2b-sin-plus",
     "clics-pero-no-ventas"
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-25"
   },
   "en": {
    "crumb": "Shopify agency",
@@ -1392,6 +1435,39 @@
       "Most slow stores aren't slow because of Shopify, but because of what's been added over time: apps nobody uses, huge videos on the home page and five tracking tools at once.",
       "We remove what's not needed, serve each photo at the right size and test on an ordinary phone, not the office computer. We also install Google and Meta tracking once, properly, so ads learn from correct data from day one."
      ]
+    },
+    {
+     "h2": "How to choose a Shopify agency in Spain",
+     "p": [
+      "A list of the best Shopify agencies in Madrid or Barcelona can give you names, but not the right one for your store. Size and city matter less than who will actually do the work, and what happens when something breaks."
+     ],
+     "table": [
+      [
+       "",
+       "Tends to fit when",
+       "Ask before you sign"
+      ],
+      [
+       "Large agency",
+       "You have several departments and many projects running at once",
+       "Who, by name, will look after my store each week?"
+      ],
+      [
+       "Small agency",
+       "You want to talk to the people doing the work",
+       "Which parts do you do yourselves, and which do you hire out?"
+      ],
+      [
+       "Freelancer",
+       "The job is specific and has a clear end",
+       "Who answers if you're ill or on holiday?"
+      ]
+     ],
+     "after": "If you sell in Spain, add two more questions: who writes the Spanish copy, and whether Bizum, Spanish taxes and the Canary Islands are part of the set-up. Whoever you choose, get the scope in writing and never share your password. Shopify has collaborator accounts with the permissions you pick. They don't count towards your plan's user limit, and you can remove them whenever you like.",
+     "href": [
+      "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "Collaborator accounts, in Shopify's help centre"
+     ]
     }
    ],
    "method": {
@@ -1443,6 +1519,10 @@
      "Mostly it depends on the scope and on when photos and copy are ready. The proposal includes a calendar by phase."
     ],
     [
+     "Do you work with stores in Madrid and Barcelona?",
+     "Yes, and anywhere else in Spain. We work remotely, by video call and in writing, in English or Spanish. We don't have an office in either city; our address is in Ilford, in the UK."
+    ],
+    [
      "Will I be able to edit the store myself?",
      "Yes. Copy, photos, offers and section order all change in Shopify's editor, with no code."
     ],
@@ -1472,8 +1552,11 @@
     "apps",
     "meta"
    ],
-   "guides": [],
-   "updated": "2026-12-23"
+   "guides": [
+    "shopify-b2b-without-plus",
+    "clicks-but-no-sales"
+   ],
+   "updated": "2026-12-25"
   }
  },
  "b2b": {
@@ -2052,7 +2135,9 @@
     "shopify",
     "apps"
    ],
-   "guides": [],
+   "guides": [
+    "shopify-b2b-without-plus"
+   ],
    "updated": "2026-12-23"
   }
  },
@@ -2560,7 +2645,9 @@
     "shopify",
     "tiktok"
    ],
-   "guides": [],
+   "guides": [
+    "shopify-b2b-without-plus"
+   ],
    "updated": "2026-12-23"
   }
  },
@@ -3032,7 +3119,9 @@
     "shopify",
     "apps"
    ],
-   "guides": [],
+   "guides": [
+    "shopify-b2b-without-plus"
+   ],
    "updated": "2026-12-23"
   }
  },
@@ -3463,7 +3552,10 @@
     "meta",
     "google"
    ],
-   "guides": [],
+   "guides": [
+    "clicks-but-no-sales",
+    "why-meta-and-shopify-sales-do-not-match"
+   ],
    "updated": "2026-12-23"
   }
  }
