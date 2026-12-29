@@ -53,7 +53,7 @@ No copiamos aquí las cuotas porque cambian y hay promociones. Mira siempre la p
 
 ## Con qué se suele confundir
 
-- **Una página web normal.** Cuenta quién eres, dónde estás y qué haces. No cobra ni controla stock. Si tienes una clínica o un taller y no vas a vender productos, quizá te baste.
+- **Una [página web normal](/guias/para-que-sirve-una-pagina-web/).** Cuenta quién eres, dónde estás y qué haces. No cobra ni controla stock. Si tienes una clínica o un taller y no vas a vender productos, quizá te baste.
 - **Instagram.** Es un escaparate estupendo. Muchas tiendas enseñan allí el producto y cobran en su web.
 - **Amazon.** Allí vendes dentro de la casa de otro. En Shopify, la tienda lleva tu nombre y tu dirección.
 - **WooCommerce.** También sirve para tener tu propia tienda, dentro de WordPress. Te da más control, pero el servidor, las actualizaciones y la seguridad corren de tu cuenta o de quien contrates.

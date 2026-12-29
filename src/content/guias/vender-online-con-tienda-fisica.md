@@ -15,7 +15,7 @@ Esta guía está escrita para quien nunca ha vendido por internet. Si te suena r
 
 | Palabra | Qué significa |
 |---|---|
-| Tienda online o ecommerce | Una web en la que se puede elegir un producto, pagarlo y recibirlo |
+| Tienda online | Una web en la que se puede elegir un producto, pagarlo y recibirlo. También oirás [ecommerce](/guias/que-es-el-ecommerce/), que es la actividad de vender por internet |
 | Shopify | Un programa de pago mensual para crear y llevar una tienda online. Hay otros. Te contamos [qué es Shopify y para qué sirve](/guias/que-es-shopify/) en otra guía |
 | Dominio | Tu dirección en internet, por ejemplo tutienda.es |
 | Pasarela de pago | El servicio que cobra la tarjeta o el Bizum y te ingresa el dinero en el banco |
