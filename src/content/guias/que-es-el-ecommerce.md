@@ -75,7 +75,7 @@ Lo útil para ti es lo primero: comprar por internet ya es normal para dos de ca
 6. **Una manera de que te encuentren**: tus clientes actuales, Google, redes o publicidad.
 7. **Un rato al día** para preparar pedidos y contestar.
 
-Si ya tienes un local, partes con ventaja en el 1, el 4 y el 6. Mira la guía [Tengo una tienda física y quiero vender online](/guias/vender-online-con-tienda-fisica/). Si te preguntas con qué programa se hace, empieza por [Qué es Shopify y para qué sirve](/guias/que-es-shopify/).
+Si ya tienes un local, partes con ventaja en el 1, el 4 y el 6. Mira la guía [Tengo una tienda física y quiero vender online](/guias/vender-online-con-tienda-fisica/). Si empiezas de cero, sigue los pasos de [Cómo montar una tienda online](/guias/como-montar-una-tienda-online/). Y si dudas del programa, lee [Qué es Shopify y para qué sirve](/guias/que-es-shopify/).
 
 ## Lo que se cree y no es verdad
 

@@ -49,7 +49,7 @@ Dos detalles que conviene saber:
 - **La comisión depende de cómo cobras.** Si usas Shopify Payments, el sistema de cobro propio, pagas la comisión de la tarjeta. Si usas otro proveedor, Shopify [añade la suya](https://www.shopify.com/es/pricing): un 2 % en el plan Basic, un 1 % en Grow y un 0,6 % en Advanced, según su página de precios de diciembre de 2026.
 - **Los productos no tienen límite en ningún plan.** Shopify lo incluye en la lista de [funciones comunes a todos los planes](https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/features-on-all-plans). No necesitas un plan más caro solo por tener más catálogo.
 
-No copiamos aquí las cuotas porque cambian y hay promociones. Mira siempre la página oficial y comprueba si el precio que ves es por mes o pagando el año entero.
+No copiamos aquí las cuotas porque cambian y hay promociones. Si quieres ver un ejemplo con todas las cuentas, está en [Cuánto cuesta una página web o una tienda online](/guias/cuanto-cuesta-una-pagina-web/). Mira siempre la página oficial y comprueba si el precio que ves es por mes o pagando el año entero.
 
 ## Con qué se suele confundir
 
