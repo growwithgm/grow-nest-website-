@@ -24,6 +24,7 @@ const contact = es ? '#contacto' : '#contact';
   <section class="sec blue on-dark" id={es ? 'servicios' : 'services'}><h2>{h.svc_h2}</h2><ul class="tags three">{h.svc.map(([k, a, b]) => <li id={k === 'meta' ? 'meta-ads' : undefined}><a href={PATHS[k][lang]}><h3>{a}</h3><p>{b}</p></a></li>)}</ul></section>
   <section class="sec" id={es ? 'como-trabajamos' : 'how-we-work'}><h2>{h.how_h2}</h2><ol class="steps">{h.steps.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
   <section class="sec sig greenbg">{h.proof.map(([a, b]) => <p><b>{a}</b>{b}</p>)}</section>
+  <section class="sec"><h2>{h.own_h2}</h2><p class="lead" style="margin-top:14px">{h.own_p}</p><ul class="cards" style="margin-top:32px">{h.own.map(([k, a, b, c]) => <li><h3>{a}</h3><p>{b}</p><a class="link" href={PATHS[k][lang]}>{c}</a></li>)}</ul></section>
   <section class="sec me">
     <Picture src={photo} alt={u.photoAlt} widths={[360, 560, 800, 1120]} sizes="(max-width: 860px) 90vw, 38vw" formats={['avif', 'webp']} class="win" />
     <div><h2>{h.team_h2}</h2>{h.team.map((t) => <p>{t}</p>)}<div class="acts"><a class="btn btn-b" href={PATHS.about[lang]}>{h.team_link}</a></div></div>

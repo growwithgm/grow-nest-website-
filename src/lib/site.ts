@@ -1,6 +1,7 @@
 import services from '../data/services.json';
 import texts from '../data/pages.json';
 import leadnest from '../data/leadnest.json';
+import weftora from '../data/weftora.json';
 import home from '../data/home.json';
 
 export type Lang = 'es' | 'en';
@@ -8,7 +9,7 @@ export const BASE = 'https://www.grownest.pro';
 export const PHONE = '+44 7429 917026';
 export const EMAIL = 'hello@grownest.pro';
 export const LINKEDIN = 'https://www.linkedin.com/in/ghulam-muhammad-ads/';
-export const pages = { ...texts, leadnest };
+export const pages = { ...texts, leadnest, weftora };
 export { services, home };
 
 export const PATHS: Record<string, Record<Lang, string>> = {
@@ -21,6 +22,7 @@ export const PATHS: Record<string, Record<Lang, string>> = {
   tiktok: { es: '/integracion-tiktok-shop/', en: '/en/tiktok-shop-integration/' },
   audit: { es: '/auditoria-meta-ads/', en: '/en/meta-ads-audit/' },
   leadnest: { es: '/leadnest/', en: '/en/leadnest/' },
+  weftora: { es: '/tema-shopify-weftora/', en: '/en/weftora-shopify-theme/' },
   about: { es: '/sobre-nosotros/', en: '/en/about/' },
   contact: { es: '/contacto/', en: '/en/contact/' },
   privacy: { es: '/politica-de-privacidad/', en: '/en/privacy-policy/' },

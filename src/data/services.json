@@ -1107,6 +1107,17 @@
      ]
     },
     {
+     "h2": "Nuestro propio tema: Weftora",
+     "p": [
+      "El tema es el diseño de la tienda. Hemos creado uno, Weftora, para marcas que venden al público y a otros negocios desde la misma tienda. Tiene tres estilos: moda, pelo y cosmética.",
+      "Está en revisión en Shopify y saldrá próximamente. Mientras tanto trabajamos con el tema que mejor encaje en tu caso."
+     ],
+     "link": [
+      "weftora",
+      "Ver el tema Weftora"
+     ]
+    },
+    {
      "h2": "Una ficha de producto que responde",
      "p": [
       "La ficha es donde se decide casi todo, sobre todo si la visita viene de un anuncio. La mayoría no pasa antes por la portada."
@@ -1258,7 +1269,7 @@
     "shopify-b2b-sin-plus",
     "clics-pero-no-ventas"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-31"
   },
   "en": {
    "crumb": "Shopify agency",
@@ -1409,6 +1420,17 @@
      ]
     },
     {
+     "h2": "Our own theme: Weftora",
+     "p": [
+      "The theme is the design of the store. We built one, Weftora, for brands that sell to shoppers and to other businesses from the same store. It has three styles: fashion, hair and skin care.",
+      "It is under review at Shopify and coming soon. Until then we work with the theme that suits your case best."
+     ],
+     "link": [
+      "weftora",
+      "See the Weftora theme"
+     ]
+    },
+    {
      "h2": "A product page that answers",
      "p": [
       "Most of the decision happens on the product page, above all when the visit comes from an ad. Most of those visitors never see your home page first."
@@ -1556,7 +1578,7 @@
     "shopify-b2b-without-plus",
     "clicks-but-no-sales"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-31"
   }
  },
  "b2b": {

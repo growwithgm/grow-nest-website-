@@ -144,7 +144,23 @@
   ],
   "contact_h2": "Pide tu auditoría de Meta Ads gratis",
   "contact_p": "Miramos tu cuenta y tu tienda y te decimos qué arreglar primero. La primera consulta también es gratis.",
-  "updated": "2026-12-23"
+  "updated": "2026-12-31",
+  "own_h2": "También creamos nuestros propios productos",
+  "own_p": "Nacen de problemas que vemos en tiendas que venden a otros negocios.",
+  "own": [
+   [
+    "weftora",
+    "Weftora, tema para Shopify",
+    "El diseño de la tienda, preparado para vender al público y al por mayor. Tres estilos: moda, pelo y cosmética. Está en revisión en Shopify: próximamente.",
+    "Ver el tema Weftora"
+   ],
+   [
+    "leadnest",
+    "Leadnest, CRM para mayoristas",
+    "Reúne los contactos de tus anuncios, WhatsApp, el email y los pedidos de Shopify en una pantalla.",
+    "Ver Leadnest"
+   ]
+  ]
  },
  "en": {
   "title": "Google Ads, Meta Ads & Shopify Agency for Online Stores | Grow Nest",
@@ -291,6 +307,22 @@
   ],
   "contact_h2": "Get your free Meta Ads audit",
   "contact_p": "We look at your account and your store and tell you what to fix first. The first consultation is free too.",
-  "updated": "2026-12-23"
+  "updated": "2026-12-31",
+  "own_h2": "We also build our own products",
+  "own_p": "They solve problems we see in stores that sell to other businesses.",
+  "own": [
+   [
+    "weftora",
+    "Weftora, a Shopify theme",
+    "A store design made for retail and wholesale together. Three styles: fashion, hair and skin care. Under review at Shopify: coming soon.",
+    "See the Weftora theme"
+   ],
+   [
+    "leadnest",
+    "Leadnest, a wholesale CRM",
+    "Your ad leads, WhatsApp, email and Shopify orders on one screen.",
+    "See Leadnest"
+   ]
+  ]
  }
 }

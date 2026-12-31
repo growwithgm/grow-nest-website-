@@ -1,7 +1,7 @@
 ---
 import Service from '../views/Service.astro';
 import Info from '../views/Info.astro';
-import Leadnest from '../views/Leadnest.astro';
+import Product from '../views/Product.astro';
 import { PATHS, services } from '../lib/site';
 
 export function getStaticPaths() {
@@ -10,4 +10,4 @@ export function getStaticPaths() {
 }
 const { key, lang } = Astro.props;
 ---
-{key in services ? <Service id={key} lang={lang} /> : key === 'leadnest' ? <Leadnest lang={lang} /> : <Info id={key} lang={lang} />}
+{key in services ? <Service id={key} lang={lang} /> : key === 'leadnest' || key === 'weftora' ? <Product id={key} lang={lang} /> : <Info id={key} lang={lang} />}

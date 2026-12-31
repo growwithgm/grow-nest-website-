@@ -4,32 +4,31 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Faq from '../components/Faq.astro';
 import Contact from '../components/Contact.astro';
-import panel from '../assets/leadnest/panel.png';
-import bandeja from '../assets/leadnest/bandeja.png';
-import flujos from '../assets/leadnest/flujos.png';
-import empresas from '../assets/leadnest/empresas.png';
-import movil from '../assets/leadnest/movil.png';
 import { pages, PATHS, UI, type Lang } from '../lib/site';
-// Leadnest is our own product, not a service. No app link, prices, sign-up or customer names here: only "ask for a demo".
-const { lang } = Astro.props as { lang: Lang };
-const t = (pages as any).leadnest[lang], u = UI[lang], es = lang === 'es';
-const img: Record<string, any> = { bandeja, flujos, empresas, movil };
+// Our own products, not services. No prices or customer names. Leadnest: no app link or sign-up, only "ask for a demo".
+// Weftora: "coming soon" until Shopify approves it, and "demo store" under every picture.
+const { id, lang } = Astro.props as { id: 'leadnest' | 'weftora'; lang: Lang };
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/{leadnest,weftora}/*.{png,jpg}', { eager: true });
+const pic = (n: string) => (files[`../assets/${id}/${n}.png`] ?? files[`../assets/${id}/${n}.jpg`]).default;
+const t = (pages as any)[id][lang], u = UI[lang], es = lang === 'es';
 const crumbs: [string, string | null][] = [[u.home, PATHS.home[lang]], [t.crumb, null]];
 const waLink = `https://wa.me/447429917026?text=${encodeURIComponent(t.waText)}`;
 ---
-<Base lang={lang} path={PATHS.leadnest[lang]} alt={PATHS.leadnest as any} title={t.title} desc={t.desc} faq={t.faq} crumbs={crumbs} app="Leadnest">
+<Base lang={lang} path={PATHS[id][lang]} alt={PATHS[id] as any} title={t.title} desc={t.desc} faq={t.faq} crumbs={crumbs} app={t.crumb}>
   <Hero crumbs={crumbs} crumbLabel={u.crumb} label={t.label} h1={t.h1} lead={t.lead} lang={lang}>
-    <div class="acts"><a class="btn btn-g" href={es ? '#contacto' : '#contact'}>{t.cta}</a><a class="btn btn-o" href={waLink}>{u.wa}</a></div>
-    <p style="font-size:15px;margin-top:16px">{es ? 'Las pantallas de esta página muestran datos de ejemplo.' : 'The screens on this page show sample data.'}</p>
-    <Picture slot="window" class="shot" src={panel} alt={es ? 'Panel de Leadnest con mensajes sin leer, contactos nuevos y ventas a mayoristas' : 'Leadnest dashboard with unread messages, new leads and wholesale sales'} widths={[480, 800, 1200]} sizes="(max-width: 860px) 100vw, 46vw" formats={['avif', 'webp']} loading="eager" fetchpriority="high" />
+    <div class="acts"><a class="btn btn-g" href={es ? '#contacto' : '#contact'}>{t.cta}</a>{t.second ? <a class="btn btn-o" href={t.second[0]}>{t.second[1]}</a> : <a class="btn btn-o" href={waLink}>{u.wa}</a>}</div>
+    <p style="font-size:15px;margin-top:16px">{t.note}</p>
+    <Picture slot="window" class="shot" src={pic(t.heroImg)} alt={t.heroAlt} widths={[480, 800, 1200]} sizes="(max-width: 860px) 100vw, 46vw" formats={['avif', 'webp']} loading="eager" fetchpriority="high" />
   </Hero>
   <section class="sec two"><h2>{t.what.h2}</h2><div class="deep">{t.what.p.map((x: string) => <p>{x}</p>)}</div></section>
+  {t.styles && <section class="sec greenbg"><h2>{t.styles.h2}</h2><p class="lead" style="margin-top:14px">{t.styles.p}</p>
+    <ul class="looks">{t.styles.items.map(([n, a, b, alt]: string[]) => <li><Picture src={pic(n)} alt={alt} widths={[390]} formats={['avif', 'webp']} loading="lazy" /><small>{t.sample}</small><h3>{a}</h3><p>{b}</p></li>)}</ul></section>}
   <section class="sec cream"><h2 style="margin-bottom:26px">{t.problem.h2}</h2><div class="tw" tabindex="0" role="region" aria-label={t.problem.h2}><table class="ba"><thead><tr>{t.problem.head.map((x: string) => <th scope="col">{x}</th>)}</tr></thead><tbody>{t.problem.rows.map((r: string[]) => <tr>{r.map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div></section>
-  <section class="sec greenbg"><h2>{t.how.h2}</h2><ol class="steps six">{t.how.steps.map(([a, b]: string[], i: number) => <li><h3>{i + 1}. {a}</h3><p>{b}</p></li>)}</ol></section>
+  {t.how && <section class="sec greenbg"><h2>{t.how.h2}</h2><ol class="steps six">{t.how.steps.map(([a, b]: string[], i: number) => <li><h3>{i + 1}. {a}</h3><p>{b}</p></li>)}</ol></section>}
   <div class="sec stack">
     {t.blocks.map((b: any) => <section class:list={['ln', { phone: b.img === 'movil' }]}>
       <div class="deep"><h2>{b.h2}</h2>{b.p.map((x: string) => <p>{x}</p>)}{b.list && <ul class="list">{b.list.map((x: string) => <li>{x}</li>)}</ul>}{b.link && <p><a class="link" href={PATHS[b.link[0]][lang]}>{b.link[1]}</a></p>}</div>
-      <figure><Picture src={img[b.img]} alt={b.alt} widths={b.img === 'movil' ? [360, 720] : [480, 800, 1300]} sizes={b.img === 'movil' ? '320px' : '(max-width: 860px) 100vw, 55vw'} formats={['avif', 'webp']} loading="lazy" /><figcaption>{t.sample}</figcaption></figure>
+      <figure><Picture src={pic(b.img)} alt={b.alt} widths={b.img === 'movil' ? [360, 720] : [480, 800, 1300]} sizes={b.img === 'movil' ? '320px' : '(max-width: 860px) 100vw, 55vw'} formats={['avif', 'webp']} loading="lazy" /><figcaption>{t.sample}</figcaption></figure>
     </section>)}
   </div>
   <section class="sec need blue on-dark">{[t.fit.yes, t.fit.no].map(([h, items]: [string, string[]], i: number) => <div><h2>{h}</h2><ul class={`list ${i ? 'no' : ''}`}>{items.map((x) => <li>{x}</li>)}</ul></div>)}</section>
@@ -43,8 +42,9 @@ const waLink = `https://wa.me/447429917026?text=${encodeURIComponent(t.waText)}`
 .ln{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px 64px;align-items:center}.ln.phone{align-items:start}
 .ln h2{font-size:clamp(28px,2.8vw,40px)}.ln figure{margin:0}.ln figure img{display:block;width:100%;height:auto;border:10px solid var(--deep)}.ln.phone figure img{width:320px;border-radius:26px}
 .ln figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+.looks{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}.looks img{display:block;width:100%;max-width:320px;height:auto;aspect-ratio:390/670;object-fit:cover;object-position:top;border:10px solid var(--deep);border-radius:26px}.looks small{display:block;font-size:15px;margin:10px 0 14px}.looks h3{margin-bottom:6px}
 .ba td:last-child{font-weight:600}.ba td,.ba th{width:50%}
 .blue .list,.blue .list li{border-color:#5E94AB}.blue .list li::before{border-color:var(--mint)}.blue .list.no li::before{border-color:#FF9C8C}
 @media(max-width:1180px){.steps.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:860px){.ln,.steps.six{grid-template-columns:minmax(0,1fr)}.wall-s img.shot{border-width:12px 0}}
+@media(max-width:860px){.looks,.ln,.steps.six{grid-template-columns:minmax(0,1fr)}.wall-s img.shot{border-width:12px 0}}
 </style>
