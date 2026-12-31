@@ -1,5 +1,6 @@
 import services from '../data/services.json';
-import pages from '../data/pages.json';
+import texts from '../data/pages.json';
+import leadnest from '../data/leadnest.json';
 import home from '../data/home.json';
 
 export type Lang = 'es' | 'en';
@@ -7,7 +8,8 @@ export const BASE = 'https://www.grownest.pro';
 export const PHONE = '+44 7429 917026';
 export const EMAIL = 'hello@grownest.pro';
 export const LINKEDIN = 'https://www.linkedin.com/in/ghulam-muhammad-ads/';
-export { services, pages, home };
+export const pages = { ...texts, leadnest };
+export { services, home };
 
 export const PATHS: Record<string, Record<Lang, string>> = {
   home: { es: '/', en: '/en/' },
@@ -18,6 +20,7 @@ export const PATHS: Record<string, Record<Lang, string>> = {
   apps: { es: '/desarrollo-a-medida/', en: '/en/custom-apps/' },
   tiktok: { es: '/integracion-tiktok-shop/', en: '/en/tiktok-shop-integration/' },
   audit: { es: '/auditoria-meta-ads/', en: '/en/meta-ads-audit/' },
+  leadnest: { es: '/leadnest/', en: '/en/leadnest/' },
   about: { es: '/sobre-nosotros/', en: '/en/about/' },
   contact: { es: '/contacto/', en: '/en/contact/' },
   privacy: { es: '/politica-de-privacidad/', en: '/en/privacy-policy/' },
@@ -64,7 +67,7 @@ const WEBSITE = { '@type': 'WebSite', '@id': `${BASE}/#website`, url: `${BASE}/`
 
 export interface Seo {
   lang: Lang; path: string; title: string; desc: string; type?: string; crumbs?: [string, string | null][];
-  service?: string; faq?: string[][]; article?: { date: Date; updated?: Date };
+  service?: string; app?: string; faq?: string[][]; article?: { date: Date; updated?: Date };
 }
 export function jsonLd(s: Seo) {
   const me = BASE + s.path;
@@ -75,6 +78,7 @@ export function jsonLd(s: Seo) {
     graph.push({ '@type': 'BreadcrumbList', '@id': `${me}#breadcrumb`, itemListElement: s.crumbs.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: href ? BASE + href : me })) });
   }
   if (s.service) graph.push({ '@type': 'Service', '@id': `${me}#service`, name: s.service, serviceType: s.service, description: s.desc, url: me, provider: { '@id': `${BASE}/#org` }, areaServed: AREA, availableLanguage: ['es', 'en'] });
+  if (s.app) graph.push({ '@type': 'SoftwareApplication', '@id': `${me}#app`, name: s.app, description: s.desc, url: me, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', publisher: { '@id': `${BASE}/#org` } });
   if (s.faq) graph.push({ '@type': 'FAQPage', '@id': `${me}#faq`, mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   if (s.article) graph.push({ '@type': 'Article', '@id': `${me}#article`, headline: s.title, description: s.desc, inLanguage: UI[s.lang].htmlLang, datePublished: s.article.date.toISOString().slice(0, 10), dateModified: (s.article.updated ?? s.article.date).toISOString().slice(0, 10), author: { '@id': `${BASE}/#ghulam` }, publisher: { '@id': `${BASE}/#org` }, mainEntityOfPage: { '@id': `${me}#webpage` }, image: `${BASE}/assets/img/og-image.png` });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
