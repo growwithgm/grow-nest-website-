@@ -96,7 +96,7 @@ Además, tu web debe mostrar:
 - Una función para desistir en línea, fácil de encontrar.
 - Condiciones de venta, política de privacidad y aviso de cookies.
 
-Y avisa a tu gestoría antes de abrir. Pregúntale si tienes que cambiar algo en tus altas, cómo facturar los pedidos y, si estás en recargo de equivalencia, qué pasa cuando vendes a otros países. Esta guía te sirve para saber qué preguntar, no sustituye a su respuesta.
+Y avisa a tu gestoría antes de abrir. En [Qué necesitas para vender por internet](/guias/que-necesitas-para-vender-por-internet/) tienes las altas, el IVA y las facturas explicados. Pregúntale si tienes que cambiar algo en tus altas, cómo facturar los pedidos y, si estás en recargo de equivalencia, qué pasa cuando vendes a otros países. Esta guía te sirve para saber qué preguntar, no sustituye a su respuesta.
 
 ## Paso 6. Empieza por los clientes que ya tienes
 

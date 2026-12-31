@@ -44,7 +44,7 @@ Para los gastos de la tienda en sí, mira [cuánto cuesta una página web o una 
 
 ## Paso 3. Pregunta por los papeles antes, no después
 
-Pide cita con una gestoría y lleva tres preguntas: qué altas necesito, qué IVA lleva mi producto y cómo facturo los pedidos.
+Tienes la lista completa en [Qué necesitas para vender por internet](/guias/que-necesitas-para-vender-por-internet/). En resumen, pide cita con una gestoría y lleva tres preguntas: qué altas necesito, qué IVA lleva mi producto y cómo facturo los pedidos.
 
 La tienda tendrá que mostrar quién eres, el precio total con IVA, los gastos de envío y las condiciones de venta. El cliente tiene [14 días naturales para arrepentirse](https://portal-cec.consumo.gob.es/sites/default/files/documentos/FOLLETO_DERECHO_DESISTIMIENTO_JULIO_2026.pdf), con algunas excepciones, y la web debe tener una función visible para hacerlo en línea.
 
