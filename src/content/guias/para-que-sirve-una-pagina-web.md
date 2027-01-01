@@ -2,6 +2,7 @@
 title: Para qué sirve una página web en un negocio
 description: Qué hace por ti una web, en qué se diferencia de una tienda online, qué debe tener y cómo saber si de verdad la necesitas.
 date: 2026-12-29
+updated: 2027-01-01
 service: shopify
 ---
 
@@ -71,7 +72,7 @@ Compruébala en el móvil antes que en el ordenador, con los datos y no con el w
 
 ## Lo que una web no hace
 
-- **No trae clientes el día que se publica.** Google tarda en conocerla y hay que darla a conocer. Ponla en la ficha de Google, en las tarjetas, en la furgoneta y en tu perfil de Instagram.
+- **No trae clientes el día que se publica.** Google tarda en conocerla y hay que [darla a conocer](/guias/que-es-el-marketing-digital/). Ponla en la ficha de Google, en las tarjetas, en la furgoneta y en tu perfil de Instagram.
 - **No arregla un servicio que la gente no entiende.** Si te cuesta explicarlo en una frase, empieza por ahí.
 - **No se cuida sola.** Un horario de verano que sigue puesto en noviembre hace más daño que no tener web.
 
