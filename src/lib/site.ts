@@ -9,6 +9,12 @@ export const BASE = 'https://www.grownest.pro';
 export const PHONE = '+44 7429 917026';
 export const EMAIL = 'hello@grownest.pro';
 export const LINKEDIN = 'https://www.linkedin.com/in/ghulam-muhammad-ads/';
+// The agency's own accounts: footer links and sameAs of the organization.
+export const SOCIAL: [string, string][] = [
+  ['Instagram', 'https://www.instagram.com/grownest.pro/'],
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61579765244808'],
+  ['LinkedIn', 'https://www.linkedin.com/company/grownest-pro/'],
+];
 export const pages = { ...texts, leadnest, weftora };
 export { services, home };
 
@@ -59,7 +65,7 @@ export const wa = (lang: Lang) => `https://wa.me/447429917026?text=${UI[lang].wa
 const AREA = ['ES', 'GB', 'DE', 'FR', 'NL', 'IT', 'PT', 'US', 'AE', 'SA', 'AU'];
 const PERSON = { '@type': 'Person', '@id': `${BASE}/#ghulam`, name: 'Ghulam Muhammad', jobTitle: 'Founder', url: `${BASE}/sobre-nosotros/`, sameAs: [LINKEDIN], worksFor: { '@id': `${BASE}/#org` } };
 const ORG = {
-  '@type': 'Organization', '@id': `${BASE}/#org`, name: 'Grow Nest', alternateName: 'Grownest', url: `${BASE}/`, logo: `${BASE}/assets/img/grownest-logo.png`, email: EMAIL, telephone: '+447429917026',
+  '@type': 'Organization', '@id': `${BASE}/#org`, name: 'Grow Nest', alternateName: 'Grownest', url: `${BASE}/`, logo: `${BASE}/assets/img/grownest-logo.png`, sameAs: SOCIAL.map(([, h]) => h), email: EMAIL, telephone: '+447429917026',
   slogan: 'Donde el crecimiento digital despega', description: 'Agencia para tiendas online: Google Ads, Meta Ads, tiendas Shopify D2C y B2B, apps a medida e integración de TikTok Shop en un solo equipo.',
   founder: { '@id': `${BASE}/#ghulam` }, address: { '@type': 'PostalAddress', streetAddress: '18 Albert Road', addressLocality: 'Ilford', postalCode: 'IG1 1HN', addressCountry: 'GB' },
   areaServed: AREA, knowsLanguage: ['es', 'en'],

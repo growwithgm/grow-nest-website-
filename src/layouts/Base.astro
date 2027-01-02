@@ -3,7 +3,7 @@ import '../styles/site.css';
 import gab from '@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2?url';
 import fig from '@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url';
 import Logo from '../components/Logo.astro';
-import { BASE, UI, PATHS, GUIDES, PHONE, EMAIL, LINKEDIN, services, wa, jsonLd, type Seo } from '../lib/site';
+import { BASE, UI, PATHS, GUIDES, PHONE, EMAIL, LINKEDIN, SOCIAL, services, wa, jsonLd, type Seo } from '../lib/site';
 import { guides } from '../lib/guides';
 
 interface Props extends Seo { alt?: { es: string; en: string } | null; robots?: string }
@@ -17,6 +17,11 @@ const S = Object.entries(services) as [string, any][];
 const hasGuides = (await guides(lang)).length > 0;
 const nav: [string, string][] = [...(hasGuides ? [[u.guides, GUIDES[lang]] as [string, string]] : []), [u.team, PATHS.about[lang]], [u.contact, PATHS.contact[lang]]];
 const cur = (h: string) => (h === path ? 'page' : undefined);
+const ICON: Record<string, string> = {
+  Instagram: 'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z',
+  Facebook: 'M12 2a10 10 0 0 1 1.6 19.9v-7h2.3l.5-2.9h-2.8v-1.9c0-.8.4-1.6 1.6-1.6h1.3V6.1s-1.1-.2-2.2-.2c-2.300 0-3.800 1.400-3.800 3.900V12H8v2.900h2.500v7A10 10 0 0 1 12 2z',
+  LinkedIn: 'M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm1.500 7.500v9h3v-9h-3zM7 5.200a1.700 1.700 0 1 0 0 3.400 1.700 1.700 0 0 0 0-3.400zm3.500 4.300v9h3v-4.700c0-1.300.6-2 1.700-2s1.500.8 1.500 2v4.700h3v-5.300c0-2.600-1.400-3.900-3.300-3.900-1.400 0-2.300.7-2.900 1.500V9.500h-3z',
+};
 const og = `${BASE}/assets/img/og-image.png?v=3`;
 ---
 <!doctype html>
@@ -77,10 +82,11 @@ const og = `${BASE}/assets/img/og-image.png?v=3`;
 <footer class="foot on-dark">
   <div class="wrap">
     <div class="foot-g">
-      <div><a class="brand" href={PATHS.home[lang]} aria-label={`Grow Nest, ${u.home.toLowerCase()}`}><Logo height={30} /></a><p>{u.blurb}</p></div>
+      <div><a class="brand" href={PATHS.home[lang]} aria-label={`Grow Nest, ${u.home.toLowerCase()}`}><Logo height={30} /></a><p>{u.blurb}</p>
+        <ul class="social" aria-label={lang === 'es' ? 'Síguenos' : 'Follow us'}>{SOCIAL.map(([n, h]) => <li><a href={h} rel="me noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d={ICON[n]} /></svg>{n}</a></li>)}</ul></div>
       <div><h2>{u.contact}</h2><a href={wa(lang)}>WhatsApp: {PHONE}</a><a href={`mailto:${EMAIL}`}>{EMAIL}</a><span>{u.address}</span></div>
       <div><h2>{u.services}</h2>{S.map(([k, s]) => <a href={PATHS[k][lang]}>{s[lang].crumb}</a>)}</div>
-      <div><h2>Grow Nest</h2>{nav.map(([t, h]) => <a href={h}>{t}</a>)}<a href={`${PATHS.home[lang]}${lang === 'es' ? '#como-trabajamos' : '#how-we-work'}`}>{u.how}</a><a href={PATHS.leadnest[lang]}>Leadnest (CRM)</a><a href={PATHS.weftora[lang]}>Weftora ({lang === 'es' ? 'tema Shopify' : 'Shopify theme'})</a><a href={LINKEDIN} rel="me noopener">LinkedIn</a></div>
+      <div><h2>Grow Nest</h2>{nav.map(([t, h]) => <a href={h}>{t}</a>)}<a href={`${PATHS.home[lang]}${lang === 'es' ? '#como-trabajamos' : '#how-we-work'}`}>{u.how}</a><a href={PATHS.leadnest[lang]}>Leadnest (CRM)</a><a href={PATHS.weftora[lang]}>Weftora ({lang === 'es' ? 'tema Shopify' : 'Shopify theme'})</a><a href={LINKEDIN} rel="me noopener">Ghulam Muhammad (LinkedIn)</a></div>
     </div>
     <div class="legal"><span>{u.rights}</span><a href={PATHS.privacy[lang]}>{u.privacy}</a><a href={langHref[other]} lang={UI[other].htmlLang}>{other === 'es' ? 'Español' : 'English'}</a></div>
   </div>
