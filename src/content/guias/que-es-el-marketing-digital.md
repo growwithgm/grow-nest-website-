@@ -2,6 +2,7 @@
 title: Qué es el marketing digital y para qué sirve
 description: Qué es, qué tipos hay, cuánto tarda cada uno y por dónde empezar si tienes un negocio pequeño. Explicado sin tecnicismos y con ejemplos.
 date: 2027-01-01
+updated: 2027-01-02
 service: meta
 ---
 
@@ -51,7 +52,7 @@ Fíjate en una cosa. Lo que se paga va rápido, pero se apaga cuando dejas de pa
 Es la pregunta que más dinero ahorra, y se contesta en un minuto.
 
 - **La gente ya lo busca.** Cerrajero, dentista, recambios de una cafetera. Empieza por Google: la ficha primero y los anuncios después. Lo explicamos en [cómo anunciar tu negocio en Google](/guias/como-anunciar-mi-negocio-en-google/).
-- **Nadie lo busca porque no sabe que existe.** Un juego hecho a mano, una marca de ropa nueva. Empieza por donde se ve: fotos, vídeos y, más adelante, anuncios en Instagram y Facebook.
+- **Nadie lo busca porque no sabe que existe.** Un juego hecho a mano, una marca de ropa nueva. Empieza por donde se ve: fotos, vídeos y, más adelante, [anuncios en Instagram y Facebook](/guias/como-hacer-publicidad-en-instagram-y-facebook/).
 
 Muchos negocios tienen de los dos. Una floristería vende ramos que se buscan y talleres que hay que enseñar.
 
